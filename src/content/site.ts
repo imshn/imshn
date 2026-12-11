@@ -1,0 +1,262 @@
+// All copy and links for the site live here, so updates never need a code change.
+// Leave a link as an empty string until it is live; the site hides empty links.
+
+export const profile = {
+  name: 'Mohammed Shahnawaz',
+  role: 'Full-stack developer',
+  email: 'shahnawaz28april@gmail.com',
+  whatsapp: 'https://wa.me/919602035868?text=Hi%20Shahnawaz%2C%20I%27d%20like%20to%20discuss%20a%20project.',
+  upwork: 'https://www.upwork.com/freelancers/~010f79118513a7fb6d',
+  github: 'https://github.com/imshn',
+  linkedin: 'https://www.linkedin.com/in/iamshn/',
+  timezone: 'UTC+5:30',
+};
+
+export type Project = {
+  slug: string;
+  name: string;
+  kind: string;
+  summary: string;
+  built: string[];
+  stack: string[];
+  live: string;
+  liveLabel?: string;
+  extra?: { label: string; url: string };
+  code: string;
+  image?: string;
+  imageSize?: [number, number];
+  imageAlt?: string;
+  spec?: { label: string; lines: string[] };
+};
+
+export const featured: Project[] = [
+  {
+    slug: 'makemine',
+    name: 'MAKE MINE',
+    kind: 'Shopify store',
+    summary:
+      'A complete online store for a vegan, cruelty-free beauty and fragrance brand, built from a blank Shopify theme to launch.',
+    built: [
+      'Custom theme sections, mega menu and product pages designed around the brand',
+      'Wishlist, compare and a cart drawer with a free-shipping progress bar',
+      'Shoppable videos, gift hampers and a newsletter discount flow',
+    ],
+    stack: ['Shopify', 'Liquid', 'JavaScript', 'Theme customisation'],
+    live: 'https://makemine.in',
+    code: '',
+    image: '/work/makemine.webp',
+    imageSize: [1440, 813],
+    imageAlt: 'MAKE MINE storefront home page showing the lipstick bag charm collection',
+  },
+  {
+    slug: 'pitchgenie',
+    name: 'PitchGenie',
+    kind: 'AI SaaS product',
+    summary:
+      'An outreach platform that writes personalised cold emails and LinkedIn messages with AI, runs follow-up sequences and tracks every reply.',
+    built: [
+      'Lead upload and enrichment, AI email generation and reply analysis with OpenAI',
+      'Multi-step sequences, a shared inbox over IMAP, and open and click tracking',
+      'Teams, usage credits and subscription billing with Razorpay',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Firebase', 'OpenAI', 'Razorpay'],
+    live: 'https://pitchgenie-nu.vercel.app',
+    liveLabel: 'View website',
+    extra: { label: 'Open the app', url: 'https://apppitchgenie.vercel.app' },
+    code: '',
+    image: '/work/pitchgenie.webp',
+    imageSize: [1440, 900],
+    imageAlt: 'PitchGenie landing page: the AI outreach tool that actually gets replies',
+  },
+  {
+    slug: 'crypto-tracker',
+    name: 'Crypto Portfolio Tracker',
+    kind: 'Full-stack web app',
+    summary:
+      'A multi-portfolio crypto tracker with tax-lot accounting, so every buy and sell shows its true cost basis and realised profit.',
+    built: [
+      'Lot-level accounting engine for realised and unrealised profit and loss',
+      'Live prices from CoinGecko and multiple portfolios per user',
+      'Typed FastAPI backend with Clerk authentication and a hosted SQL database',
+    ],
+    stack: ['Next.js', 'FastAPI', 'Python', 'SQLModel', 'Clerk', 'PostgreSQL'],
+    live: '', // TODO: add the live demo link once the client shares it
+    code: '',
+    spec: {
+      label: 'portfolio / tax lots',
+      lines: ['buy 0.50 BTC  lot #14', 'sell 0.20 BTC  ← lot #14', 'realised p&l  calculated per lot', 'prices  coingecko · live'],
+    },
+  },
+  {
+    slug: 'sable',
+    name: 'Sable',
+    kind: 'Real-time chat app',
+    summary:
+      'A private messaging app with end-to-end encryption: the server relays messages but never sees what they say.',
+    built: [
+      'Messages, photos, files and voice notes encrypted on the device with AES-256-GCM',
+      'Peer-to-peer video calls over WebRTC, group chats, reactions and read receipts',
+      'Passkey sign-in, push notifications and a Socket.IO relay scaled with Redis',
+    ],
+    stack: ['React', 'TypeScript', 'Node.js', 'Socket.IO', 'WebRTC', 'Redis'],
+    live: 'https://sable-chat.vercel.app',
+    liveLabel: 'Try it live',
+    code: 'https://github.com/imshn/sable',
+    image: '/work/sable.webp',
+    imageSize: [1440, 900],
+    imageAlt: 'Sable sign-up screen: conversations that belong to no one else',
+  },
+  {
+    slug: 'claude-ide',
+    name: 'Claude IDE',
+    kind: 'Desktop app',
+    summary:
+      'A macOS code editor built around AI coding agents, where you review every change the agent makes line by line, block by block or file by file.',
+    built: [
+      'Native desktop app with an embedded code editor and terminal',
+      'Change review engine built on git, with diffs shown inline in the editor',
+      'Runs entirely on the local machine, with no keys or data leaving it',
+    ],
+    stack: ['Tauri', 'Rust', 'React', 'TypeScript', 'Monaco', 'xterm.js'],
+    live: '',
+    code: 'https://github.com/imshn/claude-ide',
+    spec: {
+      label: 'claude-ide / macOS',
+      lines: ['review  line · block · file · all', 'diffs  inline in the editor', 'built on  git plumbing', 'runs  100% local'],
+    },
+  },
+  {
+    slug: 'minicloud',
+    name: 'MiniCloud',
+    kind: 'Developer platform, in progress',
+    summary:
+      'A self-hosted deployment platform in the spirit of Vercel: connect a GitHub repository and it builds and runs the app in Docker.',
+    built: [
+      'GitHub repository import, with projects grouped into workspaces',
+      'Docker-based builds with build logs streamed live to the dashboard',
+      'Project dashboard with deployments, settings and environment variables',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Docker', 'Appwrite', 'GitHub API'],
+    live: '',
+    code: 'https://github.com/imshn/minicloud',
+    spec: {
+      label: 'minicloud / self-hosted deploys',
+      lines: ['git push  → build', 'docker  isolated builds', 'logs  streamed live', 'deploy  your own server'],
+    },
+  },
+];
+
+export const clientSites = [
+  {
+    name: 'Top Edge MediaWorks',
+    kind: 'Marketing agency website',
+    summary: 'Website for a digital marketing and AI creative agency, showcasing services and client results.',
+    live: 'https://www.topedgemediaworks.in',
+    image: '/work/topedge.webp',
+  },
+  {
+    name: 'Dalpat Provisions',
+    kind: 'B2B supplier website',
+    summary: 'Website for a bulk food supplier serving hotels, restaurants and caterers, built to bring in quote requests.',
+    live: 'https://www.dalpatprovisions.com',
+    image: '/work/dalpat.webp',
+  },
+  {
+    name: 'The Soirée Station',
+    kind: 'Event and wedding decor website',
+    summary: 'Website for an event and wedding decor studio, showcasing weddings, celebrations and commercial set-ups.',
+    live: 'https://imshn.github.io/tss/',
+    image: '/work/soiree.webp',
+  },
+  {
+    name: 'Pan India Logistics',
+    kind: 'Logistics company website',
+    summary: 'Website for a freight forwarding and logistics company, covering its services, network and fleet.',
+    live: 'https://www.panindia.net.in',
+    image: '/work/panindia.webp',
+  },
+];
+
+export const services = [
+  {
+    title: 'Web apps and SaaS',
+    body: 'Dashboards, customer portals and full SaaS products, from the first working version to the features that come after launch.',
+    points: ['Next.js, React, Node.js', 'Auth, payments, admin panels', 'PostgreSQL, MongoDB, Firebase'],
+  },
+  {
+    title: 'AI features',
+    body: 'Practical AI inside your product: generation, chat, document processing and automations that save your team real time.',
+    points: ['OpenAI and Claude APIs', 'LLM workflows and agents', 'Python and FastAPI services'],
+  },
+  {
+    title: 'Shopify stores',
+    body: 'Stores that look like your brand and sell well, with custom sections and the apps you actually need.',
+    points: ['Custom themes and sections', 'Store setup and migration', 'Speed and conversion fixes'],
+  },
+  {
+    title: 'Business websites',
+    body: 'Fast, search-friendly websites for companies that need to look credible and turn visitors into enquiries.',
+    points: ['Design and build', 'SEO foundations', 'Content you can edit'],
+  },
+  {
+    title: 'Mobile apps',
+    body: 'Cross-platform apps for iOS and Android that share code and backend with your web product.',
+    points: ['React Native', 'Shared API and auth', 'Store submission support'],
+  },
+];
+
+export const process = [
+  {
+    title: 'Scope and fixed quote',
+    body: 'We talk through what the business needs. You get a written scope, milestones and a fixed price before any work starts.',
+  },
+  {
+    title: 'Preview from day one',
+    body: 'You get a live preview link from the first day, with updates every one to two days, so there are no surprises.',
+  },
+  {
+    title: 'Milestones you can test',
+    body: 'Each milestone ends with something working that you can click through and sign off before the next one starts.',
+  },
+  {
+    title: 'Clean handover',
+    body: 'Typed, documented code in your own accounts, plus a short walkthrough video, so you are never stuck with me.',
+  },
+];
+
+export const experience = [
+  { place: 'Umber', role: 'Software Engineer' },
+  { place: 'Pragiti, Inc.', role: 'Full Stack Developer' },
+  { place: 'IIT Madras', role: 'BS in Data Science and Applications' },
+];
+
+export const faqs = [
+  {
+    q: 'What kind of projects do you take on?',
+    a: 'Web apps and SaaS products, AI features inside existing products, Shopify stores, business websites and cross-platform mobile apps. I build the whole stack: front end, back end, database and deployment.',
+  },
+  {
+    q: 'How much does a project cost?',
+    a: 'Every project gets a fixed price, quoted after a short call about scope. You see the milestones and the total before any work starts, so there are no surprise invoices.',
+  },
+  {
+    q: 'How long does a project take?',
+    a: 'It depends on scope. Your quote includes a timeline broken into milestones, and you get a live preview link from the first day so you can follow progress.',
+  },
+  {
+    q: 'Do you work with clients outside India?',
+    a: 'Yes. I work remotely with clients worldwide, on UTC+5:30, and keep regular updates in writing so time zones never slow a project down.',
+  },
+  {
+    q: 'Can you take over or fix an existing codebase?',
+    a: 'Yes. I can review an existing React, Next.js, Node.js or Python project, fix what is broken and keep building on it.',
+  },
+  {
+    q: 'Who owns the code when the project is done?',
+    a: 'You do. The code lives in your own GitHub and hosting accounts, and you get a short walkthrough video at handover.',
+  },
+  {
+    q: 'How do we get started?',
+    a: 'Email me, message me on WhatsApp or hire me through Upwork with a few lines about what you want to build. I reply with questions, a plan and a fixed quote.',
+  },
+];
