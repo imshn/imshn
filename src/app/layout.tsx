@@ -1,56 +1,44 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
+import { Geist, Geist_Mono } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
-import Providers from './providers';
+
+const sans = Geist({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
+const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
 
 const siteUrl = 'https://imshn.vercel.app';
+const title = 'Mohammed Shahnawaz | Full-stack developer for web apps, SaaS and Shopify';
+const description =
+  'Full-stack developer building web apps, SaaS products, AI features and Shopify stores with Next.js, React, Node.js and Python. Working remotely with clients worldwide.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'SaaS Development for Startups | Mohammed Shahnawaz',
-  description:
-    'SaaS MVP and fullstack development for startups. Build fast, scale reliably, and launch with confidence.',
-  keywords: [
-    'SaaS development',
-    'SaaS MVP development',
-    'fullstack developer for startups',
-    'build SaaS product',
-    'scalable backend development',
-    'MVP development for startups',
-    'API development',
-    'startup product development'
-  ],
-  alternates: {
-    canonical: '/'
-  },
+  title,
+  description,
+  alternates: { canonical: '/' },
   openGraph: {
-    title: 'SaaS Development for Startups',
-    description:
-      'Build your SaaS product faster with MVP development, fullstack engineering, and scalable backend systems.',
+    title,
+    description,
     url: '/',
     siteName: 'Mohammed Shahnawaz',
-    images: [{ url: '/portfolio.png' }],
-    type: 'website'
+    type: 'website',
   },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'SaaS Development for Startups',
-    description: 'Launch your SaaS MVP faster and scale with reliable fullstack systems.',
-    images: ['/portfolio.png']
-  },
-  verification: {
-    google: 'x7X_3UeYU9912nqoI'
-  },
-  other: {
-    'msvalidate.01': '9B9FBB5C88DED97B631F30B0C81E3248'
-  }
+  twitter: { card: 'summary_large_image', title, description },
+  verification: { google: 'x7X_3UeYU9912nqoI' },
+  other: { 'msvalidate.01': '9B9FBB5C88DED97B631F30B0C81E3248' },
+};
+
+export const viewport: Viewport = {
+  themeColor: '#FAFAF8',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <head>
-        <Script id="gtm-script" strategy="beforeInteractive">
+        <Script id="gtm-script" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -67,7 +55,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             style={{ display: 'none', visibility: 'hidden' }}
           />
         </noscript>
-        <Providers>{children}</Providers>
+        {children}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
