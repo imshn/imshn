@@ -1,13 +1,12 @@
 import type { MetadataRoute } from 'next';
 
-export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://imshn.vercel.app';
+const site = 'https://imshn.vercel.app';
+const aiCrawlers = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'];
 
+export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/'
-    },
-    sitemap: `${baseUrl}/sitemap.xml`
+    rules: [{ userAgent: '*', allow: '/' }, ...aiCrawlers.map((userAgent) => ({ userAgent, allow: '/' }))],
+    sitemap: `${site}/sitemap.xml`,
+    host: site,
   };
 }

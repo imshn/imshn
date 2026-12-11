@@ -9,15 +9,35 @@ const sans = Geist({ subsets: ['latin'], variable: '--font-sans', display: 'swap
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
 
 const siteUrl = 'https://imshn.vercel.app';
-const title = 'Mohammed Shahnawaz | Full-stack developer for web apps, SaaS and Shopify';
+const title = 'Mohammed Shahnawaz | Freelance Full-Stack Developer for Next.js, SaaS, AI and Shopify';
 const description =
-  'Full-stack developer building web apps, SaaS products, AI features and Shopify stores with Next.js, React, Node.js and Python. Working remotely with clients worldwide.';
+  'Hire a freelance full-stack developer with 6+ years of experience. I build web apps, SaaS products, AI features and Shopify stores with Next.js, React, Node.js and Python, for clients worldwide.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+  applicationName: 'Mohammed Shahnawaz',
+  authors: [{ name: 'Mohammed Shahnawaz', url: siteUrl }],
+  creator: 'Mohammed Shahnawaz',
+  keywords: [
+    'freelance full-stack developer',
+    'hire Next.js developer',
+    'SaaS developer',
+    'React developer',
+    'Shopify developer',
+    'AI integration developer',
+    'Node.js developer',
+    'web app development',
+    'Mohammed Shahnawaz',
+  ],
   alternates: { canonical: '/' },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+  },
+  category: 'technology',
   openGraph: {
     title,
     description,

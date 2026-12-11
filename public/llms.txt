@@ -1,0 +1,31 @@
+# Mohammed Shahnawaz
+
+> Freelance full-stack developer with 6+ years of experience, building production software since 2020. He builds web apps, SaaS products, AI features, Shopify stores, business websites and cross-platform mobile apps for clients worldwide, working remotely on UTC+5:30. BS in Data Science and Applications from IIT Madras. Currently a software engineer at Umber; previously a full stack developer at Pragiti.
+
+## Services
+- Web apps and SaaS: Next.js, React, Node.js, auth, payments, admin panels, PostgreSQL, MongoDB, Firebase
+- AI features: OpenAI and Claude APIs, LLM workflows, Python and FastAPI services
+- Shopify stores: custom themes and sections, store setup and migration
+- Business websites: design, build and SEO foundations
+- Mobile apps: React Native, sharing an API and auth with the web product
+
+## How he works
+- Fixed-price quote with written scope and milestones before work starts
+- Live preview link from day one, updates every one to two days
+- Code delivered in the client's own accounts, with a walkthrough video
+
+## Selected work
+- [MAKE MINE](https://makemine.in): Shopify store for a vegan, cruelty-free beauty and fragrance brand, built from scratch
+- [PitchGenie](https://pitchgenie-nu.vercel.app): AI outreach SaaS for personalised cold email and LinkedIn sequences (Next.js, Firebase, OpenAI, Razorpay)
+- Crypto Portfolio Tracker: multi-portfolio tracker with tax-lot accounting (Next.js, FastAPI, Clerk, PostgreSQL)
+- [Sable](https://sable-chat.vercel.app): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
+- [Claude IDE](https://github.com/imshn/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
+- [MiniCloud](https://github.com/imshn/minicloud): self-hosted deployment platform, in progress (Next.js, Docker)
+- Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pan India Logistics](https://www.panindia.net.in)
+
+## Contact
+- Website: https://imshn.vercel.app
+- Email: shahnawaz28april@gmail.com
+- Upwork: https://www.upwork.com/freelancers/~010f79118513a7fb6d
+- GitHub: https://github.com/imshn
+- LinkedIn: https://www.linkedin.com/in/iamshn/

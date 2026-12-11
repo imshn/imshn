@@ -20,8 +20,11 @@ export type Project = {
   built: string[];
   stack: string[];
   live: string;
+  liveLabel?: string;
+  extra?: { label: string; url: string };
   code: string;
   image?: string;
+  imageSize?: [number, number];
   imageAlt?: string;
   spec?: { label: string; lines: string[] };
 };
@@ -42,6 +45,7 @@ export const featured: Project[] = [
     live: 'https://makemine.in',
     code: '',
     image: '/work/makemine.webp',
+    imageSize: [1440, 813],
     imageAlt: 'MAKE MINE storefront home page showing the lipstick bag charm collection',
   },
   {
@@ -56,12 +60,13 @@ export const featured: Project[] = [
       'Teams, usage credits and subscription billing with Razorpay',
     ],
     stack: ['Next.js', 'TypeScript', 'Firebase', 'OpenAI', 'Razorpay'],
-    live: '', // TODO: add https://pitchgenie.in once its SSL certificate is fixed
+    live: 'https://pitchgenie-nu.vercel.app',
+    liveLabel: 'View website',
+    extra: { label: 'Open the app', url: 'https://apppitchgenie.vercel.app' },
     code: '',
-    spec: {
-      label: 'pitchgenie / ai outreach',
-      lines: ['generate → personalise → sequence', 'imap inbox · open + click tracking', 'credits · razorpay billing', 'team workspaces'],
-    },
+    image: '/work/pitchgenie.webp',
+    imageSize: [1440, 900],
+    imageAlt: 'PitchGenie landing page: the AI outreach tool that actually gets replies',
   },
   {
     slug: 'crypto-tracker',
@@ -75,7 +80,7 @@ export const featured: Project[] = [
       'Typed FastAPI backend with Clerk authentication and a hosted SQL database',
     ],
     stack: ['Next.js', 'FastAPI', 'Python', 'SQLModel', 'Clerk', 'PostgreSQL'],
-    live: '', // TODO: add the live demo link
+    live: '', // TODO: add the live demo link once the client shares it
     code: '',
     spec: {
       label: 'portfolio / tax lots',
@@ -94,12 +99,12 @@ export const featured: Project[] = [
       'Passkey sign-in, push notifications and a Socket.IO relay scaled with Redis',
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'Socket.IO', 'WebRTC', 'Redis'],
-    live: '', // TODO: add https://sable-chat.vercel.app once the project is unpaused
+    live: 'https://sable-chat.vercel.app',
+    liveLabel: 'Try it live',
     code: 'https://github.com/imshn/sable',
-    spec: {
-      label: 'sable / end-to-end encrypted',
-      lines: ['aes-256-gcm  per conversation', 'webrtc  p2p video calls', 'passkeys  webauthn sign-in', 'server  never sees plaintext'],
-    },
+    image: '/work/sable.webp',
+    imageSize: [1440, 900],
+    imageAlt: 'Sable sign-up screen: conversations that belong to no one else',
   },
   {
     slug: 'claude-ide',
@@ -120,6 +125,25 @@ export const featured: Project[] = [
       lines: ['review  line · block · file · all', 'diffs  inline in the editor', 'built on  git plumbing', 'runs  100% local'],
     },
   },
+  {
+    slug: 'minicloud',
+    name: 'MiniCloud',
+    kind: 'Developer platform, in progress',
+    summary:
+      'A self-hosted deployment platform in the spirit of Vercel: connect a GitHub repository and it builds and runs the app in Docker.',
+    built: [
+      'GitHub repository import, with projects grouped into workspaces',
+      'Docker-based builds with build logs streamed live to the dashboard',
+      'Project dashboard with deployments, settings and environment variables',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Docker', 'Appwrite', 'GitHub API'],
+    live: '',
+    code: 'https://github.com/imshn/minicloud',
+    spec: {
+      label: 'minicloud / self-hosted deploys',
+      lines: ['git push  → build', 'docker  isolated builds', 'logs  streamed live', 'deploy  your own server'],
+    },
+  },
 ];
 
 export const clientSites = [
@@ -136,6 +160,13 @@ export const clientSites = [
     summary: 'Website for a bulk food supplier serving hotels, restaurants and caterers, built to bring in quote requests.',
     live: 'https://www.dalpatprovisions.com',
     image: '/work/dalpat.webp',
+  },
+  {
+    name: 'The Soirée Station',
+    kind: 'Event and wedding decor website',
+    summary: 'Website for an event and wedding decor studio, showcasing weddings, celebrations and commercial set-ups.',
+    live: 'https://imshn.github.io/tss/',
+    image: '/work/soiree.webp',
   },
   {
     name: 'Pan India Logistics',
@@ -197,4 +228,35 @@ export const experience = [
   { place: 'Umber', role: 'Software Engineer' },
   { place: 'Pragiti, Inc.', role: 'Full Stack Developer' },
   { place: 'IIT Madras', role: 'BS in Data Science and Applications' },
+];
+
+export const faqs = [
+  {
+    q: 'What kind of projects do you take on?',
+    a: 'Web apps and SaaS products, AI features inside existing products, Shopify stores, business websites and cross-platform mobile apps. I build the whole stack: front end, back end, database and deployment.',
+  },
+  {
+    q: 'How much does a project cost?',
+    a: 'Every project gets a fixed price, quoted after a short call about scope. You see the milestones and the total before any work starts, so there are no surprise invoices.',
+  },
+  {
+    q: 'How long does a project take?',
+    a: 'It depends on scope. Your quote includes a timeline broken into milestones, and you get a live preview link from the first day so you can follow progress.',
+  },
+  {
+    q: 'Do you work with clients outside India?',
+    a: 'Yes. I work remotely with clients worldwide, on UTC+5:30, and keep regular updates in writing so time zones never slow a project down.',
+  },
+  {
+    q: 'Can you take over or fix an existing codebase?',
+    a: 'Yes. I can review an existing React, Next.js, Node.js or Python project, fix what is broken and keep building on it.',
+  },
+  {
+    q: 'Who owns the code when the project is done?',
+    a: 'You do. The code lives in your own GitHub and hosting accounts, and you get a short walkthrough video at handover.',
+  },
+  {
+    q: 'How do we get started?',
+    a: 'Email me, message me on WhatsApp or hire me through Upwork with a few lines about what you want to build. I reply with questions, a plan and a fixed quote.',
+  },
 ];

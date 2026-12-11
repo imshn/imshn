@@ -5,6 +5,7 @@ const links = [
   { href: '#services', label: 'Services' },
   { href: '#process', label: 'Process' },
   { href: '#about', label: 'About' },
+  { href: '#faq', label: 'FAQ' },
 ];
 
 export default function Header() {

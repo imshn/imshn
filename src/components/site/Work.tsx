@@ -30,13 +30,19 @@ function SpecPanel({ project }: { project: Project }) {
 }
 
 function ProjectLinks({ project }: { project: Project }) {
-  if (!project.live && !project.code) return null;
+  if (!project.live && !project.code && !project.extra) return null;
   return (
     <div className="mt-7 flex flex-wrap gap-5 text-sm font-medium">
       {project.live && (
         <a href={project.live} target="_blank" rel="noopener noreferrer" className="link-arrow">
-          View live <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          <span className="sr-only"> {project.name} (opens in a new tab)</span>
+          {project.liveLabel ?? 'View live'} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          <span className="sr-only"> for {project.name} (opens in a new tab)</span>
+        </a>
+      )}
+      {project.extra && (
+        <a href={project.extra.url} target="_blank" rel="noopener noreferrer" className="link-arrow">
+          {project.extra.label} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          <span className="sr-only"> for {project.name} (opens in a new tab)</span>
         </a>
       )}
       {project.code && (
@@ -76,8 +82,8 @@ export default function Work() {
                     <Image
                       src={project.image}
                       alt={project.imageAlt ?? ''}
-                      width={1440}
-                      height={813}
+                      width={project.imageSize?.[0] ?? 1440}
+                      height={project.imageSize?.[1] ?? 900}
                       sizes="(min-width: 768px) 58vw, 100vw"
                       className="h-auto w-full"
                       priority={i === 0}
@@ -122,11 +128,11 @@ export default function Work() {
             <div>
               <p className="eyebrow">Client websites</p>
               <h3 className="mt-3 text-2xl font-semibold tracking-[-0.02em] text-ink md:text-3xl">
-                Live sites for businesses in India.
+                Websites built for real businesses.
               </h3>
             </div>
           </div>
-          <div className="mt-10 grid gap-8 md:grid-cols-3">
+          <div className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
             {clientSites.map((site) => (
               <a
                 key={site.name}
@@ -141,7 +147,7 @@ export default function Work() {
                     alt={`${site.name} website home page`}
                     width={1200}
                     height={750}
-                    sizes="(min-width: 768px) 33vw, 100vw"
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02] motion-reduce:transition-none"
                   />
                 </div>
