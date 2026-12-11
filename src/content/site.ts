@@ -194,7 +194,7 @@ export const process = [
 ];
 
 export const experience = [
-  { place: 'Vyomr', role: 'Software Engineer' },
+  { place: 'Umber', role: 'Software Engineer' },
   { place: 'Pragiti, Inc.', role: 'Full Stack Developer' },
   { place: 'IIT Madras', role: 'BS in Data Science and Applications' },
 ];
