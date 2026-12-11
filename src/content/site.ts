@@ -155,13 +155,6 @@ export const clientSites = [
     image: '/work/topedge.webp',
   },
   {
-    name: 'Pace Branding',
-    kind: 'Brand agency website',
-    summary: 'Website for a brand management agency, presenting its discovery, development and refinement process to new clients.',
-    live: 'https://www.pacebranding.in',
-    image: '/work/pace.webp',
-  },
-  {
     name: 'Dalpat Provisions',
     kind: 'B2B supplier website',
     summary: 'Website for a bulk food supplier serving hotels, restaurants and caterers, built to bring in quote requests.',
@@ -176,11 +169,11 @@ export const clientSites = [
     image: '/work/soiree.webp',
   },
   {
-    name: 'Pan India Logistics',
-    kind: 'Logistics company website',
-    summary: 'Website for a freight forwarding and logistics company, covering its services, network and fleet.',
-    live: 'https://www.panindia.net.in',
-    image: '/work/panindia.webp',
+    name: 'Pace Branding',
+    kind: 'Brand agency website',
+    summary: 'Website for a brand management agency, presenting its discovery, development and refinement process to new clients.',
+    live: 'https://www.pacebranding.in',
+    image: '/work/pace.webp',
   },
 ];
 

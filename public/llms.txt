@@ -21,7 +21,7 @@
 - [Sable](https://sable-chat.vercel.app): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
 - [Claude IDE](https://github.com/imshn/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
 - [MiniCloud](https://github.com/imshn/minicloud): self-hosted deployment platform, in progress (Next.js, Docker)
-- Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Pace Branding](https://www.pacebranding.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pan India Logistics](https://www.panindia.net.in)
+- Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
 
 ## Contact
 - Website: https://imshn.vercel.app
