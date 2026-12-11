@@ -16,8 +16,8 @@ export default function Hero() {
       </h1>
 
       <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-        I&apos;m {profile.name}, a full-stack developer with four years of production experience in React, Next.js,
-        Node.js and Python. I work with founders and businesses worldwide, from the first scope to launch and the
+        I&apos;m {profile.name}, a full-stack developer who has been shipping production software with React, Next.js,
+        Node.js and Python since 2020. I work with founders and businesses worldwide, from the first scope to launch and the
         features that come after.
       </p>
 
@@ -37,7 +37,7 @@ export default function Hero() {
         </div>
         <div>
           <dt className="eyebrow">Experience</dt>
-          <dd className="mt-2 text-[15px] text-ink">4 years shipping production code</dd>
+          <dd className="mt-2 text-[15px] text-ink">6+ years, shipping since 2020</dd>
         </div>
         <div>
           <dt className="eyebrow">Works</dt>

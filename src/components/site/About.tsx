@@ -23,7 +23,7 @@ export function About() {
           <h2 className="section-title">I build software the way a product owner would want it built.</h2>
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted">
             <p>
-              I&apos;ve spent four years as a software engineer shipping React and Next.js front ends, Node.js and
+              Since 2020 I&apos;ve worked as a software engineer, shipping React and Next.js front ends, Node.js and
               Python back ends, and the databases and integrations behind them. Alongside that, I studied data science
               at IIT Madras, which is where my interest in AI features comes from.
             </p>
