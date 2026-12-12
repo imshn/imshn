@@ -103,7 +103,7 @@ export default async function ServicePage({ params }: Props) {
         <section className="border-t border-line bg-white">
           <div className="wrap py-20 md:py-28">
             <p className="eyebrow">What is included</p>
-            <h2 className="section-title mt-4 max-w-3xl">What you get with {s.name.toLowerCase()}.</h2>
+            <h2 className="section-title mt-4 max-w-3xl">What you get.</h2>
             <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
               {s.included.map((i) => (
                 <div key={i.title} className="bg-paper p-8">
@@ -188,7 +188,7 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
 
-        <FaqList faqs={s.faqs} title={`Questions about ${s.name.toLowerCase()}.`} />
+        <FaqList faqs={s.faqs} />
 
         <section className="border-t border-line">
           <div className="wrap grid gap-12 py-20 md:grid-cols-2 md:py-24">
