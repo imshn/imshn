@@ -1,5 +1,9 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import { servicePages } from '@/content/services';
+import { posts } from '@/content/posts';
+import { featured } from '@/content/site';
 import { experience, profile } from '@/content/site';
 import ContactForm from './ContactForm';
 import CalendlyButton from './CalendlyButton';
@@ -84,7 +88,55 @@ export function Contact() {
             </div>
           </div>
         </div>
-        <div className="mt-20 flex flex-col justify-between gap-6 border-t border-paper/15 pt-8 text-sm text-paper/60 md:flex-row">
+        <nav aria-label="Footer" className="mt-20 grid gap-10 border-t border-paper/15 pt-12 text-sm sm:grid-cols-3">
+          <div>
+            <p className="eyebrow !text-paper/50">Services</p>
+            <ul className="mt-4 space-y-2.5">
+              {servicePages.map((s) => (
+                <li key={s.slug}>
+                  <Link href={`/services/${s.slug}`} className="text-paper/70 transition-colors hover:text-paper">
+                    {s.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <p className="eyebrow !text-paper/50">Work</p>
+            <ul className="mt-4 space-y-2.5">
+              {featured.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/work/${p.slug}`} className="text-paper/70 transition-colors hover:text-paper">
+                    {p.name}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/work" className="text-paper/70 transition-colors hover:text-paper">
+                  All work and client websites
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p className="eyebrow !text-paper/50">Guides</p>
+            <ul className="mt-4 space-y-2.5">
+              {posts.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/blog/${p.slug}`} className="text-paper/70 transition-colors hover:text-paper">
+                    {p.title.split(':')[0]}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/blog" className="text-paper/70 transition-colors hover:text-paper">
+                  All posts
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <div className="mt-12 flex flex-col justify-between gap-6 border-t border-paper/15 pt-8 text-sm text-paper/60 md:flex-row">
           <p>
             © {new Date().getFullYear()} {profile.name}. Working remotely with clients worldwide.
           </p>

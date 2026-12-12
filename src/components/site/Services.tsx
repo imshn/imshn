@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { process, services } from '@/content/site';
 
 export function Services() {
@@ -9,13 +10,20 @@ export function Services() {
         <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <div key={s.title} className="bg-paper p-8">
-              <h3 className="text-lg font-semibold tracking-tight text-ink">{s.title}</h3>
+              <h3 className="text-lg font-semibold tracking-tight text-ink">
+                <Link href={`/services/${s.slug}`} className="hover:underline hover:underline-offset-4">
+                  {s.title}
+                </Link>
+              </h3>
               <p className="mt-3 text-[15px] leading-relaxed text-muted">{s.body}</p>
               <ul className="mt-6 space-y-2 font-mono text-[12.5px] text-ink/80">
                 {s.points.map((p) => (
                   <li key={p}>{p}</li>
                 ))}
               </ul>
+              <Link href={`/services/${s.slug}`} className="link-arrow mt-6 text-sm font-medium">
+                More about {s.title.toLowerCase()}
+              </Link>
             </div>
           ))}
           <div className="flex flex-col justify-between bg-ink p-8 text-paper">
@@ -23,9 +31,14 @@ export function Services() {
             <p className="mt-3 text-[15px] leading-relaxed text-paper/70">
               Send me the problem, not the spec. I&apos;ll reply with a plan and a price.
             </p>
-            <a href="#contact" className="mt-6 inline-flex text-sm font-medium underline underline-offset-4">
-              Get in touch
-            </a>
+            <div className="mt-6 flex flex-col items-start gap-3 text-sm font-medium">
+              <a href="/#contact" className="underline underline-offset-4">
+                Get in touch
+              </a>
+              <Link href="/services" className="underline underline-offset-4">
+                See all services
+              </Link>
+            </div>
           </div>
         </div>
       </div>

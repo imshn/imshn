@@ -183,26 +183,31 @@ export const clientSites = [
 export const services = [
   {
     title: 'Web apps and SaaS',
+    slug: 'mvp-development',
     body: 'Dashboards, customer portals and full SaaS products, from the first working version to the features that come after launch.',
     points: ['Next.js, React, Node.js', 'Auth, payments, admin panels', 'PostgreSQL, MongoDB, Firebase'],
   },
   {
     title: 'AI features',
+    slug: 'ai-integration',
     body: 'Practical AI inside your product: generation, chat, document processing and automations that save your team real time.',
     points: ['OpenAI and Claude APIs', 'LLM workflows and agents', 'Python and FastAPI services'],
   },
   {
     title: 'Shopify stores',
+    slug: 'shopify-development',
     body: 'Stores that look like your brand and sell well, with custom sections and the apps you actually need.',
     points: ['Custom themes and sections', 'Store setup and migration', 'Speed and conversion fixes'],
   },
   {
     title: 'Business websites',
+    slug: 'business-websites',
     body: 'Fast, search-friendly websites for companies that need to look credible and turn visitors into enquiries.',
     points: ['Design and build', 'SEO foundations', 'Content you can edit'],
   },
   {
     title: 'Mobile apps',
+    slug: 'mobile-app-development',
     body: 'Cross-platform apps for iOS and Android that share code and backend with your web product.',
     points: ['React Native', 'Shared API and auth', 'Store submission support'],
   },

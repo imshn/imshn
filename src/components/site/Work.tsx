@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { clientSites, featured, type Project } from '@/content/site';
 
@@ -118,6 +119,9 @@ export default function Work() {
                   ))}
                 </ul>
                 <ProjectLinks project={project} />
+                <Link href={`/work/${project.slug}`} className="mt-5 inline-flex text-sm font-medium text-accent underline underline-offset-4">
+                  Read the {project.name} case study
+                </Link>
               </div>
             </article>
           ))}

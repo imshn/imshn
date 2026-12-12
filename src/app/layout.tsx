@@ -9,9 +9,9 @@ const sans = Geist({ subsets: ['latin'], variable: '--font-sans', display: 'swap
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
 
 const siteUrl = 'https://imshn.vercel.app';
-const title = 'Mohammed Shahnawaz | Freelance Full-Stack Developer for Next.js, SaaS, AI and Shopify';
+const title = 'Hire a Freelance Full-Stack Developer | Mohammed Shahnawaz';
 const description =
-  'Hire a freelance full-stack developer with 6+ years of experience. I build web apps, SaaS products, AI features and Shopify stores with Next.js, React, Node.js and Python, for clients worldwide.';
+  'Freelance full-stack developer with 6+ years of experience. I build MVPs, SaaS products, web apps, AI features and Shopify stores for clients worldwide.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   creator: 'Mohammed Shahnawaz',
   keywords: [
     'freelance full-stack developer',
+    'hire full stack developer',
+    'MVP development',
+    'hire developer in India',
     'hire Next.js developer',
     'SaaS developer',
     'React developer',

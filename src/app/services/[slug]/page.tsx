@@ -1,0 +1,228 @@
+import Image from 'next/image';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { ArrowUpRight } from 'lucide-react';
+import Header from '@/components/site/Header';
+import Breadcrumbs from '@/components/site/Breadcrumbs';
+import FaqList from '@/components/site/FaqList';
+import JsonLd from '@/components/site/JsonLd';
+import CalendlyButton from '@/components/site/CalendlyButton';
+import { Contact } from '@/components/site/About';
+import { getService, servicePages } from '@/content/services';
+import { posts } from '@/content/posts';
+import { clientSites, featured } from '@/content/site';
+import { breadcrumbNode, businessNode, faqNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
+
+type Props = { params: Promise<{ slug: string }> };
+
+export function generateStaticParams() {
+  return servicePages.map((s) => ({ slug: s.slug }));
+}
+
+export const dynamicParams = false;
+
+export async function generateMetadata({ params }: Props) {
+  const { slug } = await params;
+  const s = getService(slug);
+  if (!s) return {};
+  return pageMetadata({ title: s.metaTitle, description: s.metaDescription, path: `/services/${s.slug}` });
+}
+
+export default async function ServicePage({ params }: Props) {
+  const { slug } = await params;
+  const s = getService(slug);
+  if (!s) notFound();
+  const path = `/services/${s.slug}`;
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Services', path: '/services' },
+    { name: s.name, path },
+  ];
+  const projects = featured.filter((p) => s.proof.includes(p.slug));
+  const sites = clientSites.filter((c) => s.proof.includes(c.name));
+  const related = s.related.map(getService).filter(Boolean);
+  const guides = posts.filter((p) => p.service === s.slug);
+
+  const data = graph(
+    {
+      '@type': 'WebPage',
+      '@id': `${siteUrl}${path}#page`,
+      url: `${siteUrl}${path}`,
+      name: s.metaTitle,
+      description: s.metaDescription,
+      isPartOf: { '@id': ids.website },
+      mainEntity: { '@id': `${siteUrl}${path}#service` },
+    },
+    {
+      '@type': 'Service',
+      '@id': `${siteUrl}${path}#service`,
+      name: s.name,
+      serviceType: s.name,
+      description: s.answer,
+      url: `${siteUrl}${path}`,
+      provider: { '@id': ids.business },
+      areaServed: businessNode.areaServed,
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: `${s.name}: what is included`,
+        itemListElement: s.included.map((i) => ({
+          '@type': 'Offer',
+          itemOffered: { '@type': 'Service', name: i.title, description: i.body },
+        })),
+      },
+    },
+    faqNode(s.faqs, path),
+    businessNode,
+    personNode,
+    breadcrumbNode(crumbs),
+  );
+
+  return (
+    <>
+      <Header />
+      <main>
+        <section className="wrap pb-16 pt-14 md:pb-24 md:pt-20">
+          <Breadcrumbs items={crumbs} />
+          <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ink md:text-6xl">
+            {s.h1}
+          </h1>
+          <p className="mt-7 max-w-3xl text-xl leading-relaxed text-ink">{s.answer}</p>
+          <div className="mt-6 max-w-3xl space-y-5 text-lg leading-relaxed text-muted">
+            {s.intro.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
+          <div className="mt-10 flex flex-wrap items-center gap-3">
+            <a href="#contact" className="btn btn-dark">
+              Get a fixed quote
+            </a>
+            <CalendlyButton className="btn btn-light">Book a 30-min call</CalendlyButton>
+          </div>
+        </section>
+
+        <section className="border-t border-line bg-white">
+          <div className="wrap py-20 md:py-28">
+            <p className="eyebrow">What is included</p>
+            <h2 className="section-title mt-4 max-w-3xl">What you get with {s.name.toLowerCase()}.</h2>
+            <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+              {s.included.map((i) => (
+                <div key={i.title} className="bg-paper p-8">
+                  <h3 className="text-lg font-semibold tracking-tight text-ink">{i.title}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted">{i.body}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="border-t border-line">
+          <div className="wrap py-20 md:py-28">
+            <p className="eyebrow">Proof</p>
+            <h2 className="section-title mt-4 max-w-3xl">{s.proofNote}</h2>
+            <ul className="mt-12 grid gap-8 md:grid-cols-2">
+              {projects.map((p) => (
+                <li key={p.slug} className="rounded-2xl border border-line bg-white p-6">
+                  {p.image && (
+                    <Image
+                      src={p.image}
+                      alt={p.imageAlt ?? ''}
+                      width={p.imageSize?.[0] ?? 1440}
+                      height={p.imageSize?.[1] ?? 900}
+                      sizes="(min-width: 768px) 45vw, 100vw"
+                      className="mb-6 h-auto w-full rounded-xl border border-line"
+                    />
+                  )}
+                  <p className="eyebrow">{p.kind}</p>
+                  <h3 className="mt-2 text-xl font-semibold tracking-tight text-ink">
+                    <Link href={`/work/${p.slug}`} className="hover:underline hover:underline-offset-4">
+                      {p.name}
+                    </Link>
+                  </h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted">{p.summary}</p>
+                  <Link href={`/work/${p.slug}`} className="link-arrow mt-5 text-sm font-medium">
+                    Read the case study
+                  </Link>
+                </li>
+              ))}
+              {sites.map((c) => (
+                <li key={c.name} className="rounded-2xl border border-line bg-white p-6">
+                  <Image
+                    src={c.image}
+                    alt={`${c.name} website home page`}
+                    width={1200}
+                    height={750}
+                    sizes="(min-width: 768px) 45vw, 100vw"
+                    className="mb-6 h-auto w-full rounded-xl border border-line"
+                  />
+                  <p className="eyebrow">{c.kind}</p>
+                  <h3 className="mt-2 text-xl font-semibold tracking-tight text-ink">{c.name}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted">{c.summary}</p>
+                  <a href={c.live} target="_blank" rel="noopener noreferrer" className="link-arrow mt-5 text-sm font-medium">
+                    Visit the website <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="border-t border-line bg-white">
+          <div className="wrap py-20 md:py-28">
+            <p className="eyebrow">How I work</p>
+            <h2 className="section-title mt-4 max-w-3xl">Clear scope, fixed prices and progress you can see.</h2>
+            <ol className="mt-12 grid gap-10 md:grid-cols-4 md:gap-8">
+              {[
+                ['Scope and fixed quote', 'A short call, then a written scope, milestones and a fixed price before any work starts.'],
+                ['Preview from day one', 'A live preview link from the first day, with written updates every one to two days.'],
+                ['Milestones you can test', 'Each milestone ends with something working that you click through and sign off.'],
+                ['Clean handover', 'Documented code in your own accounts, plus a short walkthrough video.'],
+              ].map(([t, b], i) => (
+                <li key={t} className="border-t border-ink pt-6">
+                  <span className="font-mono text-xs text-muted">{String(i + 1).padStart(2, '0')}</span>
+                  <h3 className="mt-3 text-lg font-semibold tracking-tight text-ink">{t}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted">{b}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <FaqList faqs={s.faqs} title={`Questions about ${s.name.toLowerCase()}.`} />
+
+        <section className="border-t border-line">
+          <div className="wrap grid gap-12 py-20 md:grid-cols-2 md:py-24">
+            <div>
+              <p className="eyebrow">Related services</p>
+              <ul className="mt-6 space-y-3">
+                {related.map((r) => (
+                  <li key={r!.slug}>
+                    <Link href={`/services/${r!.slug}`} className="link-arrow text-lg font-medium">
+                      {r!.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {guides.length > 0 && (
+              <div>
+                <p className="eyebrow">Guides</p>
+                <ul className="mt-6 space-y-3">
+                  {guides.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={`/blog/${g.slug}`} className="link-arrow text-lg font-medium">
+                        {g.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        </section>
+        <Contact />
+      </main>
+      <JsonLd data={data} />
+    </>
+  );
+}
