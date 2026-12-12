@@ -127,7 +127,7 @@ export default async function PostPage({ params }: Props) {
                   <p className="mt-3 leading-relaxed text-paper/70">{service.answer}</p>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <Link href={`/services/${service.slug}`} className="btn bg-paper text-ink hover:bg-white">
-                      See {service.name.toLowerCase()}
+                      See the service
                     </Link>
                     <a href="#contact" className="btn btn-outline-light">
                       Get a fixed quote

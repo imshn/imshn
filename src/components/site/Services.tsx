@@ -22,7 +22,7 @@ export function Services() {
                 ))}
               </ul>
               <Link href={`/services/${s.slug}`} className="link-arrow mt-6 text-sm font-medium">
-                More about {s.title.toLowerCase()}
+                Learn more<span className="sr-only"> about {s.title}</span>
               </Link>
             </div>
           ))}
