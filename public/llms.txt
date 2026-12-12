@@ -1,31 +1,51 @@
 # Mohammed Shahnawaz
 
-> Freelance full-stack developer with 6+ years of experience, building production software since 2020. He builds web apps, SaaS products, AI features, Shopify stores, business websites and cross-platform mobile apps for clients worldwide, working remotely on UTC+5:30. BS in Data Science and Applications from IIT Madras. Currently a software engineer at Umber; previously a full stack developer at Pragiti.
+> Mohammed Shahnawaz (also known as Shaan) is a freelance full-stack developer with 6+ years of experience, building production software since 2020. He builds MVPs and SaaS products, Next.js and React web apps, AI features with the OpenAI and Claude APIs, Shopify stores, business websites and React Native mobile apps for clients in India, the US, the UK, the Gulf and worldwide, working remotely from India (UTC+5:30). Every project gets a written scope and a fixed price before work starts. BS in Data Science and Applications from IIT Madras. Currently a software engineer at Umber; previously a full stack developer at Pragiti.
+
+## Key facts
+- Name: Mohammed Shahnawaz (Shaan)
+- Role: freelance full-stack developer
+- Experience: 6+ years, shipping production software since 2020
+- Education: BS in Data Science and Applications, IIT Madras
+- Works: remotely, UTC+5:30, with clients worldwide
+- Stack: Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, MongoDB, Firebase, Shopify (Liquid), React Native, OpenAI and Claude APIs
+- Does not take: PHP, WordPress or WooCommerce work
+- Hire: directly by email, WhatsApp or a booked call, or through Upwork
 
 ## Services
-- Web apps and SaaS: Next.js, React, Node.js, auth, payments, admin panels, PostgreSQL, MongoDB, Firebase
-- AI features: OpenAI and Claude APIs, LLM workflows, Python and FastAPI services
-- Shopify stores: custom themes and sections, store setup and migration
-- Business websites: design, build and SEO foundations
-- Mobile apps: React Native, sharing an API and auth with the web product
+- [MVP and SaaS development](https://imshn.vercel.app/services/mvp-development): MVPs and full SaaS products for founders, with auth, teams, billing and deployment
+- [Next.js and React development](https://imshn.vercel.app/services/nextjs-development): custom web apps, dashboards, customer portals and real-time apps
+- [Shopify development](https://imshn.vercel.app/services/shopify-development): complete stores, custom themes and sections, store setup and migration
+- [AI integration](https://imshn.vercel.app/services/ai-integration): generation, chat, document processing and automations with OpenAI and Claude
+- [Business websites](https://imshn.vercel.app/services/business-websites): fast, SEO-ready websites built to bring in enquiries
+- [Mobile apps](https://imshn.vercel.app/services/mobile-app-development): React Native apps for iOS and Android sharing an API with the web product
+- [Hire a developer in India](https://imshn.vercel.app/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
 
 ## How he works
 - Fixed-price quote with written scope and milestones before work starts
-- Live preview link from day one, updates every one to two days
+- Live preview link from day one, written updates every one to two days
+- Milestones the client tests and signs off
 - Code delivered in the client's own accounts, with a walkthrough video
 
-## Selected work
-- [MAKE MINE](https://makemine.in): Shopify store for a vegan, cruelty-free beauty and fragrance brand, built from scratch
-- [PitchGenie](https://pitchgenie-nu.vercel.app): AI outreach SaaS for personalised cold email and LinkedIn sequences (Next.js, Firebase, OpenAI, Razorpay)
-- Crypto Portfolio Tracker: multi-portfolio tracker with tax-lot accounting (Next.js, FastAPI, Clerk, PostgreSQL)
-- [Sable](https://sable-chat.vercel.app): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
-- [Claude IDE](https://github.com/imshn/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
-- [MiniCloud](https://github.com/imshn/minicloud): self-hosted deployment platform, in progress (Next.js, Docker)
+## Case studies
+- [MAKE MINE](https://imshn.vercel.app/work/makemine): Shopify store for a vegan, cruelty-free beauty and fragrance brand, built from a blank theme to launch (live: https://makemine.in)
+- [PitchGenie](https://imshn.vercel.app/work/pitchgenie): AI outreach SaaS for personalised cold email and LinkedIn sequences (Next.js, Firebase, OpenAI, Razorpay)
+- [Crypto Portfolio Tracker](https://imshn.vercel.app/work/crypto-tracker): multi-portfolio tracker with tax-lot accounting (Next.js, FastAPI, Clerk, PostgreSQL)
+- [Sable](https://imshn.vercel.app/work/sable): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
+- [Claude IDE](https://imshn.vercel.app/work/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
+- [MiniCloud](https://imshn.vercel.app/work/minicloud): self-hosted deployment platform, in progress (Next.js, Docker)
 - Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
+
+## Guides
+- [How much does it cost to build an MVP?](https://imshn.vercel.app/blog/how-much-does-an-mvp-cost)
+- [How long does it take to build an MVP?](https://imshn.vercel.app/blog/how-long-does-it-take-to-build-an-mvp)
+- [Shopify vs WooCommerce](https://imshn.vercel.app/blog/shopify-vs-woocommerce)
+- [React Native vs Flutter](https://imshn.vercel.app/blog/react-native-vs-flutter)
 
 ## Contact
 - Website: https://imshn.vercel.app
 - Email: shahnawaz28april@gmail.com
+- Book a call: https://calendly.com/shahnawaz28april/30min
 - Upwork: https://www.upwork.com/freelancers/~010f79118513a7fb6d
 - GitHub: https://github.com/imshn
 - LinkedIn: https://www.linkedin.com/in/iamshn/

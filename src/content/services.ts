@@ -1,0 +1,311 @@
+// Service pages. Each one targets what buyers actually search for, and uses only true facts:
+// the projects on this site, the stack, and the way the work is run.
+
+export type ServicePage = {
+  slug: string;
+  /** Short name for cards, menus and breadcrumbs. */
+  name: string;
+  h1: string;
+  metaTitle: string;
+  metaDescription: string;
+  /** One plain sentence that answers "who builds this, and how". Shown first on the page. */
+  answer: string;
+  intro: string[];
+  included: { title: string; body: string }[];
+  /** Slugs from `featured` in site.ts, or client site names. */
+  proof: string[];
+  proofNote: string;
+  faqs: { q: string; a: string }[];
+  related: string[];
+};
+
+export const servicePages: ServicePage[] = [
+  {
+    slug: 'mvp-development',
+    name: 'MVP and SaaS development',
+    h1: 'MVP and SaaS development for founders',
+    metaTitle: 'MVP and SaaS Development | Freelance Full-Stack Developer',
+    metaDescription:
+      'Hire a freelance full-stack developer to build your MVP or SaaS product with Next.js, Node.js and Python. Fixed price, live preview from day one.',
+    answer:
+      'I build MVPs and SaaS products for founders as a freelance full-stack developer: one person covering the front end, back end, database, payments and deployment, on a fixed price agreed before work starts.',
+    intro: [
+      'An MVP has one job: put the core of your product in front of real users quickly, without cutting corners that you will pay for later. I scope it down to the workflow that proves the idea, build it on a stack that can grow with you, and keep everything in your own accounts from the first day.',
+      'I have been shipping production software since 2020. PitchGenie, on this site, is a full SaaS product I built end to end: AI generation, multi-step sequences, a shared inbox, teams, usage credits and subscription billing.',
+    ],
+    included: [
+      { title: 'Scoping and a fixed quote', body: 'A short call, then a written scope with milestones and a fixed price. You know the total before any work starts.' },
+      { title: 'Front end and product design', body: 'Next.js and React interfaces that are fast, accessible and easy to change as you learn from users.' },
+      { title: 'Back end and database', body: 'Node.js or Python (FastAPI) services with PostgreSQL, MongoDB or Firebase, typed end to end.' },
+      { title: 'Auth, teams and billing', body: 'Sign-in, roles, teams and subscription billing (Razorpay in PitchGenie, or the provider you prefer), so the product can charge from launch.' },
+      { title: 'AI features where they help', body: 'OpenAI or Claude API features built into the workflow, not bolted on, with sensible limits and costs.' },
+      { title: 'Deployment and handover', body: 'Deployed to your hosting, with documented code in your GitHub and a short walkthrough video at handover.' },
+    ],
+    proof: ['pitchgenie', 'crypto-tracker', 'minicloud'],
+    proofNote: 'SaaS products and web apps I have built end to end.',
+    faqs: [
+      {
+        q: 'How much does it cost to build an MVP?',
+        a: 'It depends on the number of user roles, integrations and screens in the first version. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
+      },
+      {
+        q: 'How long does an MVP take to build?',
+        a: 'A focused MVP built around one core workflow is usually a matter of weeks, not months. Your quote includes a timeline broken into milestones, and you get a live preview link from the first day.',
+      },
+      {
+        q: 'Which tech stack do you use for an MVP?',
+        a: 'Usually Next.js and TypeScript on the front end, Node.js or Python with FastAPI on the back end, and PostgreSQL or Firebase for data. I pick what fits the product and what your future team can hire for.',
+      },
+      {
+        q: 'Do I own the code?',
+        a: 'Yes. The code lives in your own GitHub and hosting accounts from day one, and you get a walkthrough video at handover.',
+      },
+    ],
+    related: ['nextjs-development', 'ai-integration', 'hire-developer-in-india'],
+  },
+  {
+    slug: 'shopify-development',
+    name: 'Shopify development',
+    h1: 'Shopify developer for hire: custom stores, themes and sections',
+    metaTitle: 'Hire a Shopify Developer | Custom Shopify Store Development',
+    metaDescription:
+      'Freelance Shopify developer for custom themes, sections and full store builds. I built the MAKE MINE store from a blank theme to launch. Fixed-price quotes.',
+    answer:
+      'I am a freelance Shopify developer who builds complete stores, custom themes and theme sections in Liquid and JavaScript, from a blank theme to launch, on a fixed price.',
+    intro: [
+      'A Shopify store should look like your brand, load quickly and make buying easy. I build custom sections and pages around your products instead of forcing them into a generic template, and only add the apps you actually need.',
+      'MAKE MINE, a vegan and cruelty-free beauty and fragrance brand, is a store I built from scratch: store setup, theme, every product, and features like a wishlist, compare, shoppable videos and a cart drawer with a free-shipping progress bar.',
+    ],
+    included: [
+      { title: 'Store setup', body: 'Products, collections, navigation, policies, shipping and payments set up properly from the start.' },
+      { title: 'Custom theme sections', body: 'Sections and templates built in Liquid, so your team can edit content from the theme editor without code.' },
+      { title: 'Conversion features', body: 'Mega menus, cart drawers, free-shipping progress bars, wishlists, product compare, bundles and gift hampers.' },
+      { title: 'Speed and fixes', body: 'Fewer apps, lighter scripts and optimised images, so pages load quickly on mobile.' },
+      { title: 'Migration', body: 'Moving an existing store or catalogue onto Shopify without losing products or structure.' },
+    ],
+    proof: ['makemine'],
+    proofNote: 'A Shopify store I built from a blank theme to launch.',
+    faqs: [
+      {
+        q: 'Can you build a Shopify store from scratch?',
+        a: 'Yes. I built the MAKE MINE store from a blank Shopify theme to launch, including the store setup, the theme, every product page and custom features.',
+      },
+      {
+        q: 'Do you customise existing Shopify themes?',
+        a: 'Yes. I add custom sections, templates and features to an existing theme, and fix speed or layout problems, without rebuilding the whole store.',
+      },
+      {
+        q: 'Do you build WooCommerce or WordPress stores?',
+        a: 'No. I build on Shopify for stores and on Next.js for custom web apps. If you are choosing a platform, I am happy to explain the trade-offs on a call.',
+      },
+      {
+        q: 'How is a Shopify project priced?',
+        a: 'Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
+      },
+    ],
+    related: ['business-websites', 'nextjs-development', 'hire-developer-in-india'],
+  },
+  {
+    slug: 'nextjs-development',
+    name: 'Next.js and React development',
+    h1: 'Next.js and React developer for web apps and dashboards',
+    metaTitle: 'Hire a Next.js and React Developer | Freelance Web App Development',
+    metaDescription:
+      'Freelance Next.js and React developer with 6+ years of experience: custom web apps, dashboards, customer portals and real-time apps in TypeScript.',
+    answer:
+      'I am a freelance Next.js and React developer who builds custom web applications, dashboards, customer portals and real-time apps in TypeScript, with Node.js or Python behind them.',
+    intro: [
+      'Most businesses reach a point where off-the-shelf tools no longer fit, and they need a web app built around how they actually work. I build those apps with Next.js and React, and the back end, database and integrations behind them.',
+      'On this site you can see Sable, an end-to-end encrypted chat app with WebRTC video calls, and a crypto portfolio tracker with lot-level tax accounting. Both are full-stack apps I built end to end.',
+    ],
+    included: [
+      { title: 'Custom web applications', body: 'Internal tools, customer portals and dashboards built around your real workflows.' },
+      { title: 'Real-time features', body: 'Chat, notifications and live updates with Socket.IO, WebRTC and Redis.' },
+      { title: 'APIs and integrations', body: 'REST APIs, third-party integrations, webhooks and background jobs in Node.js or Python.' },
+      { title: 'Taking over existing code', body: 'Reviewing an existing React, Next.js, Node.js or Python codebase, fixing what is broken and building on it.' },
+      { title: 'Performance and SEO', body: 'Server rendering, fast page loads and the technical SEO foundations that marketing sites need.' },
+    ],
+    proof: ['sable', 'crypto-tracker', 'pitchgenie', 'claude-ide'],
+    proofNote: 'Full-stack apps I have built with React, Next.js and TypeScript.',
+    faqs: [
+      {
+        q: 'Why build a web app with Next.js?',
+        a: 'Next.js gives you React on the front end with server rendering, routing and API routes built in, so pages load fast, rank well in search and the app is easy for other React developers to pick up.',
+      },
+      {
+        q: 'Can you work on an existing React or Next.js codebase?',
+        a: 'Yes. I can review an existing project, fix what is broken and keep building on it.',
+      },
+      {
+        q: 'Do you build the back end too?',
+        a: 'Yes. I build the whole stack: front end, back end in Node.js or Python, database, integrations and deployment.',
+      },
+      {
+        q: 'How do you keep clients updated?',
+        a: 'You get a live preview link from the first day and written updates every one to two days, with milestones you can test and sign off.',
+      },
+    ],
+    related: ['mvp-development', 'ai-integration', 'business-websites'],
+  },
+  {
+    slug: 'ai-integration',
+    name: 'AI integration',
+    h1: 'AI integration: OpenAI and Claude features inside your product',
+    metaTitle: 'AI Integration Developer | OpenAI and Claude API Features',
+    metaDescription:
+      'Add practical AI features to your product: generation, chat, document processing and automations with the OpenAI and Claude APIs.',
+    answer:
+      'I add practical AI features to products and internal tools, such as content generation, chat, document processing and automations, using the OpenAI and Claude APIs with Python or Node.js.',
+    intro: [
+      'AI is most useful when it removes a real step from someone\'s day. I start from the workflow, find where a model saves time or improves quality, and build that into your product with clear limits, error handling and costs you can predict.',
+      'In PitchGenie, AI writes personalised cold emails and LinkedIn messages from lead data and analyses replies. I also studied data science at IIT Madras, which is where my interest in AI features comes from.',
+    ],
+    included: [
+      { title: 'Generation inside your workflow', body: 'Drafts, summaries and personalised content generated from your own data, reviewed by people before it goes out.' },
+      { title: 'Chat and assistants', body: 'Chat interfaces and assistants grounded in your documents or product data.' },
+      { title: 'Document processing', body: 'Extracting, classifying and summarising information from documents and emails.' },
+      { title: 'Automations and agents', body: 'Multi-step LLM workflows that handle repetitive tasks, with a person in the loop where it matters.' },
+      { title: 'Python and FastAPI services', body: 'AI back ends as typed Python services that your product calls like any other API.' },
+    ],
+    proof: ['pitchgenie', 'claude-ide'],
+    proofNote: 'Products I have built with AI at their core.',
+    faqs: [
+      {
+        q: 'Which AI models do you work with?',
+        a: 'Mainly the OpenAI and Anthropic Claude APIs. I choose the model for each task based on quality, speed and cost.',
+      },
+      {
+        q: 'Can you add AI to an existing product?',
+        a: 'Yes. Most AI work is adding a feature to a product that already exists, through a new API route or a Python service your app calls.',
+      },
+      {
+        q: 'How do you keep AI costs under control?',
+        a: 'By using the smallest model that does the job well, caching repeated work, setting usage limits per user, and logging every call so costs are visible.',
+      },
+    ],
+    related: ['mvp-development', 'nextjs-development', 'hire-developer-in-india'],
+  },
+  {
+    slug: 'business-websites',
+    name: 'Business websites',
+    h1: 'Website development for businesses that want enquiries',
+    metaTitle: 'Website Development for Businesses | Fast, SEO-Ready Websites',
+    metaDescription:
+      'Fast, SEO-ready business websites that bring in enquiries, for companies in Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad and abroad.',
+    answer:
+      'I build fast, search-friendly business websites that turn visitors into enquiries, working remotely with companies across India and abroad, on a fixed price.',
+    intro: [
+      'A business website has to do three things: look credible, load quickly on a phone, and make it easy to get in touch. I design and build sites around those goals, with the technical SEO and structured data that help them show up in Google and in AI answers.',
+      'Top Edge MediaWorks, Dalpat Provisions, The Soirée Station and Pace Branding are websites I have built for real businesses: a marketing agency, a bulk food supplier, an event decor studio and a brand agency.',
+    ],
+    included: [
+      { title: 'Design and build', body: 'A site designed around your services and your customers, not a generic template.' },
+      { title: 'SEO foundations', body: 'Clean URLs, titles, meta descriptions, sitemaps, structured data and fast pages from the start.' },
+      { title: 'Lead capture', body: 'Contact forms that actually deliver, WhatsApp and call buttons, and booking links.' },
+      { title: 'Content you can edit', body: 'Copy and images kept in one place, so updates do not need a developer.' },
+      { title: 'Hosting and handover', body: 'Deployed on fast hosting in your own account, with your domain and email set up.' },
+    ],
+    proof: ['Top Edge MediaWorks', 'Dalpat Provisions', 'The Soirée Station', 'Pace Branding'],
+    proofNote: 'Websites I have built for businesses.',
+    faqs: [
+      {
+        q: 'Do you build websites for businesses in my city?',
+        a: 'Yes. I work remotely with businesses across India, including Mumbai, Bengaluru, Delhi NCR, Pune and Hyderabad, and with clients in the US, UK and Gulf. Everything runs over calls, a live preview link and written updates.',
+      },
+      {
+        q: 'How much does a business website cost?',
+        a: 'It depends on the number of pages, the design work and features like forms, booking or a blog. I quote a fixed price after a short call, before any work starts.',
+      },
+      {
+        q: 'Will my website be ready for Google?',
+        a: 'Yes. Every site gets clean URLs, page titles and descriptions, a sitemap, structured data and fast loading, and I can help you set up Google Search Console.',
+      },
+      {
+        q: 'Can I update the website myself?',
+        a: 'Yes. Content is kept in one place so text and images can be changed without touching the layout.',
+      },
+    ],
+    related: ['shopify-development', 'nextjs-development', 'mvp-development'],
+  },
+  {
+    slug: 'mobile-app-development',
+    name: 'Mobile apps',
+    h1: 'React Native app development for iOS and Android',
+    metaTitle: 'Hire a React Native Developer | iOS and Android Apps',
+    metaDescription:
+      'Cross-platform iOS and Android apps in React Native that share code, API and sign-in with your web product. Freelance full-stack developer, fixed-price quotes.',
+    answer:
+      'I build cross-platform iOS and Android apps in React Native that share their API, sign-in and business logic with your web product, so one codebase serves both.',
+    intro: [
+      'If you already have a web product, or are building one, a React Native app lets you reach iOS and Android without maintaining two separate native codebases. Because I build the back end too, the app and the web product use the same API and accounts.',
+      'React Native uses React and TypeScript, the same tools I use for web apps, so features can move between web and mobile without being rewritten from scratch.',
+    ],
+    included: [
+      { title: 'One app for iOS and Android', body: 'A single React Native codebase in TypeScript for both platforms.' },
+      { title: 'Shared API and auth', body: 'The app signs in to the same accounts and talks to the same API as your web product.' },
+      { title: 'Push notifications and offline basics', body: 'Notifications, local storage and the device features your app needs.' },
+      { title: 'Store submission support', body: 'Help preparing builds, listings and submissions for the App Store and Google Play.' },
+    ],
+    proof: ['sable', 'pitchgenie'],
+    proofNote: 'Products whose back ends and real-time features carry over to mobile.',
+    faqs: [
+      {
+        q: 'Should I build my app in React Native or Flutter?',
+        a: 'Both build iOS and Android apps from one codebase. React Native uses React and TypeScript, so it fits best when you also have a React or Next.js web product and want to share code and developers across both.',
+      },
+      {
+        q: 'Can the app share a back end with my website?',
+        a: 'Yes. I build the API once and both the website and the app use it, with the same user accounts.',
+      },
+      {
+        q: 'Do you help publish to the App Store and Google Play?',
+        a: 'Yes. I help prepare the builds, store listings and submissions.',
+      },
+    ],
+    related: ['mvp-development', 'nextjs-development', 'hire-developer-in-india'],
+  },
+  {
+    slug: 'hire-developer-in-india',
+    name: 'Hire a developer in India',
+    h1: 'Hire a freelance full-stack developer in India',
+    metaTitle: 'Hire a Freelance Developer in India | For US, UK and Gulf Clients',
+    metaDescription:
+      'Hire a freelance full-stack developer in India for Next.js, SaaS, Shopify and AI work. Direct contact, fixed prices, code in your own accounts.',
+    answer:
+      'You can hire me, Mohammed Shahnawaz, as a freelance full-stack developer based in India: you work with me directly, on a fixed price, with written updates every one to two days and the code in your own accounts.',
+    intro: [
+      'Founders and businesses in the US, UK, Gulf and elsewhere hire developers in India to get senior work at a fair price. The risk is usually not skill but communication and ownership. I solve that with a written scope, a fixed quote, a live preview link from the first day and code that lives in your accounts, not mine.',
+      'I have 6+ years of experience shipping production software, a BS in Data Science and Applications from IIT Madras, and I work as a software engineer at Umber. You can hire me directly or through Upwork.',
+    ],
+    included: [
+      { title: 'Direct contact', body: 'You talk to the person who writes the code. No account managers, no hand-offs.' },
+      { title: 'Time zone overlap', body: 'India is UTC+5:30: Gulf working days overlap almost fully, the UK overlaps in its morning, and US clients get written updates waiting each morning plus calls booked at a time that suits both sides.' },
+      { title: 'Fixed-price milestones', body: 'A written scope, milestones and a fixed price before work starts, so there are no surprise invoices.' },
+      { title: 'Ownership from day one', body: 'Code in your GitHub, hosting in your account and a walkthrough video at handover.' },
+      { title: 'Flexible contracts', body: 'Work directly, or through Upwork if you prefer its contracts and payment protection.' },
+    ],
+    proof: ['pitchgenie', 'makemine', 'sable'],
+    proofNote: 'Work I have shipped for clients and as my own products.',
+    faqs: [
+      {
+        q: 'Why hire a developer in India?',
+        a: 'You get experienced engineers at a lower cost than in the US, UK or Gulf. Working directly with an independent developer also means you talk to the person writing the code.',
+      },
+      {
+        q: 'How do you handle the time difference?',
+        a: 'I write an update every one to two days and share a live preview link, so you can check progress whenever your day starts. Calls are booked through Calendly at a time that works for both of us.',
+      },
+      {
+        q: 'How do contracts and payments work?',
+        a: 'You can hire me directly with a written scope and fixed price, or through Upwork if you prefer its contracts and payment protection.',
+      },
+      {
+        q: 'Who owns the code?',
+        a: 'You do. It lives in your own GitHub and hosting accounts from the first day.',
+      },
+    ],
+    related: ['mvp-development', 'shopify-development', 'nextjs-development'],
+  },
+];
+
+export const getService = (slug: string) => servicePages.find((s) => s.slug === slug);
