@@ -6,6 +6,7 @@ import { posts } from '@/content/posts';
 import { featured } from '@/content/site';
 import { experience, profile } from '@/content/site';
 import ContactForm from './ContactForm';
+import TrackedLink from './TrackedLink';
 import CalendlyButton from './CalendlyButton';
 
 export function About() {
@@ -76,15 +77,27 @@ export function Contact() {
             </p>
             <div className="mt-6 flex flex-col items-start gap-3">
               <CalendlyButton className="btn bg-paper text-ink hover:bg-white" />
-              <a href={mailto} className="btn btn-outline-light">
+              <TrackedLink method="email" href={mailto} className="btn btn-outline-light">
                 Email {profile.email}
-              </a>
-              <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
+              </TrackedLink>
+              <TrackedLink
+                method="whatsapp"
+                href={profile.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline-light"
+              >
                 Message on WhatsApp
-              </a>
-              <a href={profile.upwork} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
+              </TrackedLink>
+              <TrackedLink
+                method="upwork"
+                href={profile.upwork}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline-light"
+              >
                 Hire me on Upwork
-              </a>
+              </TrackedLink>
             </div>
           </div>
         </div>
