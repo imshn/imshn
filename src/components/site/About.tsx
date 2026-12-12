@@ -1,6 +1,8 @@
 import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import { experience, profile } from '@/content/site';
+import ContactForm from './ContactForm';
+import CalendlyButton from './CalendlyButton';
 
 export function About() {
   return (
@@ -59,16 +61,28 @@ export function Contact() {
           A few lines about the product, your timeline and your budget is enough. I&apos;ll come back with questions,
           a plan and a fixed quote.
         </p>
-        <div className="mt-10 flex flex-wrap gap-3">
-          <a href={mailto} className="btn bg-paper text-ink hover:bg-white">
-            Email {profile.email}
-          </a>
-          <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
-            Message on WhatsApp
-          </a>
-          <a href={profile.upwork} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
-            Hire me on Upwork
-          </a>
+        <div className="mt-12 grid gap-12 md:grid-cols-12">
+          <div className="md:col-span-7">
+            <ContactForm />
+          </div>
+          <div className="md:col-span-5">
+            <p className="eyebrow !text-paper/60">Prefer to talk?</p>
+            <p className="mt-3 text-paper/70">
+              Pick a time for a free 30-minute call. We&apos;ll go through scope, timeline and budget.
+            </p>
+            <div className="mt-6 flex flex-col items-start gap-3">
+              <CalendlyButton className="btn bg-paper text-ink hover:bg-white" />
+              <a href={mailto} className="btn btn-outline-light">
+                Email {profile.email}
+              </a>
+              <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
+                Message on WhatsApp
+              </a>
+              <a href={profile.upwork} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light">
+                Hire me on Upwork
+              </a>
+            </div>
+          </div>
         </div>
         <div className="mt-20 flex flex-col justify-between gap-6 border-t border-paper/15 pt-8 text-sm text-paper/60 md:flex-row">
           <p>

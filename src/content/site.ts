@@ -9,6 +9,9 @@ export const profile = {
   upwork: 'https://www.upwork.com/freelancers/~010f79118513a7fb6d',
   github: 'https://github.com/imshn',
   linkedin: 'https://www.linkedin.com/in/iamshn/',
+  calendly: 'https://calendly.com/shahnawaz28april/30min',
+  // Web3Forms access key: public by design, it only lets the form deliver to the inbox it was issued for.
+  web3formsKey: '8ebcbaf7-57e6-4027-bde3-7a7109dca8c7',
   timezone: 'UTC+5:30',
 };
 
