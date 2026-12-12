@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { profile } from '@/content/site';
+import { trackLead } from '@/lib/analytics';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
@@ -42,6 +43,7 @@ export default function ContactForm() {
       const json = await res.json().catch(() => ({}));
       if (!res.ok || !json.success) throw new Error(json.message || `Request failed (${res.status})`);
       setStatus('sent');
+      trackLead('contact_form');
       form.reset();
       (window as unknown as { dataLayer?: unknown[] }).dataLayer?.push({ event: 'contact_form_submitted' });
     } catch (err) {

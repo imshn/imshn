@@ -1,6 +1,7 @@
 'use client';
 
 import { profile } from '@/content/site';
+import { trackLead } from '@/lib/analytics';
 
 declare global {
   interface Window {
@@ -40,6 +41,7 @@ export default function CalendlyButton({ className = 'btn btn-outline-light', ch
   const url = `${profile.calendly}?hide_gdpr_banner=1`;
 
   async function open(e: React.MouseEvent<HTMLAnchorElement>) {
+    trackLead('calendly');
     // Without JS (or if the widget fails) the link opens Calendly in a new tab.
     if (e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
