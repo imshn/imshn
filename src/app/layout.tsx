@@ -5,6 +5,7 @@ import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { GA_MEASUREMENT_ID } from '@/lib/analytics';
+import Motion from '@/components/site/Motion';
 
 const sans = Geist({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
@@ -60,8 +61,15 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
+        {/* Holds the hero's start state before first paint so it doesn't flash. Skipped without JS or
+            with reduced motion, and removed after 2.5s if the animation script never runs. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(d){try{if(matchMedia('(prefers-reduced-motion: no-preference)').matches){d.classList.add('motion-init');setTimeout(function(){d.classList.remove('motion-init')},2500)}}catch(e){}})(document.documentElement);`,
+          }}
+        />
         <Script id="gtm-script" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -88,6 +96,7 @@ gtag('config', '${GA_MEASUREMENT_ID}');`}
           />
         </noscript>
         {children}
+        <Motion />
         <Analytics />
         <SpeedInsights />
       </body>

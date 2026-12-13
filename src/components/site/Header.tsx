@@ -23,7 +23,7 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        <a href="/#contact" className="btn btn-dark h-9 shrink-0 px-4 text-sm">
+        <a href="/#contact" className="btn btn-dark h-9 shrink-0 px-4 text-sm" data-magnetic>
           Start a project
         </a>
       </div>

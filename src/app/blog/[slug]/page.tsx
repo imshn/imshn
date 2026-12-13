@@ -76,7 +76,7 @@ export default async function PostPage({ params }: Props) {
       <Header />
       <main>
         <article>
-          <header className="wrap pb-10 pt-14 md:pt-20">
+          <header data-hero className="wrap pb-10 pt-14 md:pt-20">
             <Breadcrumbs items={crumbs} />
             <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-ink md:text-[3.25rem]">
               {p.title}
@@ -142,7 +142,7 @@ export default async function PostPage({ params }: Props) {
         <section className="border-t border-line">
           <div className="wrap py-16 md:py-20">
             <p className="eyebrow">More guides</p>
-            <ul className="mt-6 grid gap-6 md:grid-cols-3">
+            <ul data-stagger className="mt-6 grid gap-6 md:grid-cols-3">
               {more.map((o) => (
                 <li key={o.slug}>
                   <Link href={`/blog/${o.slug}`} className="text-lg font-semibold tracking-tight text-ink hover:underline hover:underline-offset-4">

@@ -81,7 +81,7 @@ export default async function ServicePage({ params }: Props) {
     <>
       <Header />
       <main>
-        <section className="wrap pb-16 pt-14 md:pb-24 md:pt-20">
+        <section data-hero className="wrap pb-16 pt-14 md:pb-24 md:pt-20">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ink md:text-6xl">
             {s.h1}
@@ -93,7 +93,7 @@ export default async function ServicePage({ params }: Props) {
             ))}
           </div>
           <div className="mt-10 flex flex-wrap items-center gap-3">
-            <a href="#contact" className="btn btn-dark">
+            <a href="#contact" className="btn btn-dark" data-magnetic>
               Get a fixed quote
             </a>
             <CalendlyButton className="btn btn-light">Book a 30-min call</CalendlyButton>
@@ -102,9 +102,9 @@ export default async function ServicePage({ params }: Props) {
 
         <section className="border-t border-line bg-white">
           <div className="wrap py-20 md:py-28">
-            <p className="eyebrow">What is included</p>
-            <h2 className="section-title mt-4 max-w-3xl">What you get.</h2>
-            <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+            <p data-reveal className="eyebrow">What is included</p>
+            <h2 data-reveal className="section-title mt-4 max-w-3xl">What you get.</h2>
+            <div data-reveal className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
               {s.included.map((i) => (
                 <div key={i.title} className="bg-paper p-8">
                   <h3 className="text-lg font-semibold tracking-tight text-ink">{i.title}</h3>
@@ -117,9 +117,9 @@ export default async function ServicePage({ params }: Props) {
 
         <section className="border-t border-line">
           <div className="wrap py-20 md:py-28">
-            <p className="eyebrow">Proof</p>
-            <h2 className="section-title mt-4 max-w-3xl">{s.proofNote}</h2>
-            <ul className="mt-12 grid gap-8 md:grid-cols-2">
+            <p data-reveal className="eyebrow">Proof</p>
+            <h2 data-reveal className="section-title mt-4 max-w-3xl">{s.proofNote}</h2>
+            <ul data-stagger className="mt-12 grid gap-8 md:grid-cols-2">
               {projects.map((p) => (
                 <li key={p.slug} className="rounded-2xl border border-line bg-white p-6">
                   {p.image && (
@@ -169,9 +169,9 @@ export default async function ServicePage({ params }: Props) {
 
         <section className="border-t border-line bg-white">
           <div className="wrap py-20 md:py-28">
-            <p className="eyebrow">How I work</p>
-            <h2 className="section-title mt-4 max-w-3xl">Clear scope, fixed prices and progress you can see.</h2>
-            <ol className="mt-12 grid gap-10 md:grid-cols-4 md:gap-8">
+            <p data-reveal className="eyebrow">How I work</p>
+            <h2 data-reveal className="section-title mt-4 max-w-3xl">Clear scope, fixed prices and progress you can see.</h2>
+            <ol data-stagger className="mt-12 grid gap-10 md:grid-cols-4 md:gap-8">
               {[
                 ['Scope and fixed quote', 'A short call, then a written scope, milestones and a fixed price before any work starts.'],
                 ['Preview from day one', 'A live preview link from the first day, with written updates every one to two days.'],

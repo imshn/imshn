@@ -25,6 +25,14 @@
   }
 }
 
+/* Pre-paint start state for the GSAP hero entrance (see components/site/Motion.tsx). */
+html.motion-init [data-hero] > *:not(h1) {
+  opacity: 0;
+}
+html.motion-init [data-hero] > h1 {
+  transform: translateY(28px);
+}
+
 @layer components {
   .wrap {
     @apply mx-auto w-full max-w-[1160px] px-6 md:px-10;

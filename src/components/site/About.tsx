@@ -13,7 +13,7 @@ export function About() {
   return (
     <section id="about" className="border-t border-line">
       <div className="wrap grid gap-12 py-24 md:grid-cols-12 md:py-32">
-        <div className="md:col-span-4">
+        <div data-reveal className="md:col-span-4">
           <p className="eyebrow">About</p>
           <div className="mt-6 w-40 overflow-hidden rounded-2xl border border-line md:w-56">
             <Image
@@ -26,7 +26,7 @@ export function About() {
             />
           </div>
         </div>
-        <div className="md:col-span-8">
+        <div data-stagger className="md:col-span-8">
           <h2 className="section-title">I build software the way a product owner would want it built.</h2>
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted">
             <p>
@@ -58,15 +58,15 @@ export function Contact() {
   return (
     <section id="contact" className="bg-ink text-paper">
       <div className="wrap py-24 md:py-32">
-        <p className="eyebrow !text-paper/60">Contact</p>
-        <h2 className="mt-4 max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] md:text-6xl">
+        <p data-reveal className="eyebrow !text-paper/60">Contact</p>
+        <h2 data-reveal className="mt-4 max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] md:text-6xl">
           Tell me what you&apos;re building.
         </h2>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-paper/70">
+        <p data-reveal className="mt-6 max-w-xl text-lg leading-relaxed text-paper/70">
           A few lines about the product, your timeline and your budget is enough. I&apos;ll come back with questions,
           a plan and a fixed quote.
         </p>
-        <div className="mt-12 grid gap-12 md:grid-cols-12">
+        <div data-stagger className="mt-12 grid gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
             <ContactForm />
           </div>

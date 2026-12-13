@@ -53,7 +53,7 @@ export default function ServicesPage() {
     <>
       <Header />
       <main>
-        <section className="wrap pb-16 pt-14 md:pb-20 md:pt-20">
+        <section data-hero className="wrap pb-16 pt-14 md:pb-20 md:pt-20">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ink md:text-6xl">
             Development services, from first MVP to the features after launch.
@@ -67,7 +67,7 @@ export default function ServicesPage() {
         </section>
         <section className="border-t border-line bg-white">
           <div className="wrap grid gap-px py-16 md:py-24">
-            <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2">
+            <ul data-reveal className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2">
               {servicePages.map((s) => (
                 <li key={s.slug} className="bg-paper p-8">
                   <h2 className="text-xl font-semibold tracking-tight text-ink">
