@@ -5,9 +5,9 @@ export function Services() {
   return (
     <section id="services" className="border-t border-line">
       <div className="wrap py-24 md:py-32">
-        <p className="eyebrow">Services</p>
-        <h2 className="section-title mt-4 max-w-3xl">One developer for the whole build, front end to database.</h2>
-        <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+        <p data-reveal className="eyebrow">Services</p>
+        <h2 data-reveal className="section-title mt-4 max-w-3xl">One developer for the whole build, front end to database.</h2>
+        <div data-reveal className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <div key={s.title} className="bg-paper p-8">
               <h3 className="text-lg font-semibold tracking-tight text-ink">
@@ -50,9 +50,9 @@ export function Process() {
   return (
     <section id="process" className="border-t border-line bg-white">
       <div className="wrap py-24 md:py-32">
-        <p className="eyebrow">How I work</p>
-        <h2 className="section-title mt-4 max-w-3xl">Clear scope, fixed prices and progress you can see.</h2>
-        <ol className="mt-14 grid gap-10 md:grid-cols-4 md:gap-8">
+        <p data-reveal className="eyebrow">How I work</p>
+        <h2 data-reveal className="section-title mt-4 max-w-3xl">Clear scope, fixed prices and progress you can see.</h2>
+        <ol data-stagger className="mt-14 grid gap-10 md:grid-cols-4 md:gap-8">
           {process.map((step, i) => (
             <li key={step.title} className="border-t border-ink pt-6">
               <span className="font-mono text-xs text-muted">{String(i + 1).padStart(2, '0')}</span>

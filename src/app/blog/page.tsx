@@ -48,7 +48,7 @@ export default function BlogIndex() {
     <>
       <Header />
       <main>
-        <section className="wrap pb-16 pt-14 md:pb-20 md:pt-20">
+        <section data-hero className="wrap pb-16 pt-14 md:pb-20 md:pt-20">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ink md:text-6xl">
             Straight answers for people planning a product.
@@ -59,7 +59,7 @@ export default function BlogIndex() {
           </p>
         </section>
         <section className="border-t border-line bg-white">
-          <ul className="wrap divide-y divide-line py-8 md:py-12">
+          <ul data-stagger className="wrap divide-y divide-line py-8 md:py-12">
             {posts.map((p) => (
               <li key={p.slug} className="py-8">
                 <p className="eyebrow">

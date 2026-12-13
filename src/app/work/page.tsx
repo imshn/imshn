@@ -49,7 +49,7 @@ export default function WorkIndex() {
     <>
       <Header />
       <main>
-        <section className="wrap pb-16 pt-14 md:pb-20 md:pt-20">
+        <section data-hero className="wrap pb-16 pt-14 md:pb-20 md:pt-20">
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ink md:text-6xl">
             Products and websites I&apos;ve built.
@@ -61,8 +61,8 @@ export default function WorkIndex() {
         </section>
         <section className="border-t border-line bg-white">
           <div className="wrap py-16 md:py-24">
-            <h2 className="section-title">Case studies</h2>
-            <ul className="mt-12 grid gap-8 md:grid-cols-2">
+            <h2 data-reveal className="section-title">Case studies</h2>
+            <ul data-stagger className="mt-12 grid gap-8 md:grid-cols-2">
               {featured.map((p) => (
                 <li key={p.slug} className="rounded-2xl border border-line bg-paper p-6">
                   {p.image && (
@@ -107,7 +107,7 @@ export default function WorkIndex() {
               </Link>{' '}
               for how I work on these.
             </p>
-            <ul className="mt-12 grid gap-x-8 gap-y-12 md:grid-cols-2">
+            <ul data-stagger className="mt-12 grid gap-x-8 gap-y-12 md:grid-cols-2">
               {clientSites.map((c) => (
                 <li key={c.name}>
                   <Image

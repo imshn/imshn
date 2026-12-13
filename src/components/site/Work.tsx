@@ -60,7 +60,7 @@ export default function Work() {
   return (
     <section id="work" className="border-t border-line bg-white">
       <div className="wrap py-24 md:py-32">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div data-reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <p className="eyebrow">Selected work</p>
             <h2 className="section-title mt-4">Products I&apos;ve designed, built and shipped.</h2>
@@ -77,7 +77,7 @@ export default function Work() {
               className="grid items-center gap-10 md:grid-cols-12 md:gap-14"
               aria-labelledby={`${project.slug}-title`}
             >
-              <div className={`md:col-span-7 ${i % 2 === 1 ? 'md:order-2' : ''}`}>
+              <div data-parallax className={`md:col-span-7 ${i % 2 === 1 ? 'md:order-2' : ''}`}>
                 {project.image ? (
                   <div className="overflow-hidden rounded-2xl border border-line bg-paper shadow-[0_1px_0_rgba(0,0,0,0.04),0_24px_48px_-24px_rgba(0,0,0,0.18)]">
                     <Image
@@ -95,7 +95,7 @@ export default function Work() {
                 )}
               </div>
 
-              <div className="md:col-span-5">
+              <div data-stagger className="md:col-span-5">
                 <p className="eyebrow">
                   {String(i + 1).padStart(2, '0')} · {project.kind}
                 </p>
@@ -128,7 +128,7 @@ export default function Work() {
         </div>
 
         <div className="mt-28 border-t border-line pt-16 md:mt-36">
-          <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div data-reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
               <p className="eyebrow">Client websites</p>
               <h3 className="mt-3 text-2xl font-semibold tracking-[-0.02em] text-ink md:text-3xl">
@@ -136,7 +136,7 @@ export default function Work() {
               </h3>
             </div>
           </div>
-          <div className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
+          <div data-stagger className="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
             {clientSites.map((site) => (
               <a
                 key={site.name}

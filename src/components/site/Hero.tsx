@@ -3,7 +3,7 @@ import CalendlyButton from './CalendlyButton';
 
 export default function Hero() {
   return (
-    <section id="top" className="wrap pb-20 pt-20 md:pb-28 md:pt-28">
+    <section id="top" data-hero className="wrap pb-20 pt-20 md:pb-28 md:pt-28">
       <p className="eyebrow flex items-center gap-2">
         <span className="relative flex h-2 w-2" aria-hidden="true">
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-40 motion-reduce:hidden" />
@@ -23,7 +23,7 @@ export default function Hero() {
       </p>
 
       <div className="mt-10 flex flex-wrap items-center gap-3">
-        <a href="#contact" className="btn btn-dark">
+        <a href="#contact" className="btn btn-dark" data-magnetic>
           Start a project
         </a>
         <a href="#work" className="btn btn-light">

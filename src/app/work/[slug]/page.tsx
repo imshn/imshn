@@ -85,7 +85,7 @@ export default async function CaseStudy({ params }: Props) {
       <Header />
       <main>
         <article>
-          <section className="wrap pb-14 pt-14 md:pt-20">
+          <section data-hero className="wrap pb-14 pt-14 md:pt-20">
             <Breadcrumbs items={crumbs} />
             <p className="eyebrow mt-8">{p.kind}</p>
             <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ink md:text-6xl">
@@ -129,7 +129,7 @@ export default async function CaseStudy({ params }: Props) {
               />
             </div>
           )}
-          <section className="wrap grid gap-12 py-20 md:grid-cols-12 md:py-24">
+          <section data-stagger className="wrap grid gap-12 py-20 md:grid-cols-12 md:py-24">
             <div className="md:col-span-7">
               <h2 className="text-2xl font-semibold tracking-tight text-ink">What I built</h2>
               <ul className="mt-6 space-y-4">
@@ -170,7 +170,7 @@ export default async function CaseStudy({ params }: Props) {
         <section className="border-t border-line bg-white">
           <div className="wrap py-16 md:py-20">
             <p className="eyebrow">More work</p>
-            <ul className="mt-6 grid gap-6 md:grid-cols-3">
+            <ul data-stagger className="mt-6 grid gap-6 md:grid-cols-3">
               {others.map((o) => (
                 <li key={o.slug}>
                   <Link href={`/work/${o.slug}`} className="text-xl font-semibold tracking-tight text-ink hover:underline hover:underline-offset-4">
