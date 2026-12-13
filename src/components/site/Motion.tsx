@@ -47,6 +47,21 @@ export default function Motion() {
           const { motion, desktop, finePointer } = ctx.conditions as Record<string, boolean>;
           if (!motion) return;
           const cleanups: Array<() => void> = [];
+          // Reveals use opacity (not autoAlpha/visibility) so content stays in the accessibility
+          // tree and focusable. If keyboard focus lands inside something not yet revealed, finish it.
+          const pending = new Map<Element, gsap.core.Tween>();
+          const onFocusIn = (e: FocusEvent) => {
+            const target = e.target as Element | null;
+            if (!target) return;
+            pending.forEach((tween, el) => {
+              if (el.contains(target)) {
+                tween.progress(1);
+                pending.delete(el);
+              }
+            });
+          };
+          document.addEventListener('focusin', onFocusIn);
+          cleanups.push(() => document.removeEventListener('focusin', onFocusIn));
 
           // Hero entrance
           const hero = document.querySelector<HTMLElement>('[data-hero]');
@@ -58,32 +73,36 @@ export default function Motion() {
             // The heading only moves (never fades) so it is painted at first render for LCP.
             // fromTo, not from: the pre-paint CSS may already hold the start state.
             if (heading) tl.fromTo(heading, { y: 28 }, { y: 0, duration: 1 }, 0);
-            tl.fromTo(rest, { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: 0.8, stagger: 0.09 }, 0.08);
+            tl.fromTo(rest, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.09 }, 0.08);
           }
 
           // Single reveals
           gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((el) => {
-            gsap.from(el, {
-              autoAlpha: 0,
+            const tween = gsap.from(el, {
+              opacity: 0,
               y: 32,
               duration: 0.9,
               ease: 'power3.out',
               scrollTrigger: { trigger: el, start: 'top 88%', once: true },
+              onComplete: () => pending.delete(el),
             });
+            pending.set(el, tween);
           });
 
           // Staggered groups
           gsap.utils.toArray<HTMLElement>('[data-stagger]').forEach((group) => {
             const children = gsap.utils.toArray<HTMLElement>(group.children);
             if (!children.length) return;
-            gsap.from(children, {
-              autoAlpha: 0,
+            const tween = gsap.from(children, {
+              opacity: 0,
               y: 28,
               duration: 0.8,
               ease: 'power3.out',
               stagger: 0.08,
               scrollTrigger: { trigger: group, start: 'top 85%', once: true },
+              onComplete: () => pending.delete(group),
             });
+            pending.set(group, tween);
           });
 
           // Gentle parallax on large media
