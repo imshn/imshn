@@ -17,7 +17,7 @@ export default function Hero() {
       </h1>
 
       <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-        I&apos;m {profile.name}, a full-stack developer who has been shipping production software with React, Next.js,
+        I&apos;m {profile.name}, a freelance full-stack developer who has been shipping production software with React, Next.js,
         Node.js and Python since 2020. I work with founders and businesses worldwide, from the first scope to launch and the
         features that come after.
       </p>

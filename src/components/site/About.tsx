@@ -47,6 +47,9 @@ export function About() {
               </div>
             ))}
           </dl>
+          <Link href="/about" className="link-arrow mt-8 text-sm font-medium">
+            More about me
+          </Link>
         </div>
       </div>
     </section>
@@ -144,6 +147,11 @@ export function Contact() {
               <li>
                 <Link href="/blog" className="text-paper/70 transition-colors hover:text-paper">
                   All posts
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="text-paper/70 transition-colors hover:text-paper">
+                  About me
                 </Link>
               </li>
             </ul>

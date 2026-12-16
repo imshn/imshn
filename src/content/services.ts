@@ -145,7 +145,7 @@ export const servicePages: ServicePage[] = [
         a: 'You get a live preview link from the first day and written updates every one to two days, with milestones you can test and sign off.',
       },
     ],
-    related: ['mvp-development', 'ai-integration', 'business-websites'],
+    related: ['mvp-development', 'freelance-app-developer', 'business-websites'],
   },
   {
     slug: 'ai-integration',
@@ -188,12 +188,12 @@ export const servicePages: ServicePage[] = [
   {
     slug: 'business-websites',
     name: 'Business websites',
-    h1: 'Website development for businesses that want enquiries',
-    metaTitle: 'Website Development for Businesses | Fast, SEO-Ready Websites',
+    h1: 'Freelance website developer for businesses that want enquiries',
+    metaTitle: 'Freelance Website Developer for Businesses | SEO-Ready Sites',
     metaDescription:
       'Fast, SEO-ready business websites that bring in enquiries, for companies in Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad and abroad.',
     answer:
-      'I build fast, search-friendly business websites that turn visitors into enquiries, working remotely with companies across India and abroad, on a fixed price.',
+      'I am a freelance website developer who builds fast, search-friendly business websites that turn visitors into enquiries, working remotely with companies across India and abroad, on a fixed price.',
     intro: [
       'A business website has to do three things: look credible, load quickly on a phone, and make it easy to get in touch. I design and build sites around those goals, with the technical SEO and structured data that help them show up in Google and in AI answers.',
       'Top Edge MediaWorks, Dalpat Provisions, The Soirée Station and Pace Branding are websites I have built for real businesses: a marketing agency, a bulk food supplier, an event decor studio and a brand agency.',
@@ -262,7 +262,50 @@ export const servicePages: ServicePage[] = [
         a: 'Yes. I help prepare the builds, store listings and submissions.',
       },
     ],
-    related: ['mvp-development', 'nextjs-development', 'hire-developer-in-india'],
+    related: ['freelance-app-developer', 'mvp-development', 'hire-developer-in-india'],
+  },
+  {
+    slug: 'freelance-app-developer',
+    name: 'Freelance app developer',
+    h1: 'Freelance app developer for web and mobile apps',
+    metaTitle: 'Freelance App Developer in India | Web and Mobile Apps',
+    metaDescription:
+      'Hire a freelance app developer with 6+ years of experience: web apps in Next.js and React, mobile apps in React Native, one shared back end. Fixed-price quotes.',
+    answer:
+      'I am Mohammed Shahnawaz, a freelance app developer in India who builds web apps in Next.js and React and mobile apps in React Native, with the back end, database and deployment behind them, on a fixed price.',
+    intro: [
+      'Most products people call an app need more than screens: sign-in, a database, payments, notifications and somewhere to run. As a full-stack freelancer I build all of it, so you are not stitching together a designer, a front-end developer and a back-end developer.',
+      'PitchGenie, Sable and the crypto portfolio tracker on this site are apps I built end to end, from the database to the interface: an AI SaaS product, an end-to-end encrypted chat app with video calls, and a tax-lot accounting tool.',
+    ],
+    included: [
+      { title: 'Web apps', body: 'Customer portals, dashboards and SaaS products in Next.js, React and TypeScript.' },
+      { title: 'Mobile apps', body: 'iOS and Android apps from one React Native codebase that shares the API with your web app.' },
+      { title: 'Back end and database', body: 'Node.js or Python APIs with PostgreSQL, MongoDB or Firebase, typed end to end.' },
+      { title: 'Sign-in, payments and notifications', body: 'Accounts, roles, subscription billing and push or email notifications.' },
+      { title: 'AI features', body: 'OpenAI or Claude API features where they save your users real time.' },
+      { title: 'Launch and handover', body: 'Deployed in your own accounts, with documented code and a walkthrough video.' },
+    ],
+    proof: ['pitchgenie', 'sable', 'crypto-tracker'],
+    proofNote: 'Apps I have built end to end.',
+    faqs: [
+      {
+        q: 'Should I hire a freelance app developer or an agency?',
+        a: 'A freelancer usually costs less and you talk directly to the person writing the code. An agency makes sense when you need several specialists working at the same time, such as separate design, iOS and Android teams.',
+      },
+      {
+        q: 'Do you build both the web app and the mobile app?',
+        a: 'Yes. I build the web app in Next.js and the mobile app in React Native, on one shared API, so both use the same accounts and data.',
+      },
+      {
+        q: 'How is an app project priced?',
+        a: 'Every project gets a fixed price, quoted after a short call about scope. You see the milestones and the total before any work starts.',
+      },
+      {
+        q: 'Can you work with clients outside India?',
+        a: 'Yes. I work remotely with clients in India, the US, the UK, the Gulf and elsewhere, with written updates every one to two days.',
+      },
+    ],
+    related: ['mobile-app-development', 'mvp-development', 'nextjs-development'],
   },
   {
     slug: 'hire-developer-in-india',

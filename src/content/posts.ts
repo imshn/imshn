@@ -19,6 +19,146 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'what-is-an-mvp',
+    title: 'What is an MVP? Meaning, examples and how to build one',
+    metaTitle: 'What Is an MVP? Meaning, Examples and How to Build One',
+    description:
+      'An MVP, or minimum viable product, is the smallest version of a product that real users can use to test whether the idea is worth building. Meaning, famous examples and the steps.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'An MVP, or minimum viable product, is the smallest version of a product that real users can actually use, built to learn whether the idea is worth more time and money. It does one job well, and everything else waits until users prove they want it.',
+    blocks: [
+      {
+        h2: 'What MVP means, word by word',
+        list: [
+          'Minimum: only the features needed to deliver the core value, nothing more.',
+          'Viable: it has to work well enough that real people will use it, or pay for it, without hand-holding.',
+          'Product: something people use, not a slide deck or a survey about whether they would use it.',
+        ],
+        after: [
+          'The term was popularised by Eric Ries in The Lean Startup. The idea is simple: build, measure what users actually do, learn, and only then decide what to build next.',
+        ],
+      },
+      {
+        h2: 'What an MVP is not',
+        list: [
+          'Not a prototype: a clickable mock-up tests how something looks; an MVP tests whether people use it.',
+          'Not a cheap, broken version: the few features it has should work properly.',
+          'Not the final product: it is meant to change once you see real behaviour.',
+        ],
+      },
+      {
+        h2: 'Famous MVP examples',
+        list: [
+          'Dropbox: before building the full sync product, the founders published a short demo video and watched the waiting list grow overnight.',
+          'Airbnb: the founders rented air mattresses in their own flat to conference visitors, using a simple website, to test whether strangers would pay to stay with hosts.',
+          'Zappos: the founder photographed shoes in local shops and posted them online; when someone ordered, he bought the pair and shipped it, proving people would buy shoes online.',
+          'Buffer: a landing page described the product and asked visitors to pick a plan before any code existed, to test whether people would pay.',
+        ],
+      },
+      {
+        h2: 'How to build an MVP, step by step',
+        list: [
+          'Write down the one problem you solve and who has it.',
+          'Choose the single workflow that proves people want the solution.',
+          'Cut every feature that is not part of that workflow, and write the cut list down.',
+          'Build it on a mainstream stack, with proven services for sign-in, payments and email.',
+          'Put it in front of real users as early as possible and watch what they do.',
+          'Decide what to build next from their behaviour, not from guesses.',
+        ],
+        after: [
+          'When I build an MVP, the client gets a written scope, a fixed price and a live preview link from the first day, so the product can change as early users react.',
+        ],
+      },
+      {
+        h2: 'A real example from my work',
+        paras: [
+          'PitchGenie, an AI outreach SaaS I built, ended up with lead enrichment, multi-step sequences, a shared inbox, teams, usage credits and billing. Its MVP would have been one thing: upload leads, let AI write a personalised email, send it. Everything else is worth building only after users prove the core is useful.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between an MVP and a prototype?',
+        a: 'A prototype shows how a product might look and work, usually without real data. An MVP is a working product that real users use, so you learn from their behaviour rather than their opinions.',
+      },
+      {
+        q: 'How long does it take to build an MVP?',
+        a: 'A focused MVP built around one core workflow is usually a matter of weeks, not months. Unclear scope and features added mid-build are what make it take longer.',
+      },
+      {
+        q: 'Do I need a technical co-founder to build an MVP?',
+        a: 'No. Many founders hire a freelance developer or a small team to build the first version, as long as the scope is written down and the code lives in the founder\'s own accounts.',
+      },
+    ],
+    service: 'mvp-development',
+  },
+  {
+    slug: 'shopify-pricing-india',
+    title: 'Shopify pricing in India: plans, fees and what a store really costs',
+    metaTitle: 'Shopify Pricing in India (2026): Plans, Fees and Real Costs',
+    description:
+      'Shopify India plan prices in rupees (Basic, Grow, Advanced, Plus), the payment provider fees on each, and the other costs of running a store, from apps to themes and development.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'On Shopify\'s India pricing page, the Basic plan costs ₹1,994 a month billed monthly or ₹1,499 a month billed yearly, Grow costs ₹7,447 or ₹5,599, Advanced costs ₹30,164 or ₹22,680, and Plus starts at ₹175,000 a month. Apps, a premium theme and payment fees come on top.',
+    blocks: [
+      {
+        h2: 'Shopify India plans and prices',
+        paras: ['These are the prices on Shopify\'s India pricing page when I checked it on 16 December 2026:'],
+        list: [
+          'Basic: ₹1,994 a month billed monthly, or ₹1,499 a month billed yearly. Third-party payment provider fee: 2%.',
+          'Grow: ₹7,447 a month billed monthly, or ₹5,599 a month billed yearly. 5 staff accounts. Third-party payment provider fee: 1%.',
+          'Advanced: ₹30,164 a month billed monthly, or ₹22,680 a month billed yearly. 15 staff accounts. Third-party payment provider fee: 0.6%.',
+          'Plus: starts at ₹175,000 a month. Unlimited staff accounts. Third-party payment provider fee: 0.2%.',
+        ],
+        after: [
+          'Prices change, so check Shopify\'s own pricing page before you decide, and look at whether taxes are added at checkout.',
+        ],
+      },
+      {
+        h2: 'What the payment provider fee means',
+        paras: [
+          'Most Indian stores take payments through a gateway such as Razorpay, PayU or Cashfree. Shopify charges its own fee on those orders, on top of what the gateway charges, and the fee falls as the plan gets more expensive: 2% on Basic, 1% on Grow, 0.6% on Advanced. On a store doing ₹2,00,000 a month in sales, 2% is ₹4,000 a month, which is why a busier store can save money by moving up a plan.',
+        ],
+      },
+      {
+        h2: 'The other costs of running a Shopify store',
+        list: [
+          'Apps: reviews, WhatsApp, subscriptions, bundles and the like are often monthly subscriptions of their own.',
+          'Theme: free themes are good; premium themes are a one-time cost.',
+          'Domain: a yearly cost, bought through Shopify or a registrar.',
+          'Development: custom sections, a custom theme or migration from another platform, if you hire someone.',
+          'Gateway fees: what Razorpay, PayU or your chosen gateway charges per transaction.',
+        ],
+      },
+      {
+        h2: 'Which plan should a new Indian store start on?',
+        paras: [
+          'For most new brands, Basic billed yearly is the sensible start: it has everything needed to launch and sell. Move up when the payment provider fee you are paying on Basic is larger than the price difference to Grow, or when you need more staff accounts.',
+          'MAKE MINE, a vegan beauty and fragrance brand, is a Shopify store I built from a blank theme to launch, with custom sections, a wishlist, compare, shoppable videos and a cart drawer with a free-shipping progress bar.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the cheapest Shopify plan in India?',
+        a: 'Basic, at ₹1,499 a month billed yearly or ₹1,994 a month billed monthly, according to Shopify\'s India pricing page on 16 December 2026.',
+      },
+      {
+        q: 'Does Shopify charge a fee on Razorpay payments?',
+        a: 'Shopify\'s pricing page lists a third-party payment provider fee on every plan: 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus. That is in addition to the gateway\'s own charges.',
+      },
+      {
+        q: 'Is Shopify worth it for a small Indian business?',
+        a: 'For a brand selling physical products online, usually yes: hosting, security and checkout are handled for you. Compare the yearly total of plan, apps and fees with what you expect to sell.',
+      },
+    ],
+    service: 'shopify-development',
+  },
+  {
     slug: 'how-much-does-an-mvp-cost',
     title: 'How much does it cost to build an MVP? What actually drives the price',
     metaTitle: 'How Much Does It Cost to Build an MVP? What Drives the Price',
