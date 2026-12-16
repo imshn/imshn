@@ -93,7 +93,7 @@ export default async function CaseStudy({ params }: Props) {
             </h1>
             <p className="mt-7 max-w-3xl text-xl leading-relaxed text-ink">
               {p.name} is {withArticle(p.kind)} that I, Mohammed Shahnawaz,{' '}
-              {inProgress(p.kind) ? 'am building (still in progress)' : 'built end to end'}. {p.summary}
+              {p.builtFor ? `built at ${p.builtFor}` : inProgress(p.kind) ? 'am building (still in progress)' : 'built end to end'}. {p.summary}
             </p>
             <div className="mt-8 flex flex-wrap gap-5 text-sm font-medium">
               {p.live && (

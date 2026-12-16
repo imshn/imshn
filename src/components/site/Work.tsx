@@ -66,7 +66,7 @@ export default function Work() {
             <h2 className="section-title mt-4">Products I&apos;ve designed, built and shipped.</h2>
           </div>
           <p className="max-w-sm text-muted">
-            Every project here was built by me, end to end. Happy to walk you through any of them on a call.
+            Every project here is my own work. Happy to walk you through any of them on a call.
           </p>
         </div>
 

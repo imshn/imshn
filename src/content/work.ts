@@ -6,4 +6,5 @@ export const projectServices: Record<string, string[]> = {
   sable: ['nextjs-development', 'mobile-app-development'],
   'claude-ide': ['ai-integration', 'nextjs-development'],
   minicloud: ['nextjs-development', 'mvp-development'],
+  'clock-out': ['mobile-app-development'],
 };
