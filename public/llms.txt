@@ -49,6 +49,7 @@
 
 ## Guides
 - [n8n pricing (2026): Cloud plans, self-hosting costs and which to pick](https://imshn.vercel.app/blog/n8n-pricing)
+- [How to set up a Shopify store in India (2026): step by step](https://imshn.vercel.app/blog/shopify-store-setup-india)
 - [WordPress vs Shopify for Indian stores (2026): costs, fees and which to pick](https://imshn.vercel.app/blog/wordpress-vs-shopify-india)
 - [Website cost in India (2026): what you pay and why](https://imshn.vercel.app/blog/website-cost-in-india)
 - [App development cost in India (2026): real price ranges](https://imshn.vercel.app/blog/app-development-cost-in-india)
