@@ -83,7 +83,6 @@ export const businessNode = {
   '@type': 'ProfessionalService',
   '@id': ids.business,
   name: `${profile.name}, freelance full-stack developer`,
-  alternateName: 'Mohammed Shahnawaz Development',
   url: siteUrl,
   image: `${siteUrl}/opengraph-image`,
   logo: `${siteUrl}/icon`,
