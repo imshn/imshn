@@ -79,7 +79,7 @@ export const featured: Project[] = [
     kind: '3D browser game',
     builtFor: 'Umber',
     summary:
-      'A 3D runner where you escape the office: run as far from your desk as you can while dodging meetings, coworkers and the Boss. Every character, obstacle and room is a live Umber asset, so setting a new default version in Umber changes the game on the next refresh, with no redeploy.',
+      'A 3D runner where you escape the office: run as far from your desk as you can while dodging meetings, coworkers and the Boss. Every character, obstacle and room is a live Umber asset, so setting a new default version in Umber changes the game on the next refresh, with no redeploy. It was Umber\'s demo at GITEX Dubai, 7 to 11 December 2026.',
     built: [
       'Three-lane 3D runner with lane changes, jumps and slides on the arrow keys, A and D, Space, and Down or S',
       'Character choice, three pace settings and themed levels such as a Dubai office, where kahwa and dates help and kunafa and soda slow you down',

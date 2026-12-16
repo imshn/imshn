@@ -31,7 +31,7 @@
 ## Case studies
 - [MAKE MINE](https://imshn.vercel.app/work/makemine): Shopify store for a vegan, cruelty-free beauty and fragrance brand, built from a blank theme to launch (live: https://makemine.in)
 - [PitchGenie](https://imshn.vercel.app/work/pitchgenie): AI outreach SaaS for personalised cold email and LinkedIn sequences (Next.js, Firebase, OpenAI, Razorpay)
-- [Clock Out!](https://imshn.vercel.app/work/clock-out): 3D office-escape runner built at Umber in JavaScript and three.js, with a React Native Android app; every character, obstacle and room streams live from Umber (play: https://the-asset-guardian-game.vercel.app/)
+- [Clock Out!](https://imshn.vercel.app/work/clock-out): 3D office-escape runner built at Umber in JavaScript and three.js, with a React Native Android app, shown as Umber's demo at GITEX Dubai (7 to 11 Dec 2026); every character, obstacle and room streams live from Umber (play: https://the-asset-guardian-game.vercel.app/)
 - [Crypto Portfolio Tracker](https://imshn.vercel.app/work/crypto-tracker): multi-portfolio tracker with tax-lot accounting (Next.js, FastAPI, Clerk, PostgreSQL)
 - [Sable](https://imshn.vercel.app/work/sable): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
 - [Claude IDE](https://imshn.vercel.app/work/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
