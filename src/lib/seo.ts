@@ -77,7 +77,7 @@ export const personNode = {
     'Workflow automation',
     'Technical SEO',
   ],
-  sameAs: [profile.github, profile.linkedin, profile.upwork],
+  sameAs: [profile.github, profile.linkedin, profile.x, profile.upwork],
 };
 
 /** The freelance practice, as one business entity. */
@@ -109,7 +109,7 @@ export const businessNode = {
     url: `${siteUrl}/#contact`,
     availableLanguage: ['English'],
   },
-  sameAs: [profile.github, profile.linkedin, profile.upwork],
+  sameAs: [profile.github, profile.linkedin, profile.x, profile.upwork],
   serviceType: homeServices.map((s) => s.title),
 };
 
