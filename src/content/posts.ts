@@ -21,6 +21,102 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'n8n-vs-zapier-vs-make',
+    title: 'n8n vs Zapier vs Make (2026): pricing, limits and which to choose',
+    metaTitle: 'n8n vs Zapier vs Make (2026): Pricing, Limits, Which to Choose',
+    description:
+      'n8n, Zapier and Make compared: entry prices, what each one counts as usage, free plans, self-hosting, and which fits a small business or an agency.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'Zapier is the easiest to start with but counts every action step, so costs grow fastest. Make is cheaper per step and has a visual builder. n8n counts a whole workflow run as one execution and can be self-hosted for free, so it is usually cheapest for busy, multi-step workflows if someone can look after it.',
+    blocks: [
+      {
+        h2: 'Entry prices side by side',
+        table: {
+          caption: 'Entry paid plans, billed yearly, from each company\'s pricing page on 16 December 2026',
+          head: ['Tool', 'Entry paid plan', 'Included usage', 'Free option'],
+          rows: [
+            ['Zapier', 'Professional, $19.99 a month', '750 tasks', '100 tasks a month, two-step Zaps'],
+            ['Make', 'Core, $12 a month', '10,000 credits', '1,000 credits a month, 2 active scenarios'],
+            ['n8n', 'Starter, €20 a month', '2,500 executions', 'Self-host the Community edition'],
+          ],
+        },
+        after: [
+          'Each tool sells bigger usage tiers at higher prices, and paying monthly instead of yearly costs more.',
+        ],
+      },
+      {
+        h2: 'What each one counts, and why it matters',
+        list: [
+          'Zapier counts a task each time an action step runs. Triggers, filters and Formatter steps do not count, and failed steps are not charged.',
+          'Make charges credits as the steps, or modules, in a scenario run.',
+          'n8n counts one execution each time a whole workflow runs, however many steps it has.',
+        ],
+        after: [
+          'Take a workflow with a trigger and four actions that runs 1,000 times a month. By my calculation that is about 4,000 Zapier tasks, about 5,000 Make credits, and 1,000 n8n executions. The same work can fit n8n\'s Starter plan while needing a much higher Zapier tier.',
+        ],
+      },
+      {
+        h2: 'How they differ beyond price',
+        table: {
+          caption: 'n8n, Zapier and Make compared: limits from each company\'s pricing pages (December 2026), ease and fit are my view',
+          head: ['', 'Zapier', 'Make', 'n8n'],
+          rows: [
+            ['Easiest for beginners', 'Yes', 'Fairly easy', 'More technical'],
+            ['Fastest schedule on entry plan', 'Every 2 minutes', 'Every minute', 'Event-driven or scheduled'],
+            ['Self-hosting', 'No', 'No', 'Yes, free Community edition'],
+            ['Custom code steps', 'Yes', 'Yes, on paid plans', 'Yes'],
+            ['Best for', 'Simple app-to-app tasks', 'Visual multi-step flows', 'Heavy or AI workflows'],
+          ],
+        },
+      },
+      {
+        h2: 'Which one to choose',
+        list: [
+          'Zapier: you want a few simple automations working today, with no technical setup, and the volume is low.',
+          'Make: you want multi-step flows with branches at a lower price, and you are happy with a visual builder.',
+          'n8n: your workflows run often or have many steps, you want AI steps and custom code, or your data must stay on your own server.',
+        ],
+        after: [
+          'n8n\'s licence also lets a freelancer or agency build and run workflows for clients on their own instance, as long as the clients do not log in to it.',
+        ],
+      },
+      {
+        h2: 'Getting your automations built',
+        paras: [
+          'I build automations on n8n for businesses: lead capture into your CRM, AI replies and summaries, invoice and report automation, and WhatsApp or email follow-ups. If you already run Zapier or Make, I can rebuild the costly workflows in n8n. Every project gets a fixed quote after a short call.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is n8n cheaper than Zapier?',
+        a: 'Usually, for multi-step workflows. Zapier counts every action step as a task, while n8n counts the whole workflow run as one execution, and n8n can be self-hosted for free.',
+      },
+      {
+        q: 'Is Make cheaper than Zapier?',
+        a: 'At entry level, yes: Make Core is $12 a month for 10,000 credits billed yearly, while Zapier Professional is $19.99 a month for 750 tasks billed yearly, according to their pricing pages on 16 December 2026.',
+      },
+      {
+        q: 'Which is best for a small business with no developer?',
+        a: 'Zapier is the easiest to set up yourself. Make is a good middle ground. n8n gives the most for the money but is more technical, so it suits businesses that have a developer or hire one.',
+      },
+      {
+        q: 'Can I move my Zapier workflows to n8n?',
+        a: 'Yes, but they are rebuilt rather than imported: each Zap is recreated as an n8n workflow and tested before you switch the old one off.',
+      },
+    ],
+    service: 'ai-automation',
+    sources: [
+      { name: 'Zapier: pricing (checked 16 December 2026)', url: 'https://zapier.com/pricing' },
+      { name: 'Zapier: what is a task', url: 'https://zapier.com/blog/what-is-a-task-in-zapier/' },
+      { name: 'Make: pricing (checked 16 December 2026)', url: 'https://www.make.com/en/pricing' },
+      { name: 'n8n: plans and pricing (checked 16 December 2026)', url: 'https://n8n.io/pricing/' },
+      { name: 'n8n Docs: licence FAQ', url: 'https://docs.n8n.io/n8n-community-license/community-license/license-faq' },
+    ],
+  },
+  {
     slug: 'hire-shopify-developer',
     title: 'Hire a Shopify developer (2026): costs, where to look and what to check',
     metaTitle: 'Hire a Shopify Developer (2026): Costs and What to Check',

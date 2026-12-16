@@ -48,6 +48,7 @@
 - Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
 
 ## Guides
+- [n8n vs Zapier vs Make (2026): pricing, limits and which to choose](https://imshn.vercel.app/blog/n8n-vs-zapier-vs-make)
 - [Hire a Shopify developer (2026): costs, where to look and what to check](https://imshn.vercel.app/blog/hire-shopify-developer)
 - [n8n pricing (2026): Cloud plans, self-hosting costs and which to pick](https://imshn.vercel.app/blog/n8n-pricing)
 - [How to set up a Shopify store in India (2026): step by step](https://imshn.vercel.app/blog/shopify-store-setup-india)
