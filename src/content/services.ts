@@ -17,6 +17,11 @@ export type ServicePage = {
   proofNote: string;
   faqs: { q: string; a: string }[];
   related: string[];
+  /** Confirmed starting prices (16 Dec 2026). Shown under the answer and in the Service schema. */
+  pricing?: {
+    line: string;
+    offers: { price: number; currency: 'INR' | 'USD'; unit?: 'hour' }[];
+  };
 };
 
 export const servicePages: ServicePage[] = [
@@ -46,7 +51,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       {
         q: 'How much does it cost to build an MVP?',
-        a: 'It depends on the number of user roles, integrations and screens in the first version. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
+        a: 'It depends on the number of user roles, integrations and screens in the first version. MVP web apps start from ₹80,000 in India, or $2,000 for clients abroad. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
       },
       {
         q: 'How long does an MVP take to build?',
@@ -62,6 +67,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['nextjs-development', 'ai-integration', 'hire-developer-in-india'],
+    pricing: {
+      line: 'MVP web apps start from ₹80,000 in India, or $2,000 for clients abroad.',
+      offers: [{ price: 80000, currency: 'INR' }, { price: 2000, currency: 'USD' }],
+    },
   },
   {
     slug: 'shopify-development',
@@ -100,10 +109,14 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How is a Shopify project priced?',
-        a: 'Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
+        a: 'Shopify stores start from ₹25,000 in India, or $600 for clients abroad. Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
       },
     ],
     related: ['business-websites', 'nextjs-development', 'hire-developer-in-india'],
+    pricing: {
+      line: 'Shopify stores start from ₹25,000 in India, or $600 for clients abroad.',
+      offers: [{ price: 25000, currency: 'INR' }, { price: 600, currency: 'USD' }],
+    },
   },
   {
     slug: 'nextjs-development',
@@ -183,7 +196,50 @@ export const servicePages: ServicePage[] = [
         a: 'By using the smallest model that does the job well, caching repeated work, setting usage limits per user, and logging every call so costs are visible.',
       },
     ],
-    related: ['mvp-development', 'nextjs-development', 'hire-developer-in-india'],
+    related: ['ai-automation', 'mvp-development', 'nextjs-development'],
+  },
+  {
+    slug: 'ai-automation',
+    name: 'AI automation and n8n workflows',
+    h1: 'AI automation and n8n workflows for businesses',
+    metaTitle: 'n8n Developer for AI Automation and Workflows | Freelance',
+    metaDescription:
+      'Freelance n8n developer for AI automation: workflows that connect your apps, add AI steps and remove manual work. Self-hosted or n8n Cloud, fixed price.',
+    answer:
+      'I build AI automations and n8n workflows for businesses: workflows that connect the apps you already use, add an AI step where it saves real time, and run on your own server or n8n Cloud.',
+    intro: [
+      'Most teams lose hours a week copying data between tools, answering the same questions and chasing follow-ups. An automation takes those steps off people: a new lead lands in your CRM with a summary, an invoice is read and filed, a customer gets an answer on WhatsApp or email, and a person steps in only where judgement is needed.',
+      'I use n8n because it can run on your own server, charges by workflow run rather than by each step, and lets me drop into JavaScript or Python when a ready-made node is not enough. Where n8n is the wrong fit, I build the automation as a small service instead. The AI side comes from the same work as PitchGenie, which writes personalised outreach from lead data and analyses replies.',
+    ],
+    included: [
+      { title: 'Workflow mapping and a fixed quote', body: 'A short call to map the steps you repeat today, then a written list of workflows and a fixed price.' },
+      { title: 'n8n workflows', body: 'Workflows that connect your CRM, email, forms, sheets, payments and chat tools, with error alerts so failures never go unnoticed.' },
+      { title: 'AI steps and agents', body: 'OpenAI or Claude steps that summarise, classify, draft replies or extract data, with a person approving anything that goes out.' },
+      { title: 'Hosting and setup', body: 'n8n self-hosted on your own server or set up on n8n Cloud, always in your account, with backups and access you control.' },
+      { title: 'Zapier and Make migration', body: 'Existing Zapier or Make automations rebuilt in n8n when the per-task bills have grown too large.' },
+      { title: 'Handover and support', body: 'A short walkthrough of each workflow and notes on how to change it, plus fixes when an app you use changes its API.' },
+    ],
+    proof: ['pitchgenie', 'claude-ide'],
+    proofNote: 'Products I have built with AI and automation at their core.',
+    faqs: [
+      {
+        q: 'Why n8n instead of Zapier or Make?',
+        a: 'n8n can run on your own server, charges by workflow run rather than by each step, and allows custom code inside a workflow. Zapier and Make are quicker for very simple flows, so I suggest them when they fit better.',
+      },
+      {
+        q: 'What can you automate?',
+        a: 'Lead capture into your CRM, follow-up emails, WhatsApp and email replies, invoice and document processing, reports from your sheets or database, and syncing data between the tools you use.',
+      },
+      {
+        q: 'Where does n8n run, and who owns it?',
+        a: 'On your own server or your n8n Cloud account. The workflows, credentials and data stay in your accounts, not mine.',
+      },
+      {
+        q: 'Will AI send messages to my customers on its own?',
+        a: 'Only if you want it to. By default an AI step drafts or sorts, and a person on your team approves anything that goes out.',
+      },
+    ],
+    related: ['ai-integration', 'mvp-development', 'hire-developer-in-india'],
   },
   {
     slug: 'business-websites',
@@ -214,7 +270,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How much does a business website cost?',
-        a: 'It depends on the number of pages, the design work and features like forms, booking or a blog. I quote a fixed price after a short call, before any work starts.',
+        a: 'Business websites start from ₹15,000 in India, or $400 for clients abroad. The final price depends on the number of pages, the design work and features like forms, booking or a blog, and I quote it as a fixed price after a short call.',
       },
       {
         q: 'Will my website be ready for Google?',
@@ -226,6 +282,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['shopify-development', 'nextjs-development', 'mvp-development'],
+    pricing: {
+      line: 'Business websites start from ₹15,000 in India, or $400 for clients abroad.',
+      offers: [{ price: 15000, currency: 'INR' }, { price: 400, currency: 'USD' }],
+    },
   },
   {
     slug: 'mobile-app-development',
@@ -263,6 +323,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['freelance-app-developer', 'mvp-development', 'hire-developer-in-india'],
+    pricing: {
+      line: 'Mobile apps start from ₹1,20,000 in India, or $2,500 for clients abroad.',
+      offers: [{ price: 120000, currency: 'INR' }, { price: 2500, currency: 'USD' }],
+    },
   },
   {
     slug: 'freelance-app-developer',
@@ -298,7 +362,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How is an app project priced?',
-        a: 'Every project gets a fixed price, quoted after a short call about scope. You see the milestones and the total before any work starts.',
+        a: 'Web apps start from ₹80,000 or $2,000, and mobile apps from ₹1,20,000 or $2,500. Every project gets a fixed price, quoted after a short call about scope, and you see the milestones and the total before any work starts.',
       },
       {
         q: 'Can you work with clients outside India?',
@@ -306,6 +370,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['mobile-app-development', 'mvp-development', 'nextjs-development'],
+    pricing: {
+      line: 'Web apps start from ₹80,000 or $2,000, and mobile apps from ₹1,20,000 or $2,500.',
+      offers: [{ price: 80000, currency: 'INR' }, { price: 2000, currency: 'USD' }],
+    },
   },
   {
     slug: 'hire-developer-in-india',
@@ -348,6 +416,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['mvp-development', 'shopify-development', 'nextjs-development'],
+    pricing: {
+      line: 'Hourly work is $20 an hour, and fixed-price MVP web apps start from $2,000.',
+      offers: [{ price: 20, currency: 'USD', unit: 'hour' }, { price: 2000, currency: 'USD' }],
+    },
   },
 ];
 

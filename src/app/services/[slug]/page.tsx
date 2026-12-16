@@ -62,6 +62,15 @@ export default async function ServicePage({ params }: Props) {
       url: `${siteUrl}${path}`,
       provider: { '@id': ids.business },
       areaServed: businessNode.areaServed,
+      ...(s.pricing && {
+        offers: s.pricing.offers.map((o) => ({
+          '@type': 'Offer',
+          priceCurrency: o.currency,
+          priceSpecification: o.unit
+            ? { '@type': 'UnitPriceSpecification', price: o.price, priceCurrency: o.currency, unitText: o.unit }
+            : { '@type': 'PriceSpecification', minPrice: o.price, priceCurrency: o.currency },
+        })),
+      }),
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: `${s.name}: what is included`,
@@ -87,6 +96,11 @@ export default async function ServicePage({ params }: Props) {
             {s.h1}
           </h1>
           <p className="mt-7 max-w-3xl text-xl leading-relaxed text-ink">{s.answer}</p>
+          {s.pricing && (
+            <p className="mt-5 inline-flex rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-ink">
+              {s.pricing.line}
+            </p>
+          )}
           <div className="mt-6 max-w-3xl space-y-5 text-lg leading-relaxed text-muted">
             {s.intro.map((p) => (
               <p key={p}>{p}</p>
