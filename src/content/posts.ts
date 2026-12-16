@@ -14,6 +14,7 @@ export type Post = {
   /** The answer in one or two sentences, shown first. */
   answer: string;
   blocks: Block[];
+  sources?: { name: string; url: string }[];
   faqs: { q: string; a: string }[];
   service: string;
 };
@@ -28,7 +29,7 @@ export const posts: Post[] = [
     published: '2026-12-16',
     updated: '2026-12-16',
     answer:
-      'In India, a freelancer typically charges ₹10,000 to ₹40,000 for a simple 1 to 5 page website and ₹40,000 to ₹1,50,000 for a dynamic business site, while agencies charge ₹50,000 to ₹1,50,000 for a business site and ₹1,50,000 to ₹4,00,000 or more for an online store, according to Hostinger India\'s 2026 guide. Domain, hosting and upkeep add a few thousand rupees a year.',
+      'In India, a freelancer typically charges ₹10,000 to ₹40,000 for a small static website and ₹40,000 to ₹1,50,000 for a dynamic business site, while agencies charge ₹50,000 to ₹1,50,000 for a business site and ₹1,50,000 to ₹4,00,000 or more for an online store, according to Hostinger India\'s 2026 guide. Domain, hosting and upkeep add a few thousand rupees a year.',
     blocks: [
       {
         h2: 'Website cost in India by type of site',
@@ -37,7 +38,7 @@ export const posts: Post[] = [
           caption: 'Website cost in India by type of site, 2026, before GST (source: Hostinger India)',
           head: ['Type of site', 'Built by', 'Typical price'],
           rows: [
-            ['Simple site, 1 to 5 pages', 'Freelancer', '₹10,000 to ₹40,000'],
+            ['Small static site', 'Freelancer', '₹10,000 to ₹40,000'],
             ['Dynamic business site', 'Freelancer', '₹40,000 to ₹1,50,000'],
             ['Business site, 5 to 15 pages', 'Agency', '₹50,000 to ₹1,50,000'],
             ['Online store (WooCommerce)', 'Freelancer', '₹25,000 to ₹1,00,000'],
@@ -98,7 +99,7 @@ export const posts: Post[] = [
     faqs: [
       {
         q: 'How much does a basic website cost in India?',
-        a: 'A simple 1 to 5 page website typically costs ₹10,000 to ₹40,000 from a freelancer, according to Hostinger India\'s 2026 guide, plus about ₹2,500 to ₹9,500 a year for domain and hosting.',
+        a: 'A small static website typically costs ₹10,000 to ₹40,000 from a freelancer, according to Hostinger India\'s 2026 guide, plus about ₹2,500 to ₹9,500 a year for domain and hosting.',
       },
       {
         q: 'How much does an e-commerce website cost in India?',
@@ -110,6 +111,9 @@ export const posts: Post[] = [
       },
     ],
     service: 'business-websites',
+    sources: [
+      { name: 'Hostinger India: How much does a website cost in India (updated February 2026)', url: 'https://www.hostinger.com/in/tutorials/website-cost/' },
+    ],
   },
   {
     slug: 'app-development-cost-in-india',
@@ -215,6 +219,11 @@ export const posts: Post[] = [
       },
     ],
     service: 'freelance-app-developer',
+    sources: [
+      { name: 'GoodFirms: App development cost in India (updated December 2026)', url: 'https://www.goodfirms.co/blog/app-development-cost-india' },
+      { name: 'Google Play Console Help: getting started and registration fee', url: 'https://support.google.com/googleplay/android-developer/answer/6112435' },
+      { name: 'Apple Developer Program: membership fee', url: 'https://developer.apple.com/programs/enroll/' },
+    ],
   },
   {
     slug: 'what-is-an-mvp',
