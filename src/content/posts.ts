@@ -118,8 +118,8 @@ export const posts: Post[] = [
   },
   {
     slug: 'hire-shopify-developer',
-    title: 'Hire a Shopify developer (2026): costs, where to look and what to check',
-    metaTitle: 'Hire a Shopify Developer (2026): Costs and What to Check',
+    title: 'How to hire a Shopify developer (2026): rates, where to look and what to check',
+    metaTitle: 'How to Hire a Shopify Developer (2026): Rates and Checklist',
     description:
       'How to hire a Shopify developer: hourly rates by experience, where to find one, freelancer or agency, the questions to ask, and how to give store access safely.',
     published: '2026-12-16',
