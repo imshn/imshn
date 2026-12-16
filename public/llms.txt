@@ -22,6 +22,14 @@
 - [Freelance app developer](https://imshn.vercel.app/services/freelance-app-developer): web apps in Next.js and mobile apps in React Native on one shared back end
 - [Hire a developer in India](https://imshn.vercel.app/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
 
+## Starting prices
+- Business websites: from ₹15,000 in India, or $400 abroad
+- Shopify stores: from ₹25,000 in India, or $600 abroad
+- MVP web apps: from ₹80,000 in India, or $2,000 abroad
+- Mobile apps: from ₹1,20,000 in India, or $2,500 abroad
+- Hourly work: $20 an hour
+- Every project gets a fixed quote after a short scope call
+
 ## How he works
 - Fixed-price quote with written scope and milestones before work starts
 - Live preview link from day one, written updates every one to two days

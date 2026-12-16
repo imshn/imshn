@@ -17,6 +17,11 @@ export type ServicePage = {
   proofNote: string;
   faqs: { q: string; a: string }[];
   related: string[];
+  /** Confirmed starting prices (16 Dec 2026). Shown under the answer and in the Service schema. */
+  pricing?: {
+    line: string;
+    offers: { price: number; currency: 'INR' | 'USD'; unit?: 'hour' }[];
+  };
 };
 
 export const servicePages: ServicePage[] = [
@@ -46,7 +51,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       {
         q: 'How much does it cost to build an MVP?',
-        a: 'It depends on the number of user roles, integrations and screens in the first version. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
+        a: 'It depends on the number of user roles, integrations and screens in the first version. MVP web apps start from ₹80,000 in India, or $2,000 for clients abroad. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
       },
       {
         q: 'How long does an MVP take to build?',
@@ -62,6 +67,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['nextjs-development', 'ai-integration', 'hire-developer-in-india'],
+    pricing: {
+      line: 'MVP web apps start from ₹80,000 in India, or $2,000 for clients abroad.',
+      offers: [{ price: 80000, currency: 'INR' }, { price: 2000, currency: 'USD' }],
+    },
   },
   {
     slug: 'shopify-development',
@@ -100,10 +109,14 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How is a Shopify project priced?',
-        a: 'Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
+        a: 'Shopify stores start from ₹25,000 in India, or $600 for clients abroad. Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
       },
     ],
     related: ['business-websites', 'nextjs-development', 'hire-developer-in-india'],
+    pricing: {
+      line: 'Shopify stores start from ₹25,000 in India, or $600 for clients abroad.',
+      offers: [{ price: 25000, currency: 'INR' }, { price: 600, currency: 'USD' }],
+    },
   },
   {
     slug: 'nextjs-development',
@@ -214,7 +227,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How much does a business website cost?',
-        a: 'It depends on the number of pages, the design work and features like forms, booking or a blog. I quote a fixed price after a short call, before any work starts.',
+        a: 'Business websites start from ₹15,000 in India, or $400 for clients abroad. The final price depends on the number of pages, the design work and features like forms, booking or a blog, and I quote it as a fixed price after a short call.',
       },
       {
         q: 'Will my website be ready for Google?',
@@ -226,6 +239,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['shopify-development', 'nextjs-development', 'mvp-development'],
+    pricing: {
+      line: 'Business websites start from ₹15,000 in India, or $400 for clients abroad.',
+      offers: [{ price: 15000, currency: 'INR' }, { price: 400, currency: 'USD' }],
+    },
   },
   {
     slug: 'mobile-app-development',
@@ -263,6 +280,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['freelance-app-developer', 'mvp-development', 'hire-developer-in-india'],
+    pricing: {
+      line: 'Mobile apps start from ₹1,20,000 in India, or $2,500 for clients abroad.',
+      offers: [{ price: 120000, currency: 'INR' }, { price: 2500, currency: 'USD' }],
+    },
   },
   {
     slug: 'freelance-app-developer',
@@ -298,7 +319,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How is an app project priced?',
-        a: 'Every project gets a fixed price, quoted after a short call about scope. You see the milestones and the total before any work starts.',
+        a: 'Web apps start from ₹80,000 or $2,000, and mobile apps from ₹1,20,000 or $2,500. Every project gets a fixed price, quoted after a short call about scope, and you see the milestones and the total before any work starts.',
       },
       {
         q: 'Can you work with clients outside India?',
@@ -306,6 +327,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['mobile-app-development', 'mvp-development', 'nextjs-development'],
+    pricing: {
+      line: 'Web apps start from ₹80,000 or $2,000, and mobile apps from ₹1,20,000 or $2,500.',
+      offers: [{ price: 80000, currency: 'INR' }, { price: 2000, currency: 'USD' }],
+    },
   },
   {
     slug: 'hire-developer-in-india',
@@ -348,6 +373,10 @@ export const servicePages: ServicePage[] = [
       },
     ],
     related: ['mvp-development', 'shopify-development', 'nextjs-development'],
+    pricing: {
+      line: 'Hourly work is $20 an hour, and fixed-price MVP web apps start from $2,000.',
+      offers: [{ price: 20, currency: 'USD', unit: 'hour' }, { price: 2000, currency: 'USD' }],
+    },
   },
 ];
 
