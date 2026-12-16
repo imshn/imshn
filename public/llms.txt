@@ -60,6 +60,7 @@
 ## Contact
 - Website: https://imshn.vercel.app
 - About: https://imshn.vercel.app/about
+- Contact: https://imshn.vercel.app/contact
 - Blog feed: https://imshn.vercel.app/blog/rss.xml
 - Email: shahnawaz28april@gmail.com
 - Book a call: https://calendly.com/shahnawaz28april/30min

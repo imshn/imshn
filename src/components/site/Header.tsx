@@ -23,9 +23,9 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        <a href="/#contact" className="btn btn-dark h-9 shrink-0 px-4 text-sm" data-magnetic>
+        <Link href="/contact" className="btn btn-dark h-9 shrink-0 px-4 text-sm" data-magnetic>
           Start a project
-        </a>
+        </Link>
       </div>
       <nav aria-label="Main (mobile)" className="wrap flex gap-5 overflow-x-auto pb-3 text-sm md:hidden">
         {links.map((l) => (

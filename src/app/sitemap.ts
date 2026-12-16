@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${siteUrl}/`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 1 },
     { url: `${siteUrl}/about`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${siteUrl}/contact`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${siteUrl}/services`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 0.9 },
     ...servicePages.map((s) => ({
       url: `${siteUrl}/services/${s.slug}`,
