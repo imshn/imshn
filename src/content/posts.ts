@@ -21,6 +21,97 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'hire-shopify-developer',
+    title: 'Hire a Shopify developer (2026): costs, where to look and what to check',
+    metaTitle: 'Hire a Shopify Developer (2026): Costs and What to Check',
+    description:
+      'How to hire a Shopify developer: hourly rates by experience, where to find one, freelancer or agency, the questions to ask, and how to give store access safely.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'Upwork puts the typical Shopify developer at $15 to $29 an hour, from about $15 for beginners to $95 for experts. Look in the Shopify Partner Directory, on freelance marketplaces or through referrals, ask to see live stores they built, agree a fixed scope, and give access through a Shopify collaborator account rather than your password.',
+    blocks: [
+      {
+        h2: 'What a Shopify developer costs',
+        table: {
+          caption: 'Shopify developer hourly rates on Upwork, by experience (source: Upwork, December 2026)',
+          head: ['Experience', 'Typical hourly rate'],
+          rows: [
+            ['Beginner', '$15'],
+            ['Intermediate', '$33'],
+            ['Expert', '$95'],
+            ['Median range, all levels', '$15 to $29'],
+          ],
+        },
+        after: [
+          'For a defined job, such as setting up a new store or adding custom sections to a theme, a fixed price is usually better than hourly billing: you know the total before work starts.',
+        ],
+      },
+      {
+        h2: 'Where to find a Shopify developer',
+        list: [
+          'Shopify Partner Directory: Shopify\'s own list of agency Partners. Profiles show the services and markets each Partner has worked in, based on Shopify\'s data.',
+          'Freelance marketplaces such as Upwork: you can see past work and reviews and pay through the platform.',
+          'Referrals: ask other store owners who built their store and whether they would hire them again.',
+          'Directly: many freelancers show their Shopify work on their own site with live store links.',
+        ],
+      },
+      {
+        h2: 'Freelancer or agency',
+        paras: [
+          'A freelancer is usually cheaper and faster for a store launch, theme changes or a migration, because you talk directly to the person doing the work. An agency makes sense when you also need branding, photography, copywriting and ads from one team, or a large Shopify Plus build.',
+        ],
+      },
+      {
+        h2: 'What to check before you hire',
+        list: [
+          'Live stores they built, with links, and what exactly they did on each one.',
+          'Theme work in Liquid, Shopify\'s theme language, if you need custom sections or design changes rather than app installs.',
+          'A written scope: pages, sections, apps, integrations and what counts as a change.',
+          'Who owns what: the store, the theme, the domain and any app accounts should be in your name.',
+          'Speed: ask how they keep the store fast, because every app adds code to your pages.',
+          'Support after launch: how fixes are handled and what they cost.',
+        ],
+      },
+      {
+        h2: 'How to give a developer access safely',
+        paras: [
+          'Never share your Shopify password. Shopify has collaborator accounts for this: you give the developer a 4-digit request code from Settings, Users, Security, they send an access request, and you choose exactly which permissions they get. Collaborators do not count towards your staff limit, and you can remove their access at any time.',
+        ],
+      },
+      {
+        h2: 'Hiring me',
+        paras: [
+          'I\'m a freelance Shopify developer working remotely from India for brands in India and abroad. MAKE MINE, a vegan beauty and fragrance brand, is a store I built from a blank theme with custom sections, wishlist, compare and shoppable videos. Shopify stores start from ₹25,000 or $600, hourly work is $20 an hour, and every project gets a fixed quote after a short call.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does it cost to hire a Shopify developer?',
+        a: 'Upwork lists a median of $15 to $29 an hour, with beginners at about $15, intermediate developers at $33 and experts at $95. Fixed-price projects are common for store setups and theme work.',
+      },
+      {
+        q: 'Should I give my Shopify developer my password?',
+        a: 'No. Use a collaborator account: share the 4-digit request code from Settings, Users, Security, approve the request with only the permissions needed, and remove access when the work is done.',
+      },
+      {
+        q: 'Is it cheaper to hire a Shopify developer from India?',
+        a: 'It can be, but compare people, not countries. Look at live stores they built, how clearly they communicate and whether they give a written scope, then compare quotes for the same scope.',
+      },
+      {
+        q: 'What is the Shopify Partner Directory?',
+        a: 'It is Shopify\'s own directory of agency Partners. You can browse by service and contact a Partner directly from their profile.',
+      },
+    ],
+    service: 'shopify-development',
+    sources: [
+      { name: 'Upwork: Shopify developer hourly rates', url: 'https://www.upwork.com/hire/shopify-developers/cost/' },
+      { name: 'Shopify Help Center: Partner Directory', url: 'https://help.shopify.com/en/manual/partner-directory' },
+      { name: 'Shopify Help Center: collaborator accounts', url: 'https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts' },
+    ],
+  },
+  {
     slug: 'n8n-pricing',
     title: 'n8n pricing (2026): Cloud plans, self-hosting costs and which to pick',
     metaTitle: 'n8n Pricing (2026): Cloud Plans vs Self-Hosting Costs',
