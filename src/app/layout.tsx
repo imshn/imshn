@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     'web app development',
     'Mohammed Shahnawaz',
   ],
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', types: { 'application/rss+xml': [{ url: '/blog/rss.xml', title: 'Mohammed Shahnawaz: guides' }] } },
   robots: {
     index: true,
     follow: true,

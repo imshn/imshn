@@ -9,7 +9,7 @@ import { breadcrumbNode, graph, ids, pageMetadata, personNode, siteUrl } from '@
 const path = '/blog';
 const title = 'Blog: Guides on MVP Costs, Shopify and React Native | Mohammed Shahnawaz';
 const description =
-  'Straight answers for founders and businesses planning a product: what an MVP costs, how long it takes, Shopify vs WooCommerce and React Native vs Flutter.';
+  'Straight answers for founders and businesses planning a product: what an MVP is and costs, Shopify pricing in India, Shopify vs WooCommerce and React Native vs Flutter.';
 
 export const metadata = pageMetadata({ title, description, path });
 

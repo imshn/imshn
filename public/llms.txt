@@ -17,8 +17,9 @@
 - [Next.js and React development](https://imshn.vercel.app/services/nextjs-development): custom web apps, dashboards, customer portals and real-time apps
 - [Shopify development](https://imshn.vercel.app/services/shopify-development): complete stores, custom themes and sections, store setup and migration
 - [AI integration](https://imshn.vercel.app/services/ai-integration): generation, chat, document processing and automations with OpenAI and Claude
-- [Business websites](https://imshn.vercel.app/services/business-websites): fast, SEO-ready websites built to bring in enquiries
+- [Business websites](https://imshn.vercel.app/services/business-websites): freelance website developer for fast, SEO-ready websites built to bring in enquiries
 - [Mobile apps](https://imshn.vercel.app/services/mobile-app-development): React Native apps for iOS and Android sharing an API with the web product
+- [Freelance app developer](https://imshn.vercel.app/services/freelance-app-developer): web apps in Next.js and mobile apps in React Native on one shared back end
 - [Hire a developer in India](https://imshn.vercel.app/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
 
 ## How he works
@@ -37,6 +38,8 @@
 - Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
 
 ## Guides
+- [What is an MVP? Meaning, examples and how to build one](https://imshn.vercel.app/blog/what-is-an-mvp)
+- [Shopify pricing in India: plans, fees and what a store really costs](https://imshn.vercel.app/blog/shopify-pricing-india)
 - [How much does it cost to build an MVP?](https://imshn.vercel.app/blog/how-much-does-an-mvp-cost)
 - [How long does it take to build an MVP?](https://imshn.vercel.app/blog/how-long-does-it-take-to-build-an-mvp)
 - [Shopify vs WooCommerce](https://imshn.vercel.app/blog/shopify-vs-woocommerce)
@@ -44,6 +47,8 @@
 
 ## Contact
 - Website: https://imshn.vercel.app
+- About: https://imshn.vercel.app/about
+- Blog feed: https://imshn.vercel.app/blog/rss.xml
 - Email: shahnawaz28april@gmail.com
 - Book a call: https://calendly.com/shahnawaz28april/30min
 - Upwork: https://www.upwork.com/freelancers/~010f79118513a7fb6d

@@ -17,10 +17,11 @@ type PageMeta = {
   type?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
+  image?: string;
 };
 
 /** Metadata for an inner page: one title, one description, one canonical URL. */
-export function pageMetadata({ title, description, path, type = 'website', publishedTime, modifiedTime }: PageMeta): Metadata {
+export function pageMetadata({ title, description, path, type = 'website', publishedTime, modifiedTime, image = '/opengraph-image' }: PageMeta): Metadata {
   return {
     title,
     description,
@@ -32,10 +33,10 @@ export function pageMetadata({ title, description, path, type = 'website', publi
       siteName,
       type,
       locale: 'en_US',
-      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Mohammed Shahnawaz, full-stack developer' }],
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
       ...(type === 'article' ? { publishedTime, modifiedTime, authors: [`${siteUrl}/#about`] } : {}),
     },
-    twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image'] },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
 }
 
@@ -82,7 +83,6 @@ export const businessNode = {
   '@type': 'ProfessionalService',
   '@id': ids.business,
   name: `${profile.name}, freelance full-stack developer`,
-  alternateName: 'Mohammed Shahnawaz Development',
   url: siteUrl,
   image: `${siteUrl}/opengraph-image`,
   logo: `${siteUrl}/icon`,

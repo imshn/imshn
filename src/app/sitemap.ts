@@ -5,11 +5,12 @@ import { posts } from '@/content/posts';
 import { siteUrl } from '@/lib/seo';
 
 // Update this date when page content changes, so search engines see a real lastmod.
-const contentUpdated = new Date('2026-12-12');
+const contentUpdated = new Date('2026-12-16');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${siteUrl}/`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 1 },
+    { url: `${siteUrl}/about`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${siteUrl}/services`, lastModified: contentUpdated, changeFrequency: 'monthly', priority: 0.9 },
     ...servicePages.map((s) => ({
       url: `${siteUrl}/services/${s.slug}`,
