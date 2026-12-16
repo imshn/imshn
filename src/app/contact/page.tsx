@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/site/Breadcrumbs';
 import JsonLd from '@/components/site/JsonLd';
 import { Contact } from '@/components/site/About';
 import { servicePages } from '@/content/services';
+import { profile } from '@/content/site';
 import { breadcrumbNode, businessNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 const path = '/contact';
@@ -54,8 +55,11 @@ export default function ContactPage() {
           </h1>
           <p className="mt-7 max-w-2xl text-xl leading-relaxed text-ink">
             I&apos;m Mohammed Shahnawaz, a freelance full-stack developer. To start a project, use the form below, book a
-            free 30-minute call, or message me on WhatsApp or by email. Every project gets a written scope and a fixed
-            quote before work starts.
+            free 30-minute call, or message me on WhatsApp. You can also email me directly at{' '}
+            <a href={`mailto:${profile.email}`} className="font-medium underline underline-offset-4">
+              {profile.email}
+            </a>
+            . Every project gets a written scope and a fixed quote before work starts.
           </p>
           <a href="#contact" className="btn btn-dark mt-8">
             Go to the form
