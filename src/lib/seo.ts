@@ -34,7 +34,7 @@ export function pageMetadata({ title, description, path, type = 'website', publi
       type,
       locale: 'en_US',
       images: [{ url: image, width: 1200, height: 630, alt: title }],
-      ...(type === 'article' ? { publishedTime, modifiedTime, authors: [`${siteUrl}/#about`] } : {}),
+      ...(type === 'article' ? { publishedTime, modifiedTime, authors: [`${siteUrl}/about`] } : {}),
     },
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   };

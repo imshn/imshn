@@ -1,7 +1,8 @@
 // Blog posts. Each one answers a question buyers search for, opens with a direct answer,
 // and links to the service it relates to. Only general, checkable facts and first-hand experience.
 
-export type Block = { h2: string; paras?: string[]; list?: string[]; after?: string[] };
+export type Table = { caption: string; head: string[]; rows: string[][] };
+export type Block = { h2: string; paras?: string[]; list?: string[]; table?: Table; after?: string[] };
 
 export type Post = {
   slug: string;
@@ -32,13 +33,18 @@ export const posts: Post[] = [
       {
         h2: 'Website cost in India by type of site',
         paras: ['Hostinger India\'s pricing guide, updated in February 2026, gives these ranges before GST:'],
-        list: [
-          'Simple site of 1 to 5 pages, built by a freelancer: ₹10,000 to ₹40,000.',
-          'Dynamic business site, built by a freelancer: ₹40,000 to ₹1,50,000.',
-          'Small business site of 5 to 15 pages, built by an agency: ₹50,000 to ₹1,50,000.',
-          'Online store: ₹25,000 to ₹1,00,000 from a freelancer on WooCommerce, or ₹1,50,000 to ₹4,00,000 and more from an agency.',
-          'Custom web app or SaaS: ₹2,50,000 to ₹10,00,000 and more.',
-        ],
+        table: {
+          caption: 'Website cost in India by type of site, 2026, before GST (source: Hostinger India)',
+          head: ['Type of site', 'Built by', 'Typical price'],
+          rows: [
+            ['Simple site, 1 to 5 pages', 'Freelancer', '₹10,000 to ₹40,000'],
+            ['Dynamic business site', 'Freelancer', '₹40,000 to ₹1,50,000'],
+            ['Business site, 5 to 15 pages', 'Agency', '₹50,000 to ₹1,50,000'],
+            ['Online store (WooCommerce)', 'Freelancer', '₹25,000 to ₹1,00,000'],
+            ['Online store', 'Agency', '₹1,50,000 to ₹4,00,000+'],
+            ['Custom web app or SaaS', 'Freelancer or agency', '₹2,50,000 to ₹10,00,000+'],
+          ],
+        },
       },
       {
         h2: 'Freelancer or agency for a website',
@@ -49,14 +55,19 @@ export const posts: Post[] = [
       },
       {
         h2: 'The yearly costs after the site is built',
-        list: [
-          'Domain: ₹500 to ₹1,500 a year for a .com or .in.',
-          'Hosting: ₹2,000 to ₹8,000 a year for a typical small business site.',
-          'Maintenance: ₹1,500 to ₹10,000 a year for a small site, or ₹10,000 to ₹25,000 for an online store, if a freelancer looks after it.',
-          'Payment gateway fees on an online store: 2 to 3% per transaction.',
-          'Premium plugins, if the site runs on WordPress: ₹1,000 to ₹8,000 a year each.',
-        ],
-        after: ['All figures are from Hostinger India\'s 2026 guide and exclude GST.'],
+        table: {
+          caption: 'Yearly website running costs in India, 2026, before GST (source: Hostinger India)',
+          head: ['Cost', 'Typical amount'],
+          rows: [
+            ['Domain (.com or .in)', '₹500 to ₹1,500 a year'],
+            ['Hosting, small business site', '₹2,000 to ₹8,000 a year'],
+            ['Maintenance, small site', '₹1,500 to ₹10,000 a year'],
+            ['Maintenance, online store', '₹10,000 to ₹25,000 a year'],
+            ['Payment gateway, online store', '2 to 3% per transaction'],
+            ['Premium WordPress plugins', '₹1,000 to ₹8,000 a year each'],
+          ],
+        },
+        after: ['Maintenance figures assume a freelancer looks after the site.'],
       },
       {
         h2: 'What makes a website cost more',
@@ -114,13 +125,17 @@ export const posts: Post[] = [
       {
         h2: 'App development cost in India by type of app',
         paras: ['GoodFirms, a directory of development companies, gives these agency price ranges for India in December 2026:'],
-        list: [
-          'Basic MVP with one type of user: ₹9,50,000 to ₹21,40,000.',
-          'Booking or service business app: ₹22,80,000 to ₹38,00,000.',
-          'Online store or shopping app: ₹38,00,000 to ₹66,50,000.',
-          'Multi-vendor, on-demand platform: ₹45,60,000 to ₹80,00,000.',
-          'AI-powered business app: ₹53,20,000 to ₹90,25,000.',
-        ],
+        table: {
+          caption: 'Agency app development cost in India by app type, December 2026 (source: GoodFirms)',
+          head: ['Type of app', 'Agency price range'],
+          rows: [
+            ['Basic MVP, one type of user', '₹9,50,000 to ₹21,40,000'],
+            ['Booking or service business app', '₹22,80,000 to ₹38,00,000'],
+            ['Online store or shopping app', '₹38,00,000 to ₹66,50,000'],
+            ['Multi-vendor, on-demand platform', '₹45,60,000 to ₹80,00,000'],
+            ['AI-powered business app', '₹53,20,000 to ₹90,25,000'],
+          ],
+        },
         after: [
           'These are agency figures for full products with design, testing and project management. A focused first version, built by one experienced developer, usually costs a fraction of this.',
         ],
@@ -145,13 +160,17 @@ export const posts: Post[] = [
       {
         h2: 'Hourly rates for app developers in Indian cities',
         paras: ['If you are paying by the hour, GoodFirms lists these ranges for 2026:'],
-        list: [
-          'Mumbai: ₹2,400 to ₹8,000 an hour.',
-          'Bangalore: ₹1,600 to ₹7,000 an hour.',
-          'Chennai: ₹1,100 to ₹5,000 an hour.',
-          'Ahmedabad: ₹900 to ₹5,000 an hour.',
-          'Jaipur: ₹900 to ₹4,000 an hour.',
-        ],
+        table: {
+          caption: 'App developer hourly rates by Indian city, 2026 (source: GoodFirms)',
+          head: ['City', 'Hourly rate'],
+          rows: [
+            ['Mumbai', '₹2,400 to ₹8,000'],
+            ['Bangalore', '₹1,600 to ₹7,000'],
+            ['Chennai', '₹1,100 to ₹5,000'],
+            ['Ahmedabad', '₹900 to ₹5,000'],
+            ['Jaipur', '₹900 to ₹4,000'],
+          ],
+        },
         after: [
           'For most first versions, a fixed price is better than hourly billing: you know the total before work starts, and the developer carries the risk of the estimate.',
         ],
