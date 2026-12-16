@@ -19,6 +19,14 @@ export type ServicePage = {
   proofNote: string;
   faqs: { q: string; a: string }[];
   related: string[];
+  /** A fixed package: what the starting price buys. Shown as its own section under the hero. */
+  package?: {
+    title: string;
+    lead: string;
+    items: { title: string; body: string }[];
+    timeline: string;
+    notIncluded: string;
+  };
   /** Confirmed starting prices (17 Dec 2026). Shown under the answer and in the Service schema. */
   pricing?: {
     line: string;
@@ -80,15 +88,31 @@ const pages: ServicePage[] = [
     h1: 'Shopify developer for hire: custom stores, themes and sections',
     metaTitle: 'Hire a Shopify Developer | Custom Shopify Store Development',
     metaDescription:
-      'Freelance Shopify developer for custom themes, sections and full store builds. I built the MAKE MINE store from a blank theme to launch. Fixed-price quotes.',
+      'Freelance Shopify developer: a custom-coded storefront for your brand, no paid theme to buy, live in 2 to 3 weeks. From ₹20,000 in India or $800 abroad.',
     answer:
-      'I am a freelance Shopify developer who builds complete stores, custom themes and theme sections in Liquid and JavaScript, from a blank theme to launch, on a fixed price.',
+      'I am a freelance Shopify developer who codes your storefront for your brand, as a custom theme or a headless Hydrogen storefront, and sets up the whole store around it, live in 2 to 3 weeks on a fixed price.',
     intro: [
-      'A Shopify store should look like your brand, load quickly and make buying easy. I build custom sections and pages around your products instead of forcing them into a generic template, and only add the apps you actually need.',
+      'Most stores start from a ready-made theme, so they look like thousands of others and still need a developer to change them. I write the storefront for your products instead, in Liquid and JavaScript or in Hydrogen, and only add the apps you actually need.',
       'MAKE MINE, a vegan and cruelty-free beauty and fragrance brand, is a store I built from scratch: store setup, theme, every product, and features like a wishlist, compare, shoppable videos and a cart drawer with a free-shipping progress bar.',
     ],
+    package: {
+      title: 'The Shopify store package: from ₹20,000 in India, $800 abroad',
+      lead: 'A custom-coded storefront is the heart of it, so there is no paid theme to buy. Paid themes on the Shopify Theme Store cost $100 to $500.',
+      items: [
+        { title: 'Custom storefront for your brand', body: 'A Shopify theme coded for your products, editable from the theme editor, or a headless storefront on Shopify Hydrogen. Hydrogen hosting on Shopify Oxygen costs nothing extra on paid Shopify plans.' },
+        { title: 'Every page designed', body: 'Home, collection, product, cart and search pages, plus About, Contact, FAQ and your refund, shipping, privacy and terms pages.' },
+        { title: 'Up to 50 products added', body: 'Products with variants, photos and descriptions from your sheet, organised into collections and menus.' },
+        { title: 'Payments and shipping', body: 'Razorpay or Shopify Payments, cash on delivery if you want it, shipping rates for India and abroad, and Shiprocket if you use it. Tested with a real order.' },
+        { title: 'GST and store settings', body: 'Taxes set up with the rates your accountant confirms, plus order emails, checkout and your domain connected.' },
+        { title: 'SEO and analytics', body: 'Page titles, descriptions and image alt text, your sitemap in Google Search Console and Google Analytics connected.' },
+        { title: 'Fast on phones', body: 'Built mobile first, with light code and optimised images, and checked on a real phone before launch.' },
+        { title: 'Training and support', body: 'A one-hour training call, a recorded walkthrough video, two rounds of design changes and 30 days of free support after launch.' },
+      ],
+      timeline: 'Live in 2 to 3 weeks from the day you send your products, photos and logo.',
+      notIncluded: 'Not included: your Shopify plan, domain, paid apps, product photography, copywriting and logo design.',
+    },
     included: [
-      { title: 'Store setup', body: 'Products, collections, navigation, policies, shipping and payments set up properly from the start.' },
+      { title: 'Custom storefronts', body: 'A theme coded for your brand in Liquid and JavaScript, or a headless storefront on Shopify Hydrogen, instead of a paid template.' },
       { title: 'Custom theme sections', body: 'Sections and templates built in Liquid, so your team can edit content from the theme editor without code.' },
       { title: 'Conversion features', body: 'Mega menus, cart drawers, free-shipping progress bars, wishlists, product compare, bundles and gift hampers.' },
       { title: 'Speed and fixes', body: 'Fewer apps, lighter scripts and optimised images, so pages load quickly on mobile.' },
@@ -97,6 +121,22 @@ const pages: ServicePage[] = [
     proof: ['makemine'],
     proofNote: 'A Shopify store I built from a blank theme to launch.',
     faqs: [
+      {
+        q: 'How much does a Shopify store cost?',
+        a: 'Shopify stores start from ₹20,000 in India, or $800 for clients abroad. That covers a custom-coded storefront, up to 50 products, payments, shipping, SEO basics, training and 30 days of support. The final fixed price depends on scope, such as a bigger catalogue or custom features, and I quote it after a short call.',
+      },
+      {
+        q: 'How long does it take to build a Shopify store?',
+        a: 'Two to three weeks from the day you send your products, photos and logo. You get a preview link from the first day and updates every one to two days.',
+      },
+      {
+        q: 'Do I need to buy a paid Shopify theme?',
+        a: 'No. I code the storefront for your brand, so you skip the $100 to $500 that paid themes on the Shopify Theme Store cost, and you get a design nobody else has.',
+      },
+      {
+        q: 'Do you build headless Shopify stores?',
+        a: 'Yes, on Shopify Hydrogen. Hosting on Shopify Oxygen is included at no extra charge on paid Shopify plans. A custom theme suits most stores because it works with every Shopify app and the theme editor, and I will tell you on the call which fits you.',
+      },
       {
         q: 'Can you build a Shopify store from scratch?',
         a: 'Yes. I built the MAKE MINE store from a blank Shopify theme to launch, including the store setup, the theme, every product page and custom features.',
@@ -109,15 +149,11 @@ const pages: ServicePage[] = [
         q: 'Do you build WooCommerce or WordPress stores?',
         a: 'No. I build on Shopify for stores and on Next.js for custom web apps. If you are choosing a platform, I am happy to explain the trade-offs on a call.',
       },
-      {
-        q: 'How is a Shopify project priced?',
-        a: 'Shopify stores start from ₹20,000 in India, or $800 for clients abroad. Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
-      },
     ],
     related: ['business-websites', 'nextjs-development', 'hire-developer-in-india'],
     pricing: {
-      line: 'Shopify stores start from ₹20,000 in India, or $800 for clients abroad.',
-      offers: [{ price: 20000, currency: 'INR' }, { price: 800, currency: 'USD' }],
+      line: 'Shopify stores from ₹20,000 in India, or $800 abroad. Custom storefront included, live in 2 to 3 weeks.',
+      offers: [{ price: 25000, currency: 'INR' }, { price: 600, currency: 'USD' }],
     },
   },
   {

@@ -22,6 +22,8 @@ export default function ContactForm() {
     const name = String(data.get('name') || '').trim();
     const email = String(data.get('email') || '').trim();
     const message = String(data.get('message') || '').trim();
+    const whatsapp = String(data.get('whatsapp') || '').trim();
+    const budget = String(data.get('budget') || '').trim();
 
     setStatus('sending');
     setError('');
@@ -37,6 +39,8 @@ export default function ContactForm() {
           name,
           email,
           message,
+          whatsapp: whatsapp || 'Not given',
+          budget: budget || 'Not given',
           page: typeof window !== 'undefined' ? window.location.href : '',
         }),
       });
@@ -56,7 +60,9 @@ export default function ContactForm() {
     return (
       <div role="status" className="rounded-2xl border border-paper/20 bg-paper/[0.04] p-8">
         <p className="text-xl font-semibold">Thanks, your message is in.</p>
-        <p className="mt-3 text-paper/70">I&apos;ll read it and get back to you by email.</p>
+        <p className="mt-3 text-paper/70">
+          I&apos;ll reply within 24 hours, by email or on WhatsApp if you shared your number.
+        </p>
         <button type="button" onClick={() => setStatus('idle')} className="mt-6 text-sm underline underline-offset-4">
           Send another message
         </button>
@@ -83,6 +89,31 @@ export default function ContactForm() {
             className={field}
             placeholder="you@company.com"
           />
+        </label>
+      </div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <label className="grid gap-2 text-sm text-paper/70">
+          WhatsApp number (optional)
+          <input
+            name="whatsapp"
+            type="tel"
+            maxLength={30}
+            autoComplete="tel"
+            inputMode="tel"
+            className={field}
+            placeholder="+91 98xxx xxxxx"
+          />
+        </label>
+        <label className="grid gap-2 text-sm text-paper/70">
+          Budget (optional)
+          <select name="budget" defaultValue="" className={field}>
+            <option value="" className="text-ink">Pick a range</option>
+            <option value="Under ₹25,000 / $300" className="text-ink">Under ₹25,000 / $300</option>
+            <option value="₹25,000 to ₹50,000 / $300 to $600" className="text-ink">₹25,000 to ₹50,000 / $300 to $600</option>
+            <option value="₹50,000 to ₹1,00,000 / $600 to $1,200" className="text-ink">₹50,000 to ₹1,00,000 / $600 to $1,200</option>
+            <option value="Above ₹1,00,000 / $1,200" className="text-ink">Above ₹1,00,000 / $1,200</option>
+            <option value="Not sure yet" className="text-ink">Not sure yet</option>
+          </select>
         </label>
       </div>
       <label className="grid gap-2 text-sm text-paper/70">

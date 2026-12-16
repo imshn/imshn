@@ -7,10 +7,11 @@ import Breadcrumbs from '@/components/site/Breadcrumbs';
 import FaqList from '@/components/site/FaqList';
 import JsonLd from '@/components/site/JsonLd';
 import CalendlyButton from '@/components/site/CalendlyButton';
+import TrackedLink from '@/components/site/TrackedLink';
 import { Contact } from '@/components/site/About';
 import { getService, servicePages } from '@/content/services';
 import { posts } from '@/content/posts';
-import { clientSites, featured } from '@/content/site';
+import { clientSites, featured, profile } from '@/content/site';
 import { breadcrumbNode, businessNode, faqNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 const calculatorServices = ['business-websites', 'shopify-development', 'mvp-development', 'mobile-app-development', 'freelance-app-developer'];
@@ -113,8 +114,39 @@ export default async function ServicePage({ params }: Props) {
               Get a fixed quote
             </a>
             <CalendlyButton className="btn btn-light">Book a 30-min call</CalendlyButton>
+            <TrackedLink
+              method="whatsapp"
+              href={profile.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-light"
+            >
+              Message on WhatsApp
+            </TrackedLink>
           </div>
         </section>
+
+        {s.package && (
+          <section id="package" className="border-t border-line">
+            <div className="wrap py-20 md:py-28">
+              <p data-reveal className="eyebrow">The package</p>
+              <h2 data-reveal className="section-title mt-4 max-w-3xl">{s.package.title}</h2>
+              <p data-reveal className="mt-6 max-w-3xl text-lg leading-relaxed text-muted">{s.package.lead}</p>
+              <ul data-reveal className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+                {s.package.items.map((i) => (
+                  <li key={i.title} className="bg-white p-7">
+                    <h3 className="text-lg font-semibold tracking-tight text-ink">{i.title}</h3>
+                    <p className="mt-3 text-[15px] leading-relaxed text-muted">{i.body}</p>
+                  </li>
+                ))}
+              </ul>
+              <p data-reveal className="mt-8 inline-flex rounded-full border border-line bg-white px-4 py-2 text-[15px] font-medium text-ink">
+                {s.package.timeline}
+              </p>
+              <p data-reveal className="mt-4 max-w-3xl text-[15px] leading-relaxed text-muted">{s.package.notIncluded}</p>
+            </div>
+          </section>
+        )}
 
         <section className="border-t border-line bg-white">
           <div className="wrap py-20 md:py-28">
@@ -244,7 +276,22 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
         <Contact />
+        <div className="h-20 md:hidden" aria-hidden="true" />
       </main>
+      <div className="fixed inset-x-0 bottom-0 z-40 flex gap-3 border-t border-line bg-paper/95 p-3 backdrop-blur md:hidden">
+        <TrackedLink
+          method="whatsapp"
+          href={profile.whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn btn-dark flex-1 justify-center"
+        >
+          WhatsApp me
+        </TrackedLink>
+        <a href="#contact" className="btn btn-light flex-1 justify-center">
+          Get a fixed quote
+        </a>
+      </div>
       <JsonLd data={data} />
     </>
   );
