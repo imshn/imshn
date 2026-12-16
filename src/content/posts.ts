@@ -21,6 +21,107 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'n8n-pricing',
+    title: 'n8n pricing (2026): Cloud plans, self-hosting costs and which to pick',
+    metaTitle: 'n8n Pricing (2026): Cloud Plans vs Self-Hosting Costs',
+    description:
+      'n8n pricing explained: Starter, Pro, Business and Enterprise plans, what an execution is, the free self-hosted Community edition, VPS costs in India, and which option fits.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'n8n Cloud costs €20 a month for Starter (2,500 workflow executions) and €50 a month for Pro (10,000 executions), billed yearly. Business is €667 a month and self-hosted only. You can also self-host the free Community edition on your own server, where a small VPS in India starts at about ₹499 a month on a two-year term.',
+    blocks: [
+      {
+        h2: 'n8n Cloud plans and prices',
+        table: {
+          caption: 'n8n plans, billed yearly, from n8n\'s pricing page on 16 December 2026',
+          head: ['Plan', 'Price', 'Executions a month', 'Hosting'],
+          rows: [
+            ['Starter', '€20 a month', '2,500', 'n8n Cloud'],
+            ['Pro', '€50 a month', '10,000', 'n8n Cloud'],
+            ['Business', '€667 a month', '40,000', 'Self-hosted only'],
+            ['Enterprise', 'Ask n8n', 'Custom', 'Cloud or self-hosted'],
+            ['Community edition', 'Free', 'No plan limit', 'Self-hosted'],
+          ],
+        },
+        after: [
+          'n8n\'s page lists prices for yearly billing. Starter and Pro come with a free trial that needs no card. The Business trial lasts 14 days and needs a card.',
+        ],
+      },
+      {
+        h2: 'What counts as an execution',
+        paras: [
+          'Each time a workflow runs from start to finish, it counts as one execution, however many steps it has. A workflow that checks for new leads every 15 minutes runs about 2,900 times a month, which is already more than Starter\'s 2,500. Build workflows that react to an event, such as a form submission, rather than checking on a timer, and the same plan goes much further.',
+        ],
+      },
+      {
+        h2: 'Self-hosting n8n: what it costs in India',
+        paras: [
+          'The Community edition is free and runs on your own server. Hostinger India lists these n8n VPS plans, before GST, on a 24-month term paid upfront:',
+        ],
+        table: {
+          caption: 'Hostinger India n8n VPS plans, before GST, December 2026',
+          head: ['Plan', 'First 24 months', 'Renews at', 'CPU and memory'],
+          rows: [
+            ['VM 1', '₹499 a month', '₹799 a month', '1 vCPU, 4 GB'],
+            ['VM 2', '₹649 a month', '₹1,099 a month', '2 vCPU, 6 GB'],
+            ['VM 3', '₹849 a month', '₹1,399 a month', '3 vCPU, 8 GB'],
+          ],
+        },
+        after: [
+          'Self-hosting has no execution limit from n8n, but you look after the server: updates, backups and security. If no one on your team can do that, the Cloud plans are safer.',
+        ],
+      },
+      {
+        h2: 'What the free Community edition leaves out',
+        paras: [
+          'According to n8n\'s docs, the Community edition has almost the full feature set. It leaves out team projects, sharing workflows and credentials with colleagues, single sign-on, environments, Git-based version control and log streaming. For one person or a small team, that rarely matters.',
+          'n8n\'s licence lets a business use the Community edition free for its own workflows. A freelancer can also build and run workflows for clients on their own instance, as long as the clients do not log in to it. You cannot resell n8n as a hosted service where your clients build their own workflows.',
+        ],
+      },
+      {
+        h2: 'Which option to choose',
+        list: [
+          'Starter: you are trying n8n with a few workflows that run on events, not every few minutes.',
+          'Pro: a small business running several live workflows that needs more executions and runs at once.',
+          'Self-hosted Community: you run a lot of workflows, want no execution limit, and have someone to look after the server.',
+          'Business or Enterprise: your team needs single sign-on, Git versioning or separate environments.',
+        ],
+      },
+      {
+        h2: 'Getting workflows built',
+        paras: [
+          'I build n8n workflows and AI automations for businesses: lead capture into your CRM, AI replies and summaries, invoice and report automation, and WhatsApp or email follow-ups. Every project gets a fixed quote after a short call about what you want to automate.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is n8n free?',
+        a: 'The self-hosted Community edition is free to run on your own server. n8n Cloud starts at €20 a month for Starter, billed yearly.',
+      },
+      {
+        q: 'How many executions does n8n Starter include?',
+        a: '2,500 workflow executions a month, with 5 running at the same time, according to n8n\'s pricing page on 16 December 2026.',
+      },
+      {
+        q: 'Is self-hosting n8n cheaper than n8n Cloud?',
+        a: 'For many executions, usually yes: a small VPS in India starts at about ₹499 a month before GST on a two-year term, and n8n sets no execution limit. You do take on updates, backups and security yourself.',
+      },
+      {
+        q: 'Can I use n8n to build automations for my clients?',
+        a: 'Yes. n8n\'s licence FAQ says you may build, run and maintain workflows on your own instance for clients, provided the clients do not access the instance directly.',
+      },
+    ],
+    service: 'ai-automation',
+    sources: [
+      { name: 'n8n: plans and pricing (checked 16 December 2026)', url: 'https://n8n.io/pricing/' },
+      { name: 'n8n Docs: compare editions', url: 'https://docs.n8n.io/deploy/host-n8n/community-edition-features' },
+      { name: 'n8n Docs: licence FAQ', url: 'https://docs.n8n.io/n8n-community-license/community-license/license-faq' },
+      { name: 'Hostinger India: self-hosted n8n VPS plans', url: 'https://www.hostinger.com/in/self-hosted-n8n' },
+    ],
+  },
+  {
     slug: 'wordpress-vs-shopify-india',
     title: 'WordPress vs Shopify for Indian stores (2026): costs, fees and which to pick',
     metaTitle: 'WordPress vs Shopify in India (2026): Costs, Fees and Which to Pick',
