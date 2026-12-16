@@ -70,10 +70,10 @@ export default function Motion() {
             const heading = items.find((el) => el.tagName === 'H1');
             const rest = items.filter((el) => el !== heading);
             const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-            // The heading only moves (never fades) so it is painted at first render for LCP.
+            // Hero items only move, never fade, so the text is painted at first render for LCP.
             // fromTo, not from: the pre-paint CSS may already hold the start state.
             if (heading) tl.fromTo(heading, { y: 28 }, { y: 0, duration: 1 }, 0);
-            tl.fromTo(rest, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.09 }, 0.08);
+            tl.fromTo(rest, { y: 20 }, { y: 0, duration: 0.8, stagger: 0.09 }, 0.08);
           }
 
           // Single reveals

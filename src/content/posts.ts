@@ -1,7 +1,8 @@
 // Blog posts. Each one answers a question buyers search for, opens with a direct answer,
 // and links to the service it relates to. Only general, checkable facts and first-hand experience.
 
-export type Block = { h2: string; paras?: string[]; list?: string[]; after?: string[] };
+export type Table = { caption: string; head: string[]; rows: string[][] };
+export type Block = { h2: string; paras?: string[]; list?: string[]; table?: Table; after?: string[] };
 
 export type Post = {
   slug: string;
@@ -19,6 +20,98 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'website-cost-in-india',
+    title: 'Website cost in India (2026): what you pay and why',
+    metaTitle: 'Website Cost in India (2026): Real Prices and Yearly Costs',
+    description:
+      'What a website costs in India in 2026: freelancer and agency prices by type of site, plus domain, hosting and maintenance costs every year.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'In India, a freelancer typically charges ₹10,000 to ₹40,000 for a simple 1 to 5 page website and ₹40,000 to ₹1,50,000 for a dynamic business site, while agencies charge ₹50,000 to ₹1,50,000 for a business site and ₹1,50,000 to ₹4,00,000 or more for an online store, according to Hostinger India\'s 2026 guide. Domain, hosting and upkeep add a few thousand rupees a year.',
+    blocks: [
+      {
+        h2: 'Website cost in India by type of site',
+        paras: ['Hostinger India\'s pricing guide, updated in February 2026, gives these ranges before GST:'],
+        table: {
+          caption: 'Website cost in India by type of site, 2026, before GST (source: Hostinger India)',
+          head: ['Type of site', 'Built by', 'Typical price'],
+          rows: [
+            ['Simple site, 1 to 5 pages', 'Freelancer', '₹10,000 to ₹40,000'],
+            ['Dynamic business site', 'Freelancer', '₹40,000 to ₹1,50,000'],
+            ['Business site, 5 to 15 pages', 'Agency', '₹50,000 to ₹1,50,000'],
+            ['Online store (WooCommerce)', 'Freelancer', '₹25,000 to ₹1,00,000'],
+            ['Online store', 'Agency', '₹1,50,000 to ₹4,00,000+'],
+            ['Custom web app or SaaS', 'Freelancer or agency', '₹2,50,000 to ₹10,00,000+'],
+          ],
+        },
+      },
+      {
+        h2: 'Freelancer or agency for a website',
+        paras: [
+          'For most small businesses, a good freelancer is the better value: you talk directly to the person building the site, and you are not paying for account managers. The same guide puts freelance rates at ₹800 to ₹3,000 an hour.',
+          'An agency makes sense when the website is part of a bigger brand project, with logo, photography, copywriting and ads handled by one team.',
+        ],
+      },
+      {
+        h2: 'The yearly costs after the site is built',
+        table: {
+          caption: 'Yearly website running costs in India, 2026, before GST (source: Hostinger India)',
+          head: ['Cost', 'Typical amount'],
+          rows: [
+            ['Domain (.com or .in)', '₹500 to ₹1,500 a year'],
+            ['Hosting, small business site', '₹2,000 to ₹8,000 a year'],
+            ['Maintenance, small site', '₹1,500 to ₹10,000 a year'],
+            ['Maintenance, online store', '₹10,000 to ₹25,000 a year'],
+            ['Payment gateway, online store', '2 to 3% per transaction'],
+            ['Premium WordPress plugins', '₹1,000 to ₹8,000 a year each'],
+          ],
+        },
+        after: ['Maintenance figures assume a freelancer looks after the site.'],
+      },
+      {
+        h2: 'What makes a website cost more',
+        list: [
+          'Number of pages and how much of the design is custom.',
+          'Features such as booking, payments, member logins, search or a blog.',
+          'Content: writing the copy and getting good photos often takes longer than building the site.',
+          'Integrations with your CRM, WhatsApp, email tools or accounting software.',
+          'Changes after the design is approved, which is why a written scope matters.',
+        ],
+      },
+      {
+        h2: 'How to get a good website without overpaying',
+        list: [
+          'Decide what the site must do: get enquiries, take bookings or sell products. Build for that first.',
+          'Ask for a fixed price with a written list of pages and features.',
+          'Make sure the domain, hosting and code are in your name, not the developer\'s.',
+          'Check that the site loads fast on a phone and is set up for Google from day one, so it brings in enquiries rather than just existing.',
+        ],
+      },
+      {
+        h2: 'What I charge',
+        paras: [
+          'I build fast, search-ready business websites in Next.js, and Shopify stores for brands selling online. Business websites start from ₹15,000 and Shopify stores from ₹25,000, with a fixed quote after a short call. Small sites can go live in as little as two weeks.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does a basic website cost in India?',
+        a: 'A simple 1 to 5 page website typically costs ₹10,000 to ₹40,000 from a freelancer, according to Hostinger India\'s 2026 guide, plus about ₹2,500 to ₹9,500 a year for domain and hosting.',
+      },
+      {
+        q: 'How much does an e-commerce website cost in India?',
+        a: 'Hostinger India puts a WooCommerce store from a freelancer at ₹25,000 to ₹1,00,000, and an agency-built store at ₹1,50,000 to ₹4,00,000 or more. Payment gateway fees of 2 to 3% per order come on top.',
+      },
+      {
+        q: 'How much does it cost to maintain a website in India each year?',
+        a: 'About ₹1,500 to ₹10,000 a year for a small site, or ₹10,000 to ₹25,000 for an online store, plus domain and hosting renewals.',
+      },
+    ],
+    service: 'business-websites',
+  },
+  {
     slug: 'app-development-cost-in-india',
     title: 'App development cost in India (2026): real price ranges',
     metaTitle: 'App Development Cost in India (2026): Real Price Ranges',
@@ -32,13 +125,17 @@ export const posts: Post[] = [
       {
         h2: 'App development cost in India by type of app',
         paras: ['GoodFirms, a directory of development companies, gives these agency price ranges for India in December 2026:'],
-        list: [
-          'Basic MVP with one type of user: ₹9,50,000 to ₹21,40,000.',
-          'Booking or service business app: ₹22,80,000 to ₹38,00,000.',
-          'Online store or shopping app: ₹38,00,000 to ₹66,50,000.',
-          'Multi-vendor, on-demand platform: ₹45,60,000 to ₹80,00,000.',
-          'AI-powered business app: ₹53,20,000 to ₹90,25,000.',
-        ],
+        table: {
+          caption: 'Agency app development cost in India by app type, December 2026 (source: GoodFirms)',
+          head: ['Type of app', 'Agency price range'],
+          rows: [
+            ['Basic MVP, one type of user', '₹9,50,000 to ₹21,40,000'],
+            ['Booking or service business app', '₹22,80,000 to ₹38,00,000'],
+            ['Online store or shopping app', '₹38,00,000 to ₹66,50,000'],
+            ['Multi-vendor, on-demand platform', '₹45,60,000 to ₹80,00,000'],
+            ['AI-powered business app', '₹53,20,000 to ₹90,25,000'],
+          ],
+        },
         after: [
           'These are agency figures for full products with design, testing and project management. A focused first version, built by one experienced developer, usually costs a fraction of this.',
         ],
@@ -63,13 +160,17 @@ export const posts: Post[] = [
       {
         h2: 'Hourly rates for app developers in Indian cities',
         paras: ['If you are paying by the hour, GoodFirms lists these ranges for 2026:'],
-        list: [
-          'Mumbai: ₹2,400 to ₹8,000 an hour.',
-          'Bangalore: ₹1,600 to ₹7,000 an hour.',
-          'Chennai: ₹1,100 to ₹5,000 an hour.',
-          'Ahmedabad: ₹900 to ₹5,000 an hour.',
-          'Jaipur: ₹900 to ₹4,000 an hour.',
-        ],
+        table: {
+          caption: 'App developer hourly rates by Indian city, 2026 (source: GoodFirms)',
+          head: ['City', 'Hourly rate'],
+          rows: [
+            ['Mumbai', '₹2,400 to ₹8,000'],
+            ['Bangalore', '₹1,600 to ₹7,000'],
+            ['Chennai', '₹1,100 to ₹5,000'],
+            ['Ahmedabad', '₹900 to ₹5,000'],
+            ['Jaipur', '₹900 to ₹4,000'],
+          ],
+        },
         after: [
           'For most first versions, a fixed price is better than hourly billing: you know the total before work starts, and the developer carries the risk of the estimate.',
         ],

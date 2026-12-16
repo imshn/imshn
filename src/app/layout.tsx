@@ -70,21 +70,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `(function(d){try{if(matchMedia('(prefers-reduced-motion: no-preference)').matches){d.classList.add('motion-init');setTimeout(function(){d.classList.remove('motion-init')},2500)}}catch(e){}})(document.documentElement);`,
           }}
         />
-        <Script id="gtm-script" strategy="afterInteractive">
-          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MCQRSGNL');`}
-        </Script>
-        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
-        <Script id="ga4-init" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-window.gtag = gtag;
-gtag('js', new Date());
-gtag('config', '${GA_MEASUREMENT_ID}');`}
-        </Script>
+        {/* The gtag queue is set up before paint so early clicks are still recorded; the
+            Tag Manager and Analytics libraries load after the page has finished loading. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`,
+          }}
+        />
+        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-MCQRSGNL" strategy="lazyOnload" />
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="lazyOnload" />
       </head>
       <body>
         <noscript>

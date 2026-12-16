@@ -36,6 +36,10 @@ export async function generateMetadata({ params }: Props) {
 const formatDate = (d: string) =>
   new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+function anchor(h: string) {
+  return h.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+}
+
 export default async function PostPage({ params }: Props) {
   const { slug } = await params;
   const p = getPost(slug);
@@ -84,7 +88,7 @@ export default async function PostPage({ params }: Props) {
             </h1>
             <p className="mt-6 text-sm text-muted">
               By{' '}
-              <Link href="/#about" rel="author" className="font-medium text-ink underline underline-offset-4">
+              <Link href="/about" rel="author" className="font-medium text-ink underline underline-offset-4">
                 {profile.name}
               </Link>
               , full-stack developer · <time dateTime={p.updated}>{formatDate(p.updated)}</time>
@@ -96,8 +100,20 @@ export default async function PostPage({ params }: Props) {
                 <p className="eyebrow">Short answer</p>
                 <p className="mt-3 text-lg leading-relaxed text-ink md:text-xl">{p.answer}</p>
               </div>
+              <nav aria-label="On this page" className="mt-10 rounded-2xl border border-line p-6">
+                <p className="eyebrow">On this page</p>
+                <ol className="mt-3 space-y-2">
+                  {p.blocks.map((b) => (
+                    <li key={b.h2}>
+                      <a href={`#${anchor(b.h2)}`} className="text-ink/85 underline-offset-4 hover:underline">
+                        {b.h2}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
               {p.blocks.map((b) => (
-                <section key={b.h2} className="mt-14">
+                <section key={b.h2} id={anchor(b.h2)} className="mt-14 scroll-mt-24">
                   <h2 className="text-2xl font-semibold tracking-tight text-ink md:text-3xl">{b.h2}</h2>
                   {b.paras?.map((t) => (
                     <p key={t} className="mt-5 text-lg leading-relaxed text-ink/85">
@@ -113,6 +129,39 @@ export default async function PostPage({ params }: Props) {
                         </li>
                       ))}
                     </ul>
+                  )}
+                  {b.table && (
+                    <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
+                      <table className="w-full min-w-[28rem] border-collapse text-left text-[15px] md:text-base">
+                        <caption className="px-5 pt-4 text-left text-sm text-muted">{b.table.caption}</caption>
+                        <thead>
+                          <tr className="border-b border-line">
+                            {b.table.head.map((h) => (
+                              <th key={h} scope="col" className="px-5 py-3 font-semibold text-ink">
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {b.table.rows.map((r) => (
+                            <tr key={r.join('|')} className="border-b border-line last:border-0">
+                              {r.map((c, i) =>
+                                i === 0 ? (
+                                  <th key={i} scope="row" className="px-5 py-3 font-medium text-ink">
+                                    {c}
+                                  </th>
+                                ) : (
+                                  <td key={i} className="px-5 py-3 text-ink/85">
+                                    {c}
+                                  </td>
+                                ),
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
                   )}
                   {b.after?.map((t) => (
                     <p key={t} className="mt-5 text-lg leading-relaxed text-ink/85">
