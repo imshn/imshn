@@ -21,6 +21,106 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'shopify-store-setup-india',
+    title: 'How to set up a Shopify store in India (2026): step by step',
+    metaTitle: 'How to Set Up a Shopify Store in India (2026): Step by Step',
+    description:
+      'Set up a Shopify store in India step by step: plan, products and HSN codes, GST, Razorpay or other gateways, cash on delivery, shipping, policies, domain and test orders.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'To set up a Shopify store in India, pick a plan, add your business details and products, set GST rates under taxes, connect an Indian payment gateway such as Razorpay, PayU or Cashfree, turn on cash on delivery if you want it, set shipping rates, add your policies, connect your domain, and place test orders before launch. A simple store can be ready in about two weeks.',
+    blocks: [
+      {
+        h2: 'What you need before you start',
+        list: [
+          'Your business name, address and contact email, as they should appear on orders and invoices.',
+          'Your GSTIN, if you are registered for GST.',
+          'Product photos, descriptions, prices and the HSN code for each product.',
+          'A bank account for your payment gateway payouts, and a domain name if you have one.',
+        ],
+      },
+      {
+        h2: 'The setup, step by step',
+        table: {
+          caption: 'Setting up a Shopify store in India, in order (from Shopify Help Center pages, December 2026)',
+          head: ['Step', 'What to do', 'Where in Shopify'],
+          rows: [
+            ['1. Plan', 'Start on Basic: ₹1,499 a month billed yearly on Shopify India', 'Settings, Plan'],
+            ['2. Store details', 'Business name, address, currency in rupees, weight unit', 'Settings, General'],
+            ['3. Products', 'Photos, prices, variants and the HSN code', 'Products'],
+            ['4. GST', 'Check the default rates and set your own', 'Settings, Taxes and duties'],
+            ['5. Payments', 'Connect Razorpay, PayU or Cashfree, and add COD', 'Settings, Payments'],
+            ['6. Shipping', 'Shipping zones, rates and any courier app', 'Settings, Shipping and delivery'],
+            ['7. Policies', 'Return, privacy, terms of service and shipping', 'Settings, Policies'],
+            ['8. Domain', 'Connect your .in or .com domain', 'Settings, Domains'],
+            ['9. Test and launch', 'Place test orders, then switch the store from private to public', 'Online Store'],
+          ],
+        },
+      },
+      {
+        h2: 'Setting up GST on Shopify',
+        paras: [
+          'Shopify sets default GST rates for Indian stores, and its help centre says you must review and update them for your products. Sales within your state are charged CGST plus SGST, and sales to other states are charged IGST.',
+          'Shopify cannot show CGST and SGST as two separate lines, so you enter them as one combined rate for your own state. Put each product\'s HSN code in the HS tariff code field on the product page; that field needs at least 6 digits.',
+          'Shopify also says it does not create a GST-compliant bill, so add a GST invoice app or service, and check your rates with your accountant before launch.',
+        ],
+      },
+      {
+        h2: 'Payments and cash on delivery',
+        list: [
+          'Gateways: most Indian stores use Razorpay, PayU or Cashfree for UPI, cards and netbanking. Razorpay\'s standard fee is 2% plus GST.',
+          'Shopify\'s extra fee: on top of the gateway, Shopify charges 2% on Basic, 1% on Grow and 0.6% on Advanced when you use a third-party gateway.',
+          'Cash on delivery: add it under Settings, Payments as a manual payment method. Shopify says it does not charge its third-party fee on manual payments.',
+          'Plan for COD orders that are refused at delivery: many stores limit COD by order value or region, or ask for a small advance.',
+        ],
+      },
+      {
+        h2: 'Mistakes that slow down launch',
+        list: [
+          'Leaving Shopify\'s default GST rates in place without checking them.',
+          'Launching without test orders, so the first real customer finds the payment or email problem.',
+          'Skipping email sender authentication: Shopify warns that store emails may then land in spam.',
+          'Installing too many apps at once, which slows the store down and adds monthly costs.',
+          'Leaving the return and shipping policies blank, which makes shoppers trust the store less.',
+        ],
+      },
+      {
+        h2: 'What I charge',
+        paras: [
+          'I set up and build Shopify stores for Indian brands, from a clean launch on a theme to fully custom sections. Shopify stores start from ₹25,000, with a fixed quote after a short call, and a simple store can go live in as little as two weeks.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I accept UPI on a Shopify store in India?',
+        a: 'Yes. Indian payment gateways that connect to Shopify, such as Razorpay, PayU and Cashfree, take UPI along with cards and netbanking.',
+      },
+      {
+        q: 'Does Shopify support cash on delivery in India?',
+        a: 'Yes. Add cash on delivery under Settings, Payments as a manual payment method. Shopify says it does not charge its third-party transaction fee on manual payments.',
+      },
+      {
+        q: 'Does Shopify create GST invoices?',
+        a: 'No. Shopify\'s help centre says it does not create a GST-compliant bill, so Indian stores use a GST invoice app or a separate invoicing service.',
+      },
+      {
+        q: 'How long does it take to set up a Shopify store in India?',
+        a: 'A simple store on a ready-made theme can be ready in about two weeks if your products, photos and policies are ready. Custom design and many products take longer.',
+      },
+    ],
+    service: 'shopify-development',
+    sources: [
+      { name: 'Shopify Help Center: GST in India', url: 'https://help.shopify.com/en/manual/taxes/india-gst' },
+      { name: 'Shopify Help Center: manual payment methods, including cash on delivery', url: 'https://help.shopify.com/en/manual/payments/manual-payments' },
+      { name: 'Shopify Help Center: store policies', url: 'https://help.shopify.com/en/manual/checkout-settings/refund-privacy-tos' },
+      { name: 'Shopify Help Center: setup checklist', url: 'https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/new-to-shopify-checklists/general-checklist' },
+      { name: 'Shopify India: pricing (checked 16 December 2026)', url: 'https://www.shopify.com/in/pricing' },
+      { name: 'Razorpay: payment gateway pricing and fees explained (updated December 2026)', url: 'https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/' },
+    ],
+  },
+  {
     slug: 'wordpress-vs-shopify-india',
     title: 'WordPress vs Shopify for Indian stores (2026): costs, fees and which to pick',
     metaTitle: 'WordPress vs Shopify in India (2026): Costs, Fees and Which to Pick',
