@@ -109,7 +109,7 @@ const pages: ServicePage[] = [
         { title: 'Training and support', body: 'A one-hour training call, a recorded walkthrough video, two rounds of design changes and 30 days of free support after launch.' },
       ],
       timeline: 'Live in 2 to 3 weeks from the day you send your products, photos and logo.',
-      notIncluded: 'Not included: your Shopify plan, domain, paid apps, product photography, copywriting and logo design.',
+      notIncluded: 'Your running costs are your Shopify plan, your domain, and any paid apps or ads you choose. Hosting for a headless storefront is free on Shopify Oxygen. Not included: product photography, copywriting and logo design.',
     },
     included: [
       { title: 'Custom storefronts', body: 'A theme coded for your brand in Liquid and JavaScript, or a headless storefront on Shopify Hydrogen, instead of a paid template.' },
