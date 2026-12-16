@@ -10,7 +10,7 @@ import Motion from '@/components/site/Motion';
 const sans = Geist({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono', display: 'swap' });
 
-const siteUrl = 'https://imshn.vercel.app';
+const siteUrl = 'https://imshn.dev';
 const title = 'Hire a Freelance Full-Stack Developer | Mohammed Shahnawaz';
 const description =
   'Freelance full-stack developer with 6+ years of experience. I build MVPs, SaaS products, web apps, AI features and Shopify stores for clients worldwide.';

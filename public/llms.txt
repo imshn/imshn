@@ -13,14 +13,14 @@
 - Hire: directly by email, WhatsApp or a booked call, or through Upwork
 
 ## Services
-- [MVP and SaaS development](https://imshn.vercel.app/services/mvp-development): MVPs and full SaaS products for founders, with auth, teams, billing and deployment
-- [Next.js and React development](https://imshn.vercel.app/services/nextjs-development): custom web apps, dashboards, customer portals and real-time apps
-- [Shopify development](https://imshn.vercel.app/services/shopify-development): complete stores, custom themes and sections, store setup and migration
-- [AI integration](https://imshn.vercel.app/services/ai-integration): generation, chat, document processing and automations with OpenAI and Claude
-- [Business websites](https://imshn.vercel.app/services/business-websites): freelance website developer for fast, SEO-ready websites built to bring in enquiries
-- [Mobile apps](https://imshn.vercel.app/services/mobile-app-development): React Native apps for iOS and Android sharing an API with the web product
-- [Freelance app developer](https://imshn.vercel.app/services/freelance-app-developer): web apps in Next.js and mobile apps in React Native on one shared back end
-- [Hire a developer in India](https://imshn.vercel.app/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
+- [MVP and SaaS development](https://imshn.dev/services/mvp-development): MVPs and full SaaS products for founders, with auth, teams, billing and deployment
+- [Next.js and React development](https://imshn.dev/services/nextjs-development): custom web apps, dashboards, customer portals and real-time apps
+- [Shopify development](https://imshn.dev/services/shopify-development): complete stores, custom themes and sections, store setup and migration
+- [AI integration](https://imshn.dev/services/ai-integration): generation, chat, document processing and automations with OpenAI and Claude
+- [Business websites](https://imshn.dev/services/business-websites): freelance website developer for fast, SEO-ready websites built to bring in enquiries
+- [Mobile apps](https://imshn.dev/services/mobile-app-development): React Native apps for iOS and Android sharing an API with the web product
+- [Freelance app developer](https://imshn.dev/services/freelance-app-developer): web apps in Next.js and mobile apps in React Native on one shared back end
+- [Hire a developer in India](https://imshn.dev/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
 
 ## How he works
 - Fixed-price quote with written scope and milestones before work starts
@@ -29,26 +29,26 @@
 - Code delivered in the client's own accounts, with a walkthrough video
 
 ## Case studies
-- [MAKE MINE](https://imshn.vercel.app/work/makemine): Shopify store for a vegan, cruelty-free beauty and fragrance brand, built from a blank theme to launch (live: https://makemine.in)
-- [PitchGenie](https://imshn.vercel.app/work/pitchgenie): AI outreach SaaS for personalised cold email and LinkedIn sequences (Next.js, Firebase, OpenAI, Razorpay)
-- [Crypto Portfolio Tracker](https://imshn.vercel.app/work/crypto-tracker): multi-portfolio tracker with tax-lot accounting (Next.js, FastAPI, Clerk, PostgreSQL)
-- [Sable](https://imshn.vercel.app/work/sable): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
-- [Claude IDE](https://imshn.vercel.app/work/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
-- [MiniCloud](https://imshn.vercel.app/work/minicloud): self-hosted deployment platform, in progress (Next.js, Docker)
+- [MAKE MINE](https://imshn.dev/work/makemine): Shopify store for a vegan, cruelty-free beauty and fragrance brand, built from a blank theme to launch (live: https://makemine.in)
+- [PitchGenie](https://imshn.dev/work/pitchgenie): AI outreach SaaS for personalised cold email and LinkedIn sequences (Next.js, Firebase, OpenAI, Razorpay)
+- [Crypto Portfolio Tracker](https://imshn.dev/work/crypto-tracker): multi-portfolio tracker with tax-lot accounting (Next.js, FastAPI, Clerk, PostgreSQL)
+- [Sable](https://imshn.dev/work/sable): end-to-end encrypted chat app with WebRTC video calls (React, Node.js, Socket.IO, Redis)
+- [Claude IDE](https://imshn.dev/work/claude-ide): macOS desktop editor for reviewing AI agent changes (Tauri, Rust, React)
+- [MiniCloud](https://imshn.dev/work/minicloud): self-hosted deployment platform, in progress (Next.js, Docker)
 - Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
 
 ## Guides
-- [What is an MVP? Meaning, examples and how to build one](https://imshn.vercel.app/blog/what-is-an-mvp)
-- [Shopify pricing in India: plans, fees and what a store really costs](https://imshn.vercel.app/blog/shopify-pricing-india)
-- [How much does it cost to build an MVP?](https://imshn.vercel.app/blog/how-much-does-an-mvp-cost)
-- [How long does it take to build an MVP?](https://imshn.vercel.app/blog/how-long-does-it-take-to-build-an-mvp)
-- [Shopify vs WooCommerce](https://imshn.vercel.app/blog/shopify-vs-woocommerce)
-- [React Native vs Flutter](https://imshn.vercel.app/blog/react-native-vs-flutter)
+- [What is an MVP? Meaning, examples and how to build one](https://imshn.dev/blog/what-is-an-mvp)
+- [Shopify pricing in India: plans, fees and what a store really costs](https://imshn.dev/blog/shopify-pricing-india)
+- [How much does it cost to build an MVP?](https://imshn.dev/blog/how-much-does-an-mvp-cost)
+- [How long does it take to build an MVP?](https://imshn.dev/blog/how-long-does-it-take-to-build-an-mvp)
+- [Shopify vs WooCommerce](https://imshn.dev/blog/shopify-vs-woocommerce)
+- [React Native vs Flutter](https://imshn.dev/blog/react-native-vs-flutter)
 
 ## Contact
-- Website: https://imshn.vercel.app
-- About: https://imshn.vercel.app/about
-- Blog feed: https://imshn.vercel.app/blog/rss.xml
+- Website: https://imshn.dev
+- About: https://imshn.dev/about
+- Blog feed: https://imshn.dev/blog/rss.xml
 - Email: shahnawaz28april@gmail.com
 - Book a call: https://calendly.com/shahnawaz28april/30min
 - Upwork: https://www.upwork.com/freelancers/~010f79118513a7fb6d
