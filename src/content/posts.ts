@@ -19,6 +19,103 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'app-development-cost-in-india',
+    title: 'App development cost in India (2026): real price ranges',
+    metaTitle: 'App Development Cost in India (2026): Real Price Ranges',
+    description:
+      'What an app costs to build in India in 2026: freelancer vs agency prices, cost by app type, city hourly rates, and the costs that come after launch.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'In India, a small, clearly defined app from a freelancer typically costs ₹80,000 to ₹2,50,000, while agencies quote ₹9,50,000 to ₹21,40,000 for a basic MVP, according to GoodFirms\' 2026 figures. Booking apps, online stores and marketplaces cost more, and you should set aside 15 to 20% of the build price every year for maintenance.',
+    blocks: [
+      {
+        h2: 'App development cost in India by type of app',
+        paras: ['GoodFirms, a directory of development companies, gives these agency price ranges for India in December 2026:'],
+        list: [
+          'Basic MVP with one type of user: ₹9,50,000 to ₹21,40,000.',
+          'Booking or service business app: ₹22,80,000 to ₹38,00,000.',
+          'Online store or shopping app: ₹38,00,000 to ₹66,50,000.',
+          'Multi-vendor, on-demand platform: ₹45,60,000 to ₹80,00,000.',
+          'AI-powered business app: ₹53,20,000 to ₹90,25,000.',
+        ],
+        after: [
+          'These are agency figures for full products with design, testing and project management. A focused first version, built by one experienced developer, usually costs a fraction of this.',
+        ],
+      },
+      {
+        h2: 'Freelancer or agency: what changes the price',
+        paras: [
+          'GoodFirms puts freelance app work at ₹80,000 to ₹2,50,000 and more, and recommends freelancers for small, clearly defined projects. Agencies cost more because you pay for a team: designers, developers, testers and a project manager.',
+          'A freelancer is usually the cheaper and faster route for an MVP or a first version, because you talk directly to the person writing the code. An agency makes sense when you need several specialists working at the same time, for example separate iOS, Android and design teams.',
+        ],
+      },
+      {
+        h2: 'What pushes the cost up',
+        list: [
+          'Platforms: GoodFirms prices a single native app from about ₹19,00,000, a Flutter or React Native app from ₹22,80,000, and two separate native apps from ₹38,00,000 at agency rates. One cross-platform codebase is usually the cheapest way to reach both iPhone and Android users.',
+          'Features: every screen and integration adds time. Sign-in, payments, chat, video calls and maps are the usual big-ticket items.',
+          'Industry: fintech and healthcare apps cost more because of security reviews, compliance work and identity checks.',
+          'Design: a custom design system costs more than a clean, standard interface.',
+          'Changes during the build: a written scope before work starts is the best protection against a budget that keeps growing.',
+        ],
+      },
+      {
+        h2: 'Hourly rates for app developers in Indian cities',
+        paras: ['If you are paying by the hour, GoodFirms lists these ranges for 2026:'],
+        list: [
+          'Mumbai: ₹2,400 to ₹8,000 an hour.',
+          'Bangalore: ₹1,600 to ₹7,000 an hour.',
+          'Chennai: ₹1,100 to ₹5,000 an hour.',
+          'Ahmedabad: ₹900 to ₹5,000 an hour.',
+          'Jaipur: ₹900 to ₹4,000 an hour.',
+        ],
+        after: [
+          'For most first versions, a fixed price is better than hourly billing: you know the total before work starts, and the developer carries the risk of the estimate.',
+        ],
+      },
+      {
+        h2: 'The costs after launch',
+        list: [
+          'Google Play: a one-time US$25 developer registration fee.',
+          'Apple App Store: a US$99 yearly Apple Developer Program membership.',
+          'Maintenance: GoodFirms puts it at 15 to 20% of the original build price every year, for updates, bug fixes and new phone OS versions.',
+          'Servers, database and third-party services such as SMS, email and maps, which grow with your users.',
+        ],
+      },
+      {
+        h2: 'How to keep your app budget under control',
+        list: [
+          'Start with an MVP: build the one workflow that proves the idea, and add the rest once users ask for it.',
+          'Use one codebase for both phones: React Native or Flutter instead of two native apps.',
+          'Reuse your back end: if you already have a web product, the app can share its API and sign-in.',
+          'Agree a fixed price with written milestones, and keep the code, accounts and store listings in your own name.',
+        ],
+      },
+      {
+        h2: 'What I charge',
+        paras: [
+          'I build web apps and React Native mobile apps as a freelance full-stack developer. MVP web apps start from ₹80,000 and mobile apps from ₹1,20,000, and every project gets a fixed quote after a short call about scope. Small projects can ship in as little as two weeks.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does a simple app cost in India?',
+        a: 'From a freelancer, a small, clearly defined app typically costs ₹80,000 to ₹2,50,000. Agencies quote ₹9,50,000 to ₹21,40,000 for a basic MVP, according to GoodFirms\' 2026 figures.',
+      },
+      {
+        q: 'Is it cheaper to build an app with React Native or Flutter?',
+        a: 'Usually yes. One cross-platform codebase serves both iPhone and Android, while two native apps mean building and maintaining the product twice.',
+      },
+      {
+        q: 'How much does it cost to keep an app running each year?',
+        a: 'Plan for maintenance at 15 to 20% of the build price a year, plus servers and third-party services, the Apple Developer Program at US$99 a year and a one-time US$25 for Google Play.',
+      },
+    ],
+    service: 'freelance-app-developer',
+  },
+  {
     slug: 'what-is-an-mvp',
     title: 'What is an MVP? Meaning, examples and how to build one',
     metaTitle: 'What Is an MVP? Meaning, Examples and How to Build One',
