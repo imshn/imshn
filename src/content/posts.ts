@@ -21,6 +21,193 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'n8n-vs-zapier-vs-make',
+    title: 'n8n vs Zapier vs Make (2026): pricing, limits and which to choose',
+    metaTitle: 'n8n vs Zapier vs Make (2026): Pricing, Limits, Which to Choose',
+    description:
+      'n8n, Zapier and Make compared: entry prices, what each one counts as usage, free plans, self-hosting, and which fits a small business or an agency.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'Zapier is the easiest to start with but counts every action step, so costs grow fastest. Make is cheaper per step and has a visual builder. n8n counts a whole workflow run as one execution and can be self-hosted for free, so it is usually cheapest for busy, multi-step workflows if someone can look after it.',
+    blocks: [
+      {
+        h2: 'Entry prices side by side',
+        table: {
+          caption: 'Entry paid plans, billed yearly, from each company\'s pricing page on 16 December 2026',
+          head: ['Tool', 'Entry paid plan', 'Included usage', 'Free option'],
+          rows: [
+            ['Zapier', 'Professional, $19.99 a month', '750 tasks', '100 tasks a month, two-step Zaps'],
+            ['Make', 'Core, $12 a month', '10,000 credits', '1,000 credits a month, 2 active scenarios'],
+            ['n8n', 'Starter, €20 a month', '2,500 executions', 'Self-host the Community edition'],
+          ],
+        },
+        after: [
+          'Each tool sells bigger usage tiers at higher prices, and paying monthly instead of yearly costs more.',
+        ],
+      },
+      {
+        h2: 'What each one counts, and why it matters',
+        list: [
+          'Zapier counts a task each time an action step runs. Triggers, filters and Formatter steps do not count, and failed steps are not charged.',
+          'Make charges credits as the steps, or modules, in a scenario run.',
+          'n8n counts one execution each time a whole workflow runs, however many steps it has.',
+        ],
+        after: [
+          'Take a workflow with a trigger and four actions that runs 1,000 times a month. By my calculation that is about 4,000 Zapier tasks, about 5,000 Make credits, and 1,000 n8n executions. The same work can fit n8n\'s Starter plan while needing a much higher Zapier tier.',
+        ],
+      },
+      {
+        h2: 'How they differ beyond price',
+        table: {
+          caption: 'n8n, Zapier and Make compared: limits from each company\'s pricing pages (December 2026), ease and fit are my view',
+          head: ['', 'Zapier', 'Make', 'n8n'],
+          rows: [
+            ['Easiest for beginners', 'Yes', 'Fairly easy', 'More technical'],
+            ['Fastest schedule on entry plan', 'Every 2 minutes', 'Every minute', 'Event-driven or scheduled'],
+            ['Self-hosting', 'No', 'No', 'Yes, free Community edition'],
+            ['Custom code steps', 'Yes', 'Yes, on paid plans', 'Yes'],
+            ['Best for', 'Simple app-to-app tasks', 'Visual multi-step flows', 'Heavy or AI workflows'],
+          ],
+        },
+      },
+      {
+        h2: 'Which one to choose',
+        list: [
+          'Zapier: you want a few simple automations working today, with no technical setup, and the volume is low.',
+          'Make: you want multi-step flows with branches at a lower price, and you are happy with a visual builder.',
+          'n8n: your workflows run often or have many steps, you want AI steps and custom code, or your data must stay on your own server.',
+        ],
+        after: [
+          'n8n\'s licence also lets a freelancer or agency build and run workflows for clients on their own instance, as long as the clients do not log in to it.',
+        ],
+      },
+      {
+        h2: 'Getting your automations built',
+        paras: [
+          'I build automations on n8n for businesses: lead capture into your CRM, AI replies and summaries, invoice and report automation, and WhatsApp or email follow-ups. If you already run Zapier or Make, I can rebuild the costly workflows in n8n. Every project gets a fixed quote after a short call.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is n8n cheaper than Zapier?',
+        a: 'Usually, for multi-step workflows. Zapier counts every action step as a task, while n8n counts the whole workflow run as one execution, and n8n can be self-hosted for free.',
+      },
+      {
+        q: 'Is Make cheaper than Zapier?',
+        a: 'At entry level, yes: Make Core is $12 a month for 10,000 credits billed yearly, while Zapier Professional is $19.99 a month for 750 tasks billed yearly, according to their pricing pages on 16 December 2026.',
+      },
+      {
+        q: 'Which is best for a small business with no developer?',
+        a: 'Zapier is the easiest to set up yourself. Make is a good middle ground. n8n gives the most for the money but is more technical, so it suits businesses that have a developer or hire one.',
+      },
+      {
+        q: 'Can I move my Zapier workflows to n8n?',
+        a: 'Yes, but they are rebuilt rather than imported: each Zap is recreated as an n8n workflow and tested before you switch the old one off.',
+      },
+    ],
+    service: 'ai-automation',
+    sources: [
+      { name: 'Zapier: pricing (checked 16 December 2026)', url: 'https://zapier.com/pricing' },
+      { name: 'Zapier: what is a task', url: 'https://zapier.com/blog/what-is-a-task-in-zapier/' },
+      { name: 'Make: pricing (checked 16 December 2026)', url: 'https://www.make.com/en/pricing' },
+      { name: 'n8n: plans and pricing (checked 16 December 2026)', url: 'https://n8n.io/pricing/' },
+      { name: 'n8n Docs: licence FAQ', url: 'https://docs.n8n.io/n8n-community-license/community-license/license-faq' },
+    ],
+  },
+  {
+    slug: 'hire-shopify-developer',
+    title: 'How to hire a Shopify developer (2026): rates, where to look and what to check',
+    metaTitle: 'How to Hire a Shopify Developer (2026): Rates and Checklist',
+    description:
+      'How to hire a Shopify developer: hourly rates by experience, where to find one, freelancer or agency, the questions to ask, and how to give store access safely.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'Upwork puts the typical Shopify developer at $15 to $29 an hour, from about $15 for beginners to $95 for experts. Look in the Shopify Partner Directory, on freelance marketplaces or through referrals, ask to see live stores they built, agree a fixed scope, and give access through a Shopify collaborator account rather than your password.',
+    blocks: [
+      {
+        h2: 'What a Shopify developer costs',
+        table: {
+          caption: 'Shopify developer hourly rates on Upwork, by experience (source: Upwork, December 2026)',
+          head: ['Experience', 'Typical hourly rate'],
+          rows: [
+            ['Beginner', '$15'],
+            ['Intermediate', '$33'],
+            ['Expert', '$95'],
+            ['Median range, all levels', '$15 to $29'],
+          ],
+        },
+        after: [
+          'For a defined job, such as setting up a new store or adding custom sections to a theme, a fixed price is usually better than hourly billing: you know the total before work starts.',
+        ],
+      },
+      {
+        h2: 'Where to find a Shopify developer',
+        list: [
+          'Shopify Partner Directory: Shopify\'s own list of agency Partners. Profiles show the services and markets each Partner has worked in, based on Shopify\'s data.',
+          'Freelance marketplaces such as Upwork: you can see past work and reviews and pay through the platform.',
+          'Referrals: ask other store owners who built their store and whether they would hire them again.',
+          'Directly: many freelancers show their Shopify work on their own site with live store links.',
+        ],
+      },
+      {
+        h2: 'Freelancer or agency',
+        paras: [
+          'A freelancer is usually cheaper and faster for a store launch, theme changes or a migration, because you talk directly to the person doing the work. An agency makes sense when you also need branding, photography, copywriting and ads from one team, or a large Shopify Plus build.',
+        ],
+      },
+      {
+        h2: 'What to check before you hire',
+        list: [
+          'Live stores they built, with links, and what exactly they did on each one.',
+          'Theme work in Liquid, Shopify\'s theme language, if you need custom sections or design changes rather than app installs.',
+          'A written scope: pages, sections, apps, integrations and what counts as a change.',
+          'Who owns what: the store, the theme, the domain and any app accounts should be in your name.',
+          'Speed: ask how they keep the store fast, because every app adds code to your pages.',
+          'Support after launch: how fixes are handled and what they cost.',
+        ],
+      },
+      {
+        h2: 'How to give a developer access safely',
+        paras: [
+          'Never share your Shopify password. Shopify has collaborator accounts for this: you give the developer a 4-digit request code from Settings, Users, Security, they send an access request, and you choose exactly which permissions they get. Collaborators do not count towards your staff limit, and you can remove their access at any time.',
+        ],
+      },
+      {
+        h2: 'Hiring me',
+        paras: [
+          'I\'m a freelance Shopify developer working remotely from India for brands in India and abroad. MAKE MINE, a vegan beauty and fragrance brand, is a store I built from a blank theme with custom sections, wishlist, compare and shoppable videos. Shopify stores start from ₹25,000 or $600, hourly work is $20 an hour, and every project gets a fixed quote after a short call.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does it cost to hire a Shopify developer?',
+        a: 'Upwork lists a median of $15 to $29 an hour, with beginners at about $15, intermediate developers at $33 and experts at $95. Fixed-price projects are common for store setups and theme work.',
+      },
+      {
+        q: 'Should I give my Shopify developer my password?',
+        a: 'No. Use a collaborator account: share the 4-digit request code from Settings, Users, Security, approve the request with only the permissions needed, and remove access when the work is done.',
+      },
+      {
+        q: 'Is it cheaper to hire a Shopify developer from India?',
+        a: 'It can be, but compare people, not countries. Look at live stores they built, how clearly they communicate and whether they give a written scope, then compare quotes for the same scope.',
+      },
+      {
+        q: 'What is the Shopify Partner Directory?',
+        a: 'It is Shopify\'s own directory of agency Partners. You can browse by service and contact a Partner directly from their profile.',
+      },
+    ],
+    service: 'shopify-development',
+    sources: [
+      { name: 'Upwork: Shopify developer hourly rates', url: 'https://www.upwork.com/hire/shopify-developers/cost/' },
+      { name: 'Shopify Help Center: Partner Directory', url: 'https://help.shopify.com/en/manual/partner-directory' },
+      { name: 'Shopify Help Center: collaborator accounts', url: 'https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts' },
+    ],
+  },
+  {
     slug: 'n8n-pricing',
     title: 'n8n pricing (2026): Cloud plans, self-hosting costs and which to pick',
     metaTitle: 'n8n Pricing (2026): Cloud Plans vs Self-Hosting Costs',
