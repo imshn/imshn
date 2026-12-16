@@ -165,6 +165,7 @@ export function Contact() {
             {[
               { href: profile.github, label: 'GitHub' },
               { href: profile.linkedin, label: 'LinkedIn' },
+              { href: profile.x, label: 'X' },
               { href: profile.upwork, label: 'Upwork' },
             ].map((l) => (
               <li key={l.label}>
