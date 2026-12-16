@@ -19,6 +19,88 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'website-cost-in-india',
+    title: 'Website cost in India (2026): what you pay and why',
+    metaTitle: 'Website Cost in India (2026): Real Prices and Yearly Costs',
+    description:
+      'What a website costs in India in 2026: freelancer and agency prices by type of site, plus domain, hosting and maintenance costs every year.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'In India, a freelancer typically charges ₹10,000 to ₹40,000 for a simple 1 to 5 page website and ₹40,000 to ₹1,50,000 for a dynamic business site, while agencies charge ₹50,000 to ₹1,50,000 for a business site and ₹1,50,000 to ₹4,00,000 or more for an online store, according to Hostinger India\'s 2026 guide. Domain, hosting and upkeep add a few thousand rupees a year.',
+    blocks: [
+      {
+        h2: 'Website cost in India by type of site',
+        paras: ['Hostinger India\'s pricing guide, updated in February 2026, gives these ranges before GST:'],
+        list: [
+          'Simple site of 1 to 5 pages, built by a freelancer: ₹10,000 to ₹40,000.',
+          'Dynamic business site, built by a freelancer: ₹40,000 to ₹1,50,000.',
+          'Small business site of 5 to 15 pages, built by an agency: ₹50,000 to ₹1,50,000.',
+          'Online store: ₹25,000 to ₹1,00,000 from a freelancer on WooCommerce, or ₹1,50,000 to ₹4,00,000 and more from an agency.',
+          'Custom web app or SaaS: ₹2,50,000 to ₹10,00,000 and more.',
+        ],
+      },
+      {
+        h2: 'Freelancer or agency for a website',
+        paras: [
+          'For most small businesses, a good freelancer is the better value: you talk directly to the person building the site, and you are not paying for account managers. The same guide puts freelance rates at ₹800 to ₹3,000 an hour.',
+          'An agency makes sense when the website is part of a bigger brand project, with logo, photography, copywriting and ads handled by one team.',
+        ],
+      },
+      {
+        h2: 'The yearly costs after the site is built',
+        list: [
+          'Domain: ₹500 to ₹1,500 a year for a .com or .in.',
+          'Hosting: ₹2,000 to ₹8,000 a year for a typical small business site.',
+          'Maintenance: ₹1,500 to ₹10,000 a year for a small site, or ₹10,000 to ₹25,000 for an online store, if a freelancer looks after it.',
+          'Payment gateway fees on an online store: 2 to 3% per transaction.',
+          'Premium plugins, if the site runs on WordPress: ₹1,000 to ₹8,000 a year each.',
+        ],
+        after: ['All figures are from Hostinger India\'s 2026 guide and exclude GST.'],
+      },
+      {
+        h2: 'What makes a website cost more',
+        list: [
+          'Number of pages and how much of the design is custom.',
+          'Features such as booking, payments, member logins, search or a blog.',
+          'Content: writing the copy and getting good photos often takes longer than building the site.',
+          'Integrations with your CRM, WhatsApp, email tools or accounting software.',
+          'Changes after the design is approved, which is why a written scope matters.',
+        ],
+      },
+      {
+        h2: 'How to get a good website without overpaying',
+        list: [
+          'Decide what the site must do: get enquiries, take bookings or sell products. Build for that first.',
+          'Ask for a fixed price with a written list of pages and features.',
+          'Make sure the domain, hosting and code are in your name, not the developer\'s.',
+          'Check that the site loads fast on a phone and is set up for Google from day one, so it brings in enquiries rather than just existing.',
+        ],
+      },
+      {
+        h2: 'What I charge',
+        paras: [
+          'I build fast, search-ready business websites in Next.js, and Shopify stores for brands selling online. Business websites start from ₹15,000 and Shopify stores from ₹25,000, with a fixed quote after a short call. Small sites can go live in as little as two weeks.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does a basic website cost in India?',
+        a: 'A simple 1 to 5 page website typically costs ₹10,000 to ₹40,000 from a freelancer, according to Hostinger India\'s 2026 guide, plus about ₹2,500 to ₹9,500 a year for domain and hosting.',
+      },
+      {
+        q: 'How much does an e-commerce website cost in India?',
+        a: 'Hostinger India puts a WooCommerce store from a freelancer at ₹25,000 to ₹1,00,000, and an agency-built store at ₹1,50,000 to ₹4,00,000 or more. Payment gateway fees of 2 to 3% per order come on top.',
+      },
+      {
+        q: 'How much does it cost to maintain a website in India each year?',
+        a: 'About ₹1,500 to ₹10,000 a year for a small site, or ₹10,000 to ₹25,000 for an online store, plus domain and hosting renewals.',
+      },
+    ],
+    service: 'business-websites',
+  },
+  {
     slug: 'app-development-cost-in-india',
     title: 'App development cost in India (2026): real price ranges',
     metaTitle: 'App Development Cost in India (2026): Real Price Ranges',
