@@ -196,7 +196,50 @@ export const servicePages: ServicePage[] = [
         a: 'By using the smallest model that does the job well, caching repeated work, setting usage limits per user, and logging every call so costs are visible.',
       },
     ],
-    related: ['mvp-development', 'nextjs-development', 'hire-developer-in-india'],
+    related: ['ai-automation', 'mvp-development', 'nextjs-development'],
+  },
+  {
+    slug: 'ai-automation',
+    name: 'AI automation and n8n workflows',
+    h1: 'AI automation and n8n workflows for businesses',
+    metaTitle: 'n8n Developer for AI Automation and Workflows | Freelance',
+    metaDescription:
+      'Freelance n8n developer for AI automation: workflows that connect your apps, add AI steps and remove manual work. Self-hosted or n8n Cloud, fixed price.',
+    answer:
+      'I build AI automations and n8n workflows for businesses: workflows that connect the apps you already use, add an AI step where it saves real time, and run on your own server or n8n Cloud.',
+    intro: [
+      'Most teams lose hours a week copying data between tools, answering the same questions and chasing follow-ups. An automation takes those steps off people: a new lead lands in your CRM with a summary, an invoice is read and filed, a customer gets an answer on WhatsApp or email, and a person steps in only where judgement is needed.',
+      'I use n8n because it can run on your own server, charges by workflow run rather than by each step, and lets me drop into JavaScript or Python when a ready-made node is not enough. Where n8n is the wrong fit, I build the automation as a small service instead. The AI side comes from the same work as PitchGenie, which writes personalised outreach from lead data and analyses replies.',
+    ],
+    included: [
+      { title: 'Workflow mapping and a fixed quote', body: 'A short call to map the steps you repeat today, then a written list of workflows and a fixed price.' },
+      { title: 'n8n workflows', body: 'Workflows that connect your CRM, email, forms, sheets, payments and chat tools, with error alerts so failures never go unnoticed.' },
+      { title: 'AI steps and agents', body: 'OpenAI or Claude steps that summarise, classify, draft replies or extract data, with a person approving anything that goes out.' },
+      { title: 'Hosting and setup', body: 'n8n self-hosted on your own server or set up on n8n Cloud, always in your account, with backups and access you control.' },
+      { title: 'Zapier and Make migration', body: 'Existing Zapier or Make automations rebuilt in n8n when the per-task bills have grown too large.' },
+      { title: 'Handover and support', body: 'A short walkthrough of each workflow and notes on how to change it, plus fixes when an app you use changes its API.' },
+    ],
+    proof: ['pitchgenie', 'claude-ide'],
+    proofNote: 'Products I have built with AI and automation at their core.',
+    faqs: [
+      {
+        q: 'Why n8n instead of Zapier or Make?',
+        a: 'n8n can run on your own server, charges by workflow run rather than by each step, and allows custom code inside a workflow. Zapier and Make are quicker for very simple flows, so I suggest them when they fit better.',
+      },
+      {
+        q: 'What can you automate?',
+        a: 'Lead capture into your CRM, follow-up emails, WhatsApp and email replies, invoice and document processing, reports from your sheets or database, and syncing data between the tools you use.',
+      },
+      {
+        q: 'Where does n8n run, and who owns it?',
+        a: 'On your own server or your n8n Cloud account. The workflows, credentials and data stay in your accounts, not mine.',
+      },
+      {
+        q: 'Will AI send messages to my customers on its own?',
+        a: 'Only if you want it to. By default an AI step drafts or sorts, and a person on your team approves anything that goes out.',
+      },
+    ],
+    related: ['ai-integration', 'mvp-development', 'hire-developer-in-india'],
   },
   {
     slug: 'business-websites',
