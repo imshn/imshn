@@ -30,6 +30,8 @@ export type Project = {
   imageSize?: [number, number];
   imageAlt?: string;
   spec?: { label: string; lines: string[] };
+  /** Set when the work was done for an employer rather than as my own product. */
+  builtFor?: string;
 };
 
 export const featured: Project[] = [
@@ -70,6 +72,26 @@ export const featured: Project[] = [
     image: '/work/pitchgenie.webp',
     imageSize: [1440, 900],
     imageAlt: 'PitchGenie landing page: the AI outreach tool that actually gets replies',
+  },
+  {
+    slug: 'clock-out',
+    name: 'Clock Out!',
+    kind: '3D browser game',
+    builtFor: 'Umber',
+    summary:
+      'A 3D runner where you escape the office: run as far from your desk as you can while dodging meetings, coworkers and the Boss. Every character, obstacle and room is a live Umber asset, so setting a new default version in Umber changes the game on the next refresh, with no redeploy.',
+    built: [
+      'Three-lane 3D runner with lane changes, jumps and slides on the arrow keys, A and D, Space, and Down or S',
+      'Character choice, three pace settings and themed levels such as a Dubai office, where kahwa and dates help and kunafa and soda slow you down',
+      'Characters, obstacles and rooms loaded live from Umber, so content changes without a new deploy',
+    ],
+    stack: ['3D in the browser', 'Umber live assets', 'Vercel'],
+    live: 'https://the-asset-guardian-game.vercel.app/',
+    liveLabel: 'Play the game',
+    code: '',
+    image: '/work/clock-out.webp',
+    imageSize: [1439, 731],
+    imageAlt: 'Clock Out! start screen with a character in a 3D office corridor, pace options and the Clock out button',
   },
   {
     slug: 'crypto-tracker',

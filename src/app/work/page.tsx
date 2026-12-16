@@ -55,8 +55,8 @@ export default function WorkIndex() {
             Products and websites I&apos;ve built.
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted">
-            Every project here was built by me, Mohammed Shahnawaz, end to end: SaaS products, full-stack web apps, a
-            desktop app, a Shopify store and websites for real businesses.
+            Work by me, Mohammed Shahnawaz: SaaS products, full-stack web apps, a desktop app, a 3D browser game built at
+            Umber, a Shopify store and websites for real businesses.
           </p>
         </section>
         <section className="border-t border-line bg-white">
