@@ -68,6 +68,7 @@ export default async function PostPage({ params }: Props) {
       author: { '@id': ids.person },
       publisher: { '@id': ids.person },
       image: `${siteUrl}/blog/${p.slug}/opengraph-image`,
+      ...(p.sources ? { citation: p.sources.map((src) => ({ '@type': 'CreativeWork', name: src.name, url: src.url })) } : {}),
       isPartOf: { '@id': `${siteUrl}/blog#blog` },
       ...(service ? { about: { '@id': `${siteUrl}/services/${service.slug}#service` } } : {}),
     },
@@ -170,6 +171,22 @@ export default async function PostPage({ params }: Props) {
                   ))}
                 </section>
               ))}
+              {p.sources && p.sources.length > 0 && (
+                <section className="mt-14" aria-labelledby="sources">
+                  <h2 id="sources" className="text-xl font-semibold tracking-tight text-ink">
+                    Sources
+                  </h2>
+                  <ul className="mt-4 space-y-2">
+                    {p.sources.map((src) => (
+                      <li key={src.url} className="text-[15px] leading-relaxed text-ink/80">
+                        <a href={src.url} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-ink">
+                          {src.name}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
               {service && (
                 <aside className="mt-16 rounded-2xl bg-ink p-8 text-paper">
                   <p className="eyebrow !text-paper/60">Work with me</p>
