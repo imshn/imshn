@@ -10,6 +10,17 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: { formats: ['image/avif', 'image/webp'] },
+  async redirects() {
+    // Old address: send every page to the same path on imshn.dev, permanently.
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'imshn.vercel.app' }],
+        destination: 'https://imshn.dev/:path*',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },

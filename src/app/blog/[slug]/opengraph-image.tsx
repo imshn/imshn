@@ -29,7 +29,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 14, fontSize: 26, color: '#9A9A96' }}>
           <div style={{ width: 14, height: 14, borderRadius: 999, background: '#4FD1B0' }} />
-          Guide · imshn.vercel.app
+          Guide · imshn.dev
         </div>
         <div style={{ display: 'flex', fontSize: 64, fontWeight: 700, lineHeight: 1.08, letterSpacing: '-0.03em', maxWidth: 1050 }}>
           {post?.title ?? 'Guides for founders and businesses'}

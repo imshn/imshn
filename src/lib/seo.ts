@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { profile, services as homeServices } from '@/content/site';
 
-export const siteUrl = 'https://imshn.vercel.app';
+export const siteUrl = 'https://imshn.dev';
 export const siteName = 'Mohammed Shahnawaz';
 
 export const ids = {

@@ -32,7 +32,7 @@ export default function ContactForm() {
         body: JSON.stringify({
           access_key: profile.web3formsKey,
           subject: `Portfolio enquiry from ${name}`,
-          from_name: 'imshn.vercel.app',
+          from_name: 'imshn.dev',
           replyto: email,
           name,
           email,
