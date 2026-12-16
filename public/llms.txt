@@ -48,6 +48,7 @@
 - Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
 
 ## Guides
+- [WordPress vs Shopify for Indian stores (2026): costs, fees and which to pick](https://imshn.vercel.app/blog/wordpress-vs-shopify-india)
 - [Website cost in India (2026): what you pay and why](https://imshn.vercel.app/blog/website-cost-in-india)
 - [App development cost in India (2026): real price ranges](https://imshn.vercel.app/blog/app-development-cost-in-india)
 - [What is an MVP? Meaning, examples and how to build one](https://imshn.vercel.app/blog/what-is-an-mvp)

@@ -21,6 +21,110 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'wordpress-vs-shopify-india',
+    title: 'WordPress vs Shopify for Indian stores (2026): costs, fees and which to pick',
+    metaTitle: 'WordPress vs Shopify in India (2026): Costs, Fees and Which to Pick',
+    description:
+      'WordPress (WooCommerce) vs Shopify for an online store in India: first-year costs in rupees, payment gateway and platform fees, upkeep, and which one fits your store.',
+    published: '2026-12-16',
+    updated: '2026-12-16',
+    answer:
+      'For most new Indian stores selling physical products, Shopify is the easier choice: hosting, security and checkout are handled for you, and the Basic plan costs ₹1,499 a month billed yearly. WordPress with WooCommerce has no platform fee and can cost less once sales grow, but you pay for hosting, plugins and upkeep, and someone has to maintain it.',
+    blocks: [
+      {
+        h2: 'The main difference',
+        paras: [
+          'Shopify is a hosted platform: you pay a monthly plan, and Shopify runs the servers, security, checkout and updates. WordPress is free software that you install on your own hosting, and WooCommerce is the free plugin that turns it into a store. The software costs nothing, but you pay for hosting, a theme and plugins, and you are responsible for updates and security.',
+          'If you are not selling products online, this comparison mostly does not apply: a business website that brings in enquiries does not need Shopify at all.',
+        ],
+      },
+      {
+        h2: 'What each costs in the first year',
+        table: {
+          caption: 'First-year costs for a small Indian online store, 2026 (sources: Shopify India pricing page, Hostinger India)',
+          head: ['Cost', 'Shopify', 'WordPress + WooCommerce'],
+          rows: [
+            ['Platform', '₹1,499 a month billed yearly (Basic)', 'Free software'],
+            ['Hosting and security', 'Included', '₹69 to ₹799 a month'],
+            ['Domain', 'About the same either way', '₹600 to ₹1,200 a year (.in or .com)'],
+            ['Theme', 'Free themes, or a one-time premium theme', '₹4,000 to ₹16,000 (premium)'],
+            ['Plugins or apps', 'Monthly app subscriptions', '₹3,000 to ₹16,000'],
+            ['Build by a developer', 'Varies by scope', '₹15,000 to ₹50,000 (basic)'],
+          ],
+        },
+        after: [
+          'Shopify\'s price is from its India pricing page on 16 December 2026. The WordPress figures are from Hostinger India\'s 2026 e-commerce cost guide and exclude GST. On Shopify, check whether tax is added at checkout.',
+        ],
+      },
+      {
+        h2: 'Payment fees: where the real difference is',
+        paras: [
+          'Most Indian stores take payments through a gateway such as Razorpay, PayU or Cashfree. Razorpay\'s standard fee is 2% plus GST on domestic cards, UPI and netbanking, and you pay a gateway fee on either platform.',
+          'The difference is what comes on top. When a Shopify store uses a third-party gateway, Shopify adds its own fee: 2% on Basic, 1% on Grow and 0.6% on Advanced. WooCommerce adds no platform fee.',
+        ],
+        table: {
+          caption: 'Shopify\'s fee on top of your gateway, by monthly sales (my calculation from Shopify\'s published 2% Basic fee)',
+          head: ['Monthly sales', 'Extra fee on Shopify Basic', 'Per year'],
+          rows: [
+            ['₹50,000', '₹1,000', '₹12,000'],
+            ['₹2,00,000', '₹4,000', '₹48,000'],
+            ['₹5,00,000', '₹10,000', '₹1,20,000'],
+          ],
+        },
+        after: [
+          'Moving up to Grow cuts the fee to 1% but costs ₹4,100 more a month on yearly billing, so by my calculation Grow only becomes cheaper once you sell more than about ₹4,10,000 a month.',
+        ],
+      },
+      {
+        h2: 'Upkeep, security and speed',
+        list: [
+          'Shopify: updates, security and hosting are Shopify\'s job. You mainly pay for apps you add.',
+          'WordPress: WordPress itself, the theme and every plugin need regular updates, and a plugin that is not updated is a common way sites get hacked.',
+          'Speed: a Shopify store is fast if you keep apps under control. A WordPress store\'s speed depends on your hosting and how many plugins it runs.',
+          'Help: Hostinger India puts developer support at ₹500 to ₹5,000 an hour if you need someone to fix or maintain a WordPress store.',
+        ],
+      },
+      {
+        h2: 'Which one to choose',
+        list: [
+          'Choose Shopify if you are launching your first store, sell physical products, and want to spend your time on products and marketing rather than updates.',
+          'Choose WordPress with WooCommerce if you already have a WordPress site with lots of content, sell enough that Shopify\'s extra fee adds up, and have a developer to look after it.',
+          'Choose neither if you only need enquiries, not online orders: a fast business website does that job for less.',
+        ],
+      },
+      {
+        h2: 'What I build',
+        paras: [
+          'I build Shopify stores and do not take on WordPress or PHP work, so keep that in mind when you read my recommendation. Shopify stores start from ₹25,000 and business websites from ₹15,000, with a fixed quote after a short call. Small stores can go live in as little as two weeks.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is WordPress cheaper than Shopify in India?',
+        a: 'The WordPress software is free, but hosting, a premium theme and plugins add up, and you need someone to maintain it. WooCommerce has no platform fee, so it can work out cheaper for a busy store. For a small new store, Shopify Basic at ₹1,499 a month billed yearly is often simpler.',
+      },
+      {
+        q: 'Does Shopify charge extra if I use Razorpay?',
+        a: 'Yes. Shopify\'s India pricing page lists a third-party payment provider fee of 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus, in addition to what Razorpay or your gateway charges.',
+      },
+      {
+        q: 'Can I move from WordPress to Shopify later?',
+        a: 'Yes. Products, customers and orders can be moved to Shopify, and old page addresses can be redirected so search rankings carry over.',
+      },
+      {
+        q: 'Which is better for SEO, WordPress or Shopify?',
+        a: 'Both can rank well. What matters more is page speed, good product and category content, and a clean site structure. WordPress has more blogging features, while Shopify\'s built-in blog covers what most stores need.',
+      },
+    ],
+    service: 'shopify-development',
+    sources: [
+      { name: 'Shopify India: pricing (checked 16 December 2026)', url: 'https://www.shopify.com/in/pricing' },
+      { name: 'Hostinger India: E-commerce website cost, a 2026 breakdown (updated March 2026)', url: 'https://www.hostinger.com/in/tutorials/ecommerce-website-cost/' },
+      { name: 'Razorpay: payment gateway pricing and fees explained (updated December 2026)', url: 'https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/' },
+    ],
+  },
+  {
     slug: 'website-cost-in-india',
     title: 'Website cost in India (2026): what you pay and why',
     metaTitle: 'Website Cost in India (2026): Real Prices and Yearly Costs',
