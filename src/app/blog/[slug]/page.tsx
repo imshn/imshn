@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: Props) {
     type: 'article',
     publishedTime: p.published,
     modifiedTime: p.updated,
+    image: `/blog/${p.slug}/opengraph-image`,
   });
 }
 
@@ -62,7 +63,7 @@ export default async function PostPage({ params }: Props) {
       inLanguage: 'en',
       author: { '@id': ids.person },
       publisher: { '@id': ids.person },
-      image: `${siteUrl}/opengraph-image`,
+      image: `${siteUrl}/blog/${p.slug}/opengraph-image`,
       isPartOf: { '@id': `${siteUrl}/blog#blog` },
       ...(service ? { about: { '@id': `${siteUrl}/services/${service.slug}#service` } } : {}),
     },

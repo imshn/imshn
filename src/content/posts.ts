@@ -23,7 +23,7 @@ export const posts: Post[] = [
     title: 'What is an MVP? Meaning, examples and how to build one',
     metaTitle: 'What Is an MVP? Meaning, Examples and How to Build One',
     description:
-      'An MVP, or minimum viable product, is the smallest version of a product that real users can use to test whether the idea is worth building. Meaning, famous examples and the steps.',
+      'An MVP is the smallest version of a product real users can use, built to test whether an idea is worth building. Meaning, famous examples and steps.',
     published: '2026-12-16',
     updated: '2026-12-16',
     answer:
@@ -99,7 +99,7 @@ export const posts: Post[] = [
     title: 'Shopify pricing in India: plans, fees and what a store really costs',
     metaTitle: 'Shopify Pricing in India (2026): Plans, Fees and Real Costs',
     description:
-      'Shopify India plan prices in rupees (Basic, Grow, Advanced, Plus), the payment provider fees on each, and the other costs of running a store, from apps to themes and development.',
+      'Shopify India plan prices in rupees (Basic, Grow, Advanced, Plus), the payment provider fee on each, and the other costs of running a store.',
     published: '2026-12-16',
     updated: '2026-12-16',
     answer:

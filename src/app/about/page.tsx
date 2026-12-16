@@ -13,7 +13,7 @@ import { breadcrumbNode, businessNode, graph, ids, pageMetadata, personNode, sit
 const path = '/about';
 const title = 'About Mohammed Shahnawaz | Freelance Full-Stack Developer';
 const description =
-  'Mohammed Shahnawaz (Shaan) is a freelance full-stack developer with 6+ years of experience and a BS in Data Science from IIT Madras, building web apps, SaaS, Shopify stores and mobile apps.';
+  'Mohammed Shahnawaz (Shaan), freelance full-stack developer: 6+ years of experience, IIT Madras BS in Data Science. Web apps, SaaS, Shopify and mobile apps.';
 
 export const metadata = pageMetadata({ title, description, path });
 
