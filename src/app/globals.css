@@ -26,8 +26,9 @@
 }
 
 /* Pre-paint start state for the GSAP hero entrance (see components/site/Motion.tsx). */
+/* Movement only, no fading: hidden text would delay Largest Contentful Paint on phones. */
 html.motion-init [data-hero] > *:not(h1) {
-  opacity: 0;
+  transform: translateY(20px);
 }
 html.motion-init [data-hero] > h1 {
   transform: translateY(28px);
