@@ -8,7 +8,7 @@
 - Experience: 6+ years, shipping production software since 2020
 - Education: BS in Data Science and Applications, IIT Madras
 - Works: remotely, UTC+5:30, with clients worldwide
-- Stack: Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, MongoDB, Firebase, Shopify (Liquid), React Native, OpenAI and Claude APIs
+- Stack: Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, MongoDB, Firebase, Shopify (Liquid), React Native, OpenAI and Claude APIs, n8n
 - Does not take: PHP, WordPress or WooCommerce work
 - Hire: directly by email, WhatsApp or a booked call, or through Upwork
 
@@ -17,10 +17,19 @@
 - [Next.js and React development](https://imshn.vercel.app/services/nextjs-development): custom web apps, dashboards, customer portals and real-time apps
 - [Shopify development](https://imshn.vercel.app/services/shopify-development): complete stores, custom themes and sections, store setup and migration
 - [AI integration](https://imshn.vercel.app/services/ai-integration): generation, chat, document processing and automations with OpenAI and Claude
+- [AI automation and n8n workflows](https://imshn.vercel.app/services/ai-automation): n8n workflows that connect a business's apps and add OpenAI or Claude steps, self-hosted or on n8n Cloud
 - [Business websites](https://imshn.vercel.app/services/business-websites): freelance website developer for fast, SEO-ready websites built to bring in enquiries
 - [Mobile apps](https://imshn.vercel.app/services/mobile-app-development): React Native apps for iOS and Android sharing an API with the web product
 - [Freelance app developer](https://imshn.vercel.app/services/freelance-app-developer): web apps in Next.js and mobile apps in React Native on one shared back end
 - [Hire a developer in India](https://imshn.vercel.app/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
+
+## Starting prices
+- Business websites: from ₹15,000 in India, or $400 abroad
+- Shopify stores: from ₹25,000 in India, or $600 abroad
+- MVP web apps: from ₹80,000 in India, or $2,000 abroad
+- Mobile apps: from ₹1,20,000 in India, or $2,500 abroad
+- Hourly work: $20 an hour
+- Every project gets a fixed quote after a short scope call
 
 ## How he works
 - Fixed-price quote with written scope and milestones before work starts

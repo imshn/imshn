@@ -194,6 +194,12 @@ export const services = [
     points: ['OpenAI and Claude APIs', 'LLM workflows and agents', 'Python and FastAPI services'],
   },
   {
+    title: 'AI automation',
+    slug: 'ai-automation',
+    body: 'n8n workflows that connect the apps you already use and add AI steps, so repetitive work runs on its own.',
+    points: ['n8n, self-hosted or Cloud', 'OpenAI and Claude steps', 'Zapier and Make migration'],
+  },
+  {
     title: 'Shopify stores',
     slug: 'shopify-development',
     body: 'Stores that look like your brand and sell well, with custom sections and the apps you actually need.',

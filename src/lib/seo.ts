@@ -73,6 +73,8 @@ export const personNode = {
     'AI integration',
     'OpenAI API',
     'Claude API',
+    'n8n',
+    'Workflow automation',
     'Technical SEO',
   ],
   sameAs: [profile.github, profile.linkedin, profile.upwork],

@@ -7,9 +7,9 @@ import { servicePages } from '@/content/services';
 import { breadcrumbNode, businessNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 const path = '/services';
-const title = 'Services: MVP, SaaS, Next.js, Shopify, AI and Mobile App Development';
+const title = 'Services: MVP, SaaS, Shopify, AI Automation and App Development';
 const description =
-  'MVPs and SaaS products, Next.js web apps, Shopify stores, AI integration, business websites and React Native apps, from one freelance developer. Fixed prices.';
+  'MVPs and SaaS, Next.js web apps, Shopify stores, AI features, n8n automation, business websites and React Native apps from one freelance developer.';
 
 export const metadata = pageMetadata({ title, description, path });
 
