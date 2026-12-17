@@ -13,6 +13,8 @@ import { posts } from '@/content/posts';
 import { clientSites, featured } from '@/content/site';
 import { breadcrumbNode, businessNode, faqNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
+const calculatorServices = ['business-websites', 'shopify-development', 'mvp-development', 'mobile-app-development', 'freelance-app-developer'];
+
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
@@ -222,6 +224,13 @@ export default async function ServicePage({ params }: Props) {
               <div>
                 <p className="eyebrow">Guides</p>
                 <ul className="mt-6 space-y-3">
+                  {calculatorServices.includes(s.slug) && (
+                    <li>
+                      <Link href="/tools/website-cost-calculator" className="link-arrow text-lg font-medium">
+                        Cost calculator: what this costs in India
+                      </Link>
+                    </li>
+                  )}
                   {guides.map((g) => (
                     <li key={g.slug}>
                       <Link href={`/blog/${g.slug}`} className="link-arrow text-lg font-medium">
