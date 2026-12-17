@@ -30,16 +30,16 @@ export default function Pricing({ id = 'pricing' }: { id?: string }) {
                   <th scope="row" className="px-6 py-5 align-top font-normal">
                     <Link href={`/services/${p.slug}`} className="font-semibold text-ink hover:underline hover:underline-offset-4">
                       {p.name}
-                    </Link>
+                    </Link>{' '}
                     <span className="mt-1 block text-sm text-muted">{p.detail}</span>
                   </th>
                   <td className="bg-ink/[0.04] px-6 py-5 align-top text-lg font-semibold text-ink">
                     From {myInr(p)}
-                    {p.unit && <span className="block text-sm font-normal text-muted">{p.unit}</span>}
+                    {p.unit && <> <span className="block text-sm font-normal text-muted">{p.unit}</span></>}
                   </td>
                   <td className="bg-ink/[0.04] px-6 py-5 align-top text-lg font-semibold text-ink">
                     From {usd(p.usd)}
-                    {p.unit && <span className="block text-sm font-normal text-muted">{p.unit}</span>}
+                    {p.unit && <> <span className="block text-sm font-normal text-muted">{p.unit}</span></>}
                   </td>
                   <td className="px-6 py-5 align-top text-ink/80">{p.freelancer ? fmtRange(p.freelancer) : 'Varies by workflow'}</td>
                   <td className="px-6 py-5 align-top text-ink/80">{p.agency ? fmtRange(p.agency) : 'Varies by workflow'}</td>
