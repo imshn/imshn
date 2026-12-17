@@ -22,7 +22,7 @@ export type ServicePage = {
   /** Confirmed starting prices (17 Dec 2026). Shown under the answer and in the Service schema. */
   pricing?: {
     line: string;
-    offers: { price: number; currency: 'INR' | 'USD'; unit?: 'hour' }[];
+    offers: { price: number; maxPrice?: number; currency: 'INR' | 'USD'; unit?: 'hour' }[];
   };
 };
 
@@ -427,8 +427,8 @@ const pages: ServicePage[] = [
     ],
     related: ['mvp-development', 'shopify-development', 'nextjs-development'],
     pricing: {
-      line: 'Hourly work is $20 an hour, and fixed-price MVP web apps start from $1,000.',
-      offers: [{ price: 20, currency: 'USD', unit: 'hour' }, { price: 1000, currency: 'USD' }],
+      line: 'Hourly work is $25 to $30 an hour, and fixed-price MVP web apps start from $1,000.',
+      offers: [{ price: 25, maxPrice: 30, currency: 'USD', unit: 'hour' }, { price: 1000, currency: 'USD' }],
     },
   },
 ];
