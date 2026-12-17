@@ -1,3 +1,4 @@
+import { qualityFaq } from './pricing';
 // All copy and links for the site live here, so updates never need a code change.
 // Leave a link as an empty string until it is live; the site hides empty links.
 
@@ -275,8 +276,9 @@ export const faqs = [
   },
   {
     q: 'How much does a project cost?',
-    a: 'Every project gets a fixed price, quoted after a short call about scope. You see the milestones and the total before any work starts, so there are no surprise invoices.',
+    a: 'Business websites start from ₹10,000 ($500 abroad), Shopify stores from ₹20,000 ($800), web apps and MVPs from ₹30,000 ($1,000), mobile apps from ₹50,000 ($1,500) and n8n automations from ₹15,000 per workflow ($500). Every project gets a fixed price, quoted after a short call about scope, so there are no surprise invoices.',
   },
+  qualityFaq,
   {
     q: 'How long does a project take?',
     a: 'It depends on scope. Your quote includes a timeline broken into milestones, and you get a live preview link from the first day so you can follow progress.',

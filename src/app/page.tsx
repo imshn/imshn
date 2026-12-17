@@ -5,6 +5,7 @@ import { Process, Services } from '@/components/site/Services';
 import { About, Contact } from '@/components/site/About';
 import Faq from '@/components/site/Faq';
 import LatestGuides from '@/components/site/LatestGuides';
+import Pricing from '@/components/site/Pricing';
 import JsonLd from '@/components/site/JsonLd';
 import { clientSites, faqs, featured, profile } from '@/content/site';
 import { servicePages } from '@/content/services';
@@ -79,6 +80,7 @@ export default function HomePage() {
         <Hero />
         <Work />
         <Services />
+        <Pricing />
         <Process />
         <About />
         <LatestGuides />
