@@ -9,6 +9,7 @@ import { Contact } from '@/components/site/About';
 import { featured } from '@/content/site';
 import { getService } from '@/content/services';
 import { projectServices } from '@/content/work';
+import { caseStudies } from '@/content/caseStudies';
 import { breadcrumbNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -53,6 +54,7 @@ export default async function CaseStudy({ params }: Props) {
     { name: p.name, path },
   ];
   const services = (projectServices[p.slug] ?? []).map(getService).filter(Boolean);
+  const story = caseStudies[p.slug] ?? [];
   const others = featured.filter((o) => o.slug !== p.slug).slice(0, 3);
 
   const data = graph(
@@ -128,6 +130,22 @@ export default async function CaseStudy({ params }: Props) {
                 className="h-auto w-full rounded-2xl border border-line"
               />
             </div>
+          )}
+          {story.length > 0 && (
+            <section className="wrap pt-16 md:pt-20">
+              <div className="max-w-3xl space-y-12">
+                {story.map((sec) => (
+                  <div key={sec.heading}>
+                    <h2 className="text-2xl font-semibold tracking-tight text-ink">{sec.heading}</h2>
+                    {sec.paragraphs.map((para) => (
+                      <p key={para.slice(0, 40)} className="mt-4 text-lg leading-relaxed text-ink">
+                        {para}
+                      </p>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </section>
           )}
           <section data-stagger className="wrap grid gap-12 py-20 md:grid-cols-12 md:py-24">
             <div className="md:col-span-7">
