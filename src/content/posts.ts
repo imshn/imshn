@@ -376,7 +376,7 @@ export const posts: Post[] = [
       {
         h2: 'What I charge',
         paras: [
-          'I set up and build Shopify stores for Indian brands, from a clean launch on a theme to fully custom sections. Shopify stores start from ₹25,000, with a fixed quote after a short call, and a simple store can go live in as little as two weeks.',
+          'I set up and build Shopify stores for Indian brands, from a clean launch on a theme to fully custom sections. Shopify stores start from ₹20,000, with a fixed quote after a short call, and a simple store can go live in as little as two weeks.',
         ],
       },
     ],
@@ -483,7 +483,7 @@ export const posts: Post[] = [
       {
         h2: 'What I build',
         paras: [
-          'I build Shopify stores and do not take on WordPress or PHP work, so keep that in mind when you read my recommendation. Shopify stores start from ₹25,000 and business websites from ₹15,000, with a fixed quote after a short call. Small stores can go live in as little as two weeks.',
+          'I build Shopify stores and do not take on WordPress or PHP work, so keep that in mind when you read my recommendation. Shopify stores start from ₹20,000 and business websites from ₹10,000, with a fixed quote after a short call. Small stores can go live in as little as two weeks.',
         ],
       },
     ],
@@ -584,7 +584,7 @@ export const posts: Post[] = [
       {
         h2: 'What I charge',
         paras: [
-          'I build fast, search-ready business websites in Next.js, and Shopify stores for brands selling online. Business websites start from ₹15,000 and Shopify stores from ₹25,000, with a fixed quote after a short call. Small sites can go live in as little as two weeks.',
+          'I build fast, search-ready business websites in Next.js, and Shopify stores for brands selling online. Business websites of 5 to 10 pages start from ₹10,000 and Shopify stores from ₹20,000, with a fixed quote after a short call. Small sites can go live in as little as two weeks.',
         ],
       },
     ],
@@ -692,7 +692,7 @@ export const posts: Post[] = [
       {
         h2: 'What I charge',
         paras: [
-          'I build web apps and React Native mobile apps as a freelance full-stack developer. MVP web apps start from ₹80,000 and mobile apps from ₹1,20,000, and every project gets a fixed quote after a short call about scope. Small projects can ship in as little as two weeks.',
+          'I build web apps and React Native mobile apps as a freelance full-stack developer. MVP web apps start from ₹30,000 and mobile apps from ₹50,000, and every project gets a fixed quote after a short call about scope. Small projects can ship in as little as two weeks.',
         ],
       },
     ],

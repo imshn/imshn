@@ -7,12 +7,13 @@ import CostCalculator from '@/components/site/CostCalculator';
 import EmbedCode from '@/components/site/EmbedCode';
 import { Contact } from '@/components/site/About';
 import { sources } from '@/content/costCalculator';
+import { qualityFaq } from '@/content/pricing';
 import { breadcrumbNode, faqNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 const path = '/tools/website-cost-calculator';
 const title = 'Website and app cost calculator (India, 2026)';
 const description =
-  'Free calculator for what a website, Shopify store, web app or mobile app costs in India in 2026: freelancer and agency price ranges, plus yearly running costs, from published sources.';
+  'Free calculator for what a website, Shopify store, web app or mobile app costs in India in 2026: my price next to freelancer and agency ranges, plus yearly running costs, from published sources.';
 const updated = '2026-12-17';
 
 export const metadata = pageMetadata({
@@ -34,6 +35,11 @@ const faqs = [
     q: 'How much does an app cost in India?',
     a: 'GoodFirms puts small, clearly defined freelance app builds at ₹80,000 to ₹2,50,000 and more, and a basic MVP from an agency at ₹9,50,000 to ₹21,40,000. Plan for 15 to 20% of the build price a year in maintenance.',
   },
+  {
+    q: 'What do you charge?',
+    a: 'My starting prices are ₹10,000 for a business website of 5 to 10 pages, ₹20,000 for a Shopify store, ₹30,000 for a web app or MVP, ₹50,000 for a mobile app and ₹15,000 to ₹20,000 per n8n automation workflow. For clients abroad: $500, $800, $1,000, $1,500 and $500 per workflow. The final fixed price depends on your scope.',
+  },
+  qualityFaq,
   {
     q: 'Is the calculator result a quote?',
     a: 'No. It places a rough estimate inside published market ranges based on the size and features you choose. A real price needs a written scope; I give a fixed quote after a short call.',
@@ -78,7 +84,7 @@ export default function CostCalculatorPage() {
           <Breadcrumbs items={crumbs} />
           <h1 className="mt-8 max-w-4xl text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-ink md:text-[3.25rem]">{title}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink/80">
-            Pick what you are building, its size and the features it needs. You get the typical freelancer and agency price in India, what it costs to run each year, and where every figure comes from. Free, no sign-up.
+            Pick what you are building, its size and the features it needs. You see my price first, then the typical freelancer and agency price in India, what it costs to run each year, and where every figure comes from. Free, no sign-up.
           </p>
         </header>
 
@@ -91,7 +97,7 @@ export default function CostCalculatorPage() {
             <div>
               <h2 className="text-2xl font-semibold tracking-tight text-ink md:text-3xl">How the estimate works</h2>
               <p className="mt-5 text-lg leading-relaxed text-ink/85">
-                Each project type has a published price range for freelancers and one for agencies. The calculator places your estimate inside the freelancer range: the more pages, products, users or screens, and the more features you tick, the higher it sits. Running costs add up the published yearly ranges for domain, hosting, Shopify and maintenance.
+                My starting price for each project type is shown first. Each type also has a published price range for freelancers and one for agencies, and the calculator places the freelancer estimate inside that range: the more pages, products, users or screens, and the more features you tick, the higher it sits. Running costs add up the published yearly ranges for domain, hosting, Shopify and maintenance.
               </p>
               <p className="mt-5 text-lg leading-relaxed text-ink/85">
                 It is a guide for budgeting, not a quote. A fixed price needs a written list of pages and features. More detail is in the guides on{' '}

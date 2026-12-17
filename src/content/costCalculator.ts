@@ -15,7 +15,7 @@ export type ProjectType = {
   /** Typical agency price band (INR). */
   agency: Range;
   agencyNote: string;
-  /** This site's starting prices. */
+  /** This site's starting prices (17 Dec 2026), also in src/content/pricing.ts. */
   from: { inr: number; usd: number };
   timeline: string;
   guide: { href: string; label: string };
@@ -33,7 +33,7 @@ export const projectTypes: ProjectType[] = [
     freelancerNote: 'Hostinger India: ₹10,000 to ₹40,000 for a small static site, ₹40,000 to ₹1,50,000 for a dynamic business site, from a freelancer',
     agency: { min: 50000, max: 150000 },
     agencyNote: 'Hostinger India: business site of 5 to 15 pages from an agency',
-    from: { inr: 15000, usd: 400 },
+    from: { inr: 10000, usd: 500 },
     timeline: 'Small sites can go live in as little as two weeks.',
     guide: { href: '/blog/website-cost-in-india', label: 'Website cost in India (2026)' },
     service: 'business-websites',
@@ -48,7 +48,7 @@ export const projectTypes: ProjectType[] = [
     freelancerNote: 'Hostinger India: ₹25,000 to ₹1,00,000 for an online store from a freelancer',
     agency: { min: 150000, max: 400000, plus: true },
     agencyNote: 'Hostinger India: online store from an agency',
-    from: { inr: 25000, usd: 600 },
+    from: { inr: 20000, usd: 800 },
     timeline: 'Usually 2 to 3 weeks; a simple store can go live in as little as two weeks.',
     guide: { href: '/blog/shopify-pricing-india', label: 'Shopify pricing in India' },
     service: 'shopify-development',
@@ -63,7 +63,7 @@ export const projectTypes: ProjectType[] = [
     freelancerNote: 'GoodFirms: ₹80,000 to ₹2,50,000 and more for small, clearly defined freelance builds',
     agency: { min: 250000, max: 1000000, plus: true },
     agencyNote: 'Hostinger India: custom web app or SaaS, freelancer or agency',
-    from: { inr: 80000, usd: 2000 },
+    from: { inr: 30000, usd: 1000 },
     timeline: 'Small projects can ship in as little as two weeks; a focused MVP is usually weeks, not months.',
     guide: { href: '/blog/how-much-does-an-mvp-cost', label: 'How much does it cost to build an MVP?' },
     service: 'mvp-development',
@@ -78,7 +78,7 @@ export const projectTypes: ProjectType[] = [
     freelancerNote: 'GoodFirms: ₹80,000 to ₹2,50,000 and more for small, clearly defined freelance builds',
     agency: { min: 950000, max: 2140000 },
     agencyNote: 'GoodFirms: basic MVP app with one type of user, from an agency in India',
-    from: { inr: 120000, usd: 2500 },
+    from: { inr: 50000, usd: 1500 },
     timeline: 'Small projects can ship in as little as two weeks.',
     guide: { href: '/blog/app-development-cost-in-india', label: 'App development cost in India (2026)' },
     service: 'mobile-app-development',

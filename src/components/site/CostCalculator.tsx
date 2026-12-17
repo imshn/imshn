@@ -70,6 +70,15 @@ export default function CostCalculator({ embed = false }: { embed?: boolean }) {
 
   const quoteHref = embed ? `${siteUrl}/contact` : '#contact';
 
+  // My price first, then the typical freelancer estimate for this scope and the agency range.
+  const freelancerValue = `${inr(est.low)} to ${inr(est.high)}${est.top && t.freelancer.plus ? '+' : ''}`;
+  const compare = [
+    { label: 'Me', value: `From ${inr(t.from.inr)}`, low: t.from.inr, mine: true, note: '' },
+    { label: 'Typical freelancer, this scope', value: freelancerValue, low: est.low, mine: false, note: t.freelancerNote },
+    { label: 'Typical agency', value: fmtRange(t.agency.min, t.agency.max, t.agency.plus), low: t.agency.min, mine: false, note: t.agencyNote },
+  ];
+  const scaleMax = Math.max(...compare.map((c) => c.low));
+
   return (
     <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr]">
       <form className="rounded-2xl border border-line bg-white p-6 md:p-8" onSubmit={(e) => e.preventDefault()} aria-label="Project details">
@@ -127,28 +136,32 @@ export default function CostCalculator({ embed = false }: { embed?: boolean }) {
       </form>
 
       <section aria-live="polite" aria-label="Estimate" className="rounded-2xl bg-ink p-6 text-paper md:p-8">
-        <p className="eyebrow !text-paper/60">Typical freelancer price for this scope</p>
-        <p className="mt-3 text-3xl font-semibold tracking-tight md:text-4xl">
-          {inr(est.low)} to {inr(est.high)}
-          {est.top && t.freelancer.plus ? '+' : ''}
+        <p className="eyebrow !text-paper/60">My price for this project</p>
+        <p className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">From {inr(t.from.inr)}</p>
+        <p className="mt-2 text-[15px] text-paper/75">
+          or US${t.from.usd.toLocaleString('en-US')} for clients abroad. A fixed quote after a short call, based on your scope.
         </p>
-        <p className="mt-3 text-sm leading-relaxed text-paper/65">
-          A rough estimate inside the published range ({t.freelancerNote}). Your final price depends on the written scope.
+
+        <ul className="mt-6 space-y-4 border-t border-paper/15 pt-6 text-[15px]" aria-label="Price comparison">
+          {compare.map((c) => (
+            <li key={c.label}>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+                <span className={c.mine ? 'font-semibold' : 'text-paper/70'}>{c.label}</span>
+                <span className={c.mine ? 'font-semibold' : 'font-medium'}>{c.value}</span>
+              </div>
+              <div className="mt-2 h-2 rounded-full bg-paper/10" aria-hidden="true">
+                <div className={`h-2 rounded-full ${c.mine ? 'bg-paper' : 'bg-paper/35'}`} style={{ width: `${Math.max(4, Math.round((c.low / scaleMax) * 100))}%` }} />
+              </div>
+              {c.note && <p className="mt-1 text-xs leading-relaxed text-paper/50">{c.note}</p>}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-6 rounded-xl bg-paper/10 p-4 text-sm leading-relaxed text-paper/80">
+          <span className="font-semibold text-paper">Why lower, and is the quality OK?</span> I use AI coding tools for the repetitive code, then review and test every line myself with 6+ years of experience, so the work stays tested, fast and ready to scale. No sales team or office to pay for.
         </p>
 
         <dl className="mt-6 space-y-4 border-t border-paper/15 pt-6 text-[15px]">
-          <div>
-            <dt className="text-paper/60">Agency range for this kind of project</dt>
-            <dd className="mt-1 font-medium">
-              {fmtRange(t.agency.min, t.agency.max, t.agency.plus)} <span className="text-sm font-normal text-paper/55">({t.agencyNote})</span>
-            </dd>
-          </div>
-          <div>
-            <dt className="text-paper/60">My fixed quotes start from</dt>
-            <dd className="mt-1 font-medium">
-              {inr(t.from.inr)} in India, or US${t.from.usd.toLocaleString('en-US')} abroad
-            </dd>
-          </div>
           <div>
             <dt className="text-paper/60">Timeline</dt>
             <dd className="mt-1">{t.timeline}</dd>

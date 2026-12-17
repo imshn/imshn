@@ -3,6 +3,7 @@ import Header from '@/components/site/Header';
 import Breadcrumbs from '@/components/site/Breadcrumbs';
 import JsonLd from '@/components/site/JsonLd';
 import { Contact } from '@/components/site/About';
+import Pricing from '@/components/site/Pricing';
 import { servicePages } from '@/content/services';
 import { breadcrumbNode, businessNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
@@ -84,6 +85,7 @@ export default function ServicesPage() {
             </ul>
           </div>
         </section>
+        <Pricing />
         <Contact />
       </main>
       <JsonLd data={data} />

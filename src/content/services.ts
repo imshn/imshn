@@ -1,6 +1,8 @@
 // Service pages. Each one targets what buyers actually search for, and uses only true facts:
 // the projects on this site, the stack, and the way the work is run.
 
+import { qualityFaq } from './pricing';
+
 export type ServicePage = {
   slug: string;
   /** Short name for cards, menus and breadcrumbs. */
@@ -17,14 +19,14 @@ export type ServicePage = {
   proofNote: string;
   faqs: { q: string; a: string }[];
   related: string[];
-  /** Confirmed starting prices (16 Dec 2026). Shown under the answer and in the Service schema. */
+  /** Confirmed starting prices (17 Dec 2026). Shown under the answer and in the Service schema. */
   pricing?: {
     line: string;
     offers: { price: number; currency: 'INR' | 'USD'; unit?: 'hour' }[];
   };
 };
 
-export const servicePages: ServicePage[] = [
+const pages: ServicePage[] = [
   {
     slug: 'mvp-development',
     name: 'MVP and SaaS development',
@@ -51,7 +53,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       {
         q: 'How much does it cost to build an MVP?',
-        a: 'It depends on the number of user roles, integrations and screens in the first version. MVP web apps start from ₹80,000 in India, or $2,000 for clients abroad. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
+        a: 'It depends on the number of user roles, integrations and screens in the first version. MVP web apps start from ₹30,000 in India, or $1,000 for clients abroad. I quote a fixed price after a short scope call, and you see the milestones and the total before any work starts.',
       },
       {
         q: 'How long does an MVP take to build?',
@@ -68,8 +70,8 @@ export const servicePages: ServicePage[] = [
     ],
     related: ['nextjs-development', 'ai-integration', 'hire-developer-in-india'],
     pricing: {
-      line: 'MVP web apps start from ₹80,000 in India, or $2,000 for clients abroad.',
-      offers: [{ price: 80000, currency: 'INR' }, { price: 2000, currency: 'USD' }],
+      line: 'MVP web apps start from ₹30,000 in India, or $1,000 for clients abroad.',
+      offers: [{ price: 30000, currency: 'INR' }, { price: 1000, currency: 'USD' }],
     },
   },
   {
@@ -109,13 +111,13 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How is a Shopify project priced?',
-        a: 'Shopify stores start from ₹25,000 in India, or $600 for clients abroad. Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
+        a: 'Shopify stores start from ₹20,000 in India, or $800 for clients abroad. Every project gets a fixed price, quoted after a short call about your products, design and the features you need.',
       },
     ],
     related: ['business-websites', 'nextjs-development', 'hire-developer-in-india'],
     pricing: {
-      line: 'Shopify stores start from ₹25,000 in India, or $600 for clients abroad.',
-      offers: [{ price: 25000, currency: 'INR' }, { price: 600, currency: 'USD' }],
+      line: 'Shopify stores start from ₹20,000 in India, or $800 for clients abroad.',
+      offers: [{ price: 20000, currency: 'INR' }, { price: 800, currency: 'USD' }],
     },
   },
   {
@@ -238,8 +240,16 @@ export const servicePages: ServicePage[] = [
         q: 'Will AI send messages to my customers on its own?',
         a: 'Only if you want it to. By default an AI step drafts or sorts, and a person on your team approves anything that goes out.',
       },
+      {
+        q: 'How much does an automation cost?',
+        a: 'Each workflow starts from ₹15,000 to ₹20,000 in India, or $500 for clients abroad, depending on how many apps and steps it connects. I map the steps with you first and quote a fixed price per workflow.',
+      },
     ],
     related: ['ai-integration', 'mvp-development', 'hire-developer-in-india'],
+    pricing: {
+      line: 'Workflows start from ₹15,000 to ₹20,000 each in India, or $500 each for clients abroad.',
+      offers: [{ price: 15000, currency: 'INR' }, { price: 500, currency: 'USD' }],
+    },
   },
   {
     slug: 'business-websites',
@@ -270,7 +280,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How much does a business website cost?',
-        a: 'Business websites start from ₹15,000 in India, or $400 for clients abroad. The final price depends on the number of pages, the design work and features like forms, booking or a blog, and I quote it as a fixed price after a short call.',
+        a: 'Business websites of 5 to 10 pages start from ₹10,000 in India, or $500 for clients abroad. The final price depends on the number of pages, the design work and features like forms, booking or a blog, and I quote it as a fixed price after a short call.',
       },
       {
         q: 'Will my website be ready for Google?',
@@ -283,8 +293,8 @@ export const servicePages: ServicePage[] = [
     ],
     related: ['shopify-development', 'nextjs-development', 'mvp-development'],
     pricing: {
-      line: 'Business websites start from ₹15,000 in India, or $400 for clients abroad.',
-      offers: [{ price: 15000, currency: 'INR' }, { price: 400, currency: 'USD' }],
+      line: 'Business websites of 5 to 10 pages start from ₹10,000 in India, or $500 for clients abroad.',
+      offers: [{ price: 10000, currency: 'INR' }, { price: 500, currency: 'USD' }],
     },
   },
   {
@@ -324,8 +334,8 @@ export const servicePages: ServicePage[] = [
     ],
     related: ['freelance-app-developer', 'mvp-development', 'hire-developer-in-india'],
     pricing: {
-      line: 'Mobile apps start from ₹1,20,000 in India, or $2,500 for clients abroad.',
-      offers: [{ price: 120000, currency: 'INR' }, { price: 2500, currency: 'USD' }],
+      line: 'Mobile apps start from ₹50,000 in India, or $1,500 for clients abroad.',
+      offers: [{ price: 50000, currency: 'INR' }, { price: 1500, currency: 'USD' }],
     },
   },
   {
@@ -362,7 +372,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: 'How is an app project priced?',
-        a: 'Web apps start from ₹80,000 or $2,000, and mobile apps from ₹1,20,000 or $2,500. Every project gets a fixed price, quoted after a short call about scope, and you see the milestones and the total before any work starts.',
+        a: 'Web apps start from ₹30,000 or $1,000, and mobile apps from ₹50,000 or $1,500. Every project gets a fixed price, quoted after a short call about scope, and you see the milestones and the total before any work starts.',
       },
       {
         q: 'Can you work with clients outside India?',
@@ -371,8 +381,8 @@ export const servicePages: ServicePage[] = [
     ],
     related: ['mobile-app-development', 'mvp-development', 'nextjs-development'],
     pricing: {
-      line: 'Web apps start from ₹80,000 or $2,000, and mobile apps from ₹1,20,000 or $2,500.',
-      offers: [{ price: 80000, currency: 'INR' }, { price: 2000, currency: 'USD' }],
+      line: 'Web apps start from ₹30,000 or $1,000, and mobile apps from ₹50,000 or $1,500.',
+      offers: [{ price: 30000, currency: 'INR' }, { price: 1000, currency: 'USD' }, { price: 50000, currency: 'INR' }, { price: 1500, currency: 'USD' }],
     },
   },
   {
@@ -417,10 +427,13 @@ export const servicePages: ServicePage[] = [
     ],
     related: ['mvp-development', 'shopify-development', 'nextjs-development'],
     pricing: {
-      line: 'Hourly work is $20 an hour, and fixed-price MVP web apps start from $2,000.',
-      offers: [{ price: 20, currency: 'USD', unit: 'hour' }, { price: 2000, currency: 'USD' }],
+      line: 'Hourly work is $20 an hour, and fixed-price MVP web apps start from $1,000.',
+      offers: [{ price: 20, currency: 'USD', unit: 'hour' }, { price: 1000, currency: 'USD' }],
     },
   },
 ];
+
+/** Every priced service page also answers the lower-price question. */
+export const servicePages: ServicePage[] = pages.map((p) => (p.pricing ? { ...p, faqs: [...p.faqs, qualityFaq] } : p));
 
 export const getService = (slug: string) => servicePages.find((s) => s.slug === slug);
