@@ -71,10 +71,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
         {/* The gtag queue is set up before paint so early clicks are still recorded; the
-            Tag Manager and Analytics libraries load after the page has finished loading. */}
+            Tag Manager and Analytics libraries load after the page has finished loading.
+            Visiting any page with ?notrack=1 turns GA4 off for that browser (owner's own visits);
+            ?notrack=0 turns it back on. */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`,
+            __html: `try{var q=location.search,k='imshn_notrack';if(/[?&]notrack=1\\b/.test(q))localStorage.setItem(k,'1');if(/[?&]notrack=0\\b/.test(q))localStorage.removeItem(k);if(localStorage.getItem(k)==='1')window['ga-disable-${GA_MEASUREMENT_ID}']=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`,
           }}
         />
         <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-MCQRSGNL" strategy="lazyOnload" />
