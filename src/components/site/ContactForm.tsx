@@ -108,10 +108,10 @@ export default function ContactForm() {
           Budget (optional)
           <select name="budget" defaultValue="" className={field}>
             <option value="" className="text-ink">Pick a range</option>
-            <option value="Under ₹25,000 / $300" className="text-ink">Under ₹25,000 / $300</option>
-            <option value="₹25,000 to ₹50,000 / $300 to $600" className="text-ink">₹25,000 to ₹50,000 / $300 to $600</option>
-            <option value="₹50,000 to ₹1,00,000 / $600 to $1,200" className="text-ink">₹50,000 to ₹1,00,000 / $600 to $1,200</option>
-            <option value="Above ₹1,00,000 / $1,200" className="text-ink">Above ₹1,00,000 / $1,200</option>
+            <option value="Under ₹20,000 / $500" className="text-ink">Under ₹20,000 / $500</option>
+            <option value="₹20,000 to ₹50,000 / $500 to $1,000" className="text-ink">₹20,000 to ₹50,000 / $500 to $1,000</option>
+            <option value="₹50,000 to ₹1,00,000 / $1,000 to $2,000" className="text-ink">₹50,000 to ₹1,00,000 / $1,000 to $2,000</option>
+            <option value="Above ₹1,00,000 / $2,000" className="text-ink">Above ₹1,00,000 / $2,000</option>
             <option value="Not sure yet" className="text-ink">Not sure yet</option>
           </select>
         </label>
