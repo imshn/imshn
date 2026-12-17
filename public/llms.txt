@@ -15,7 +15,7 @@
 ## Services
 - [MVP and SaaS development](https://imshn.vercel.app/services/mvp-development): MVPs and full SaaS products for founders, with auth, teams, billing and deployment
 - [Next.js and React development](https://imshn.vercel.app/services/nextjs-development): custom web apps, dashboards, customer portals and real-time apps
-- [Shopify development](https://imshn.vercel.app/services/shopify-development): complete stores, custom themes and sections, store setup and migration
+- [Shopify development](https://imshn.vercel.app/services/shopify-development): complete stores with a custom-coded storefront (theme or headless Hydrogen), no paid theme needed, live in 2 to 3 weeks
 - [AI integration](https://imshn.vercel.app/services/ai-integration): generation, chat, document processing and automations with OpenAI and Claude
 - [AI automation and n8n workflows](https://imshn.vercel.app/services/ai-automation): n8n workflows that connect a business's apps and add OpenAI or Claude steps, self-hosted or on n8n Cloud
 - [Business websites](https://imshn.vercel.app/services/business-websites): freelance website developer for fast, SEO-ready websites built to bring in enquiries
@@ -25,7 +25,7 @@
 
 ## Starting prices
 - Business websites (5 to 10 pages, any non-ecommerce site): from ₹10,000 in India, or $500 abroad
-- Shopify stores: from ₹20,000 in India, or $800 abroad
+- Shopify stores: from ₹20,000 in India, or $800 abroad, with a custom-coded storefront (theme or headless Hydrogen), up to 50 products, live in 2 to 3 weeks
 - MVP web apps: from ₹30,000 in India, or $1,000 abroad
 - Mobile apps (iOS and Android): from ₹50,000 in India, or $1,500 abroad
 - AI automation and n8n: from ₹15,000 to ₹20,000 per workflow in India, or $500 per workflow abroad
