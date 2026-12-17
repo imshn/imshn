@@ -69,7 +69,7 @@ export default async function ServicePage({ params }: Props) {
           '@type': 'Offer',
           priceCurrency: o.currency,
           priceSpecification: o.unit
-            ? { '@type': 'UnitPriceSpecification', price: o.price, priceCurrency: o.currency, unitText: o.unit }
+            ? { '@type': 'UnitPriceSpecification', minPrice: o.price, ...(o.maxPrice && { maxPrice: o.maxPrice }), priceCurrency: o.currency, unitText: o.unit }
             : { '@type': 'PriceSpecification', minPrice: o.price, priceCurrency: o.currency },
         })),
       }),

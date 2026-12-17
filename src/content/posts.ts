@@ -178,7 +178,7 @@ export const posts: Post[] = [
       {
         h2: 'Hiring me',
         paras: [
-          'I\'m a freelance Shopify developer working remotely from India for brands in India and abroad. MAKE MINE, a vegan beauty and fragrance brand, is a store I built from a blank theme with custom sections, wishlist, compare and shoppable videos. Shopify stores start from ₹25,000 or $600, hourly work is $20 an hour, and every project gets a fixed quote after a short call.',
+          'I\'m a freelance Shopify developer working remotely from India for brands in India and abroad. MAKE MINE, a vegan beauty and fragrance brand, is a store I built from a blank theme with custom sections, wishlist, compare and shoppable videos. Shopify stores start from ₹20,000 or $800, hourly work is $25 to $30 an hour, and every project gets a fixed quote after a short call.',
         ],
       },
     ],

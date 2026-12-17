@@ -29,7 +29,7 @@
 - MVP web apps: from ₹30,000 in India, or $1,000 abroad
 - Mobile apps (iOS and Android): from ₹50,000 in India, or $1,500 abroad
 - AI automation and n8n: from ₹15,000 to ₹20,000 per workflow in India, or $500 per workflow abroad
-- Hourly work: $20 an hour
+- Hourly work (clients abroad): $25 to $30 an hour
 - These are starting prices; the final fixed price depends on scope
 - Why lower than agencies: he uses AI coding tools for repetitive code, then reviews and tests every line himself; he works alone with no sales team or office
 - Every project gets a fixed quote after a short scope call
