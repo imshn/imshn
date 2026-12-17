@@ -210,7 +210,7 @@ export const services = [
     title: 'Web apps and SaaS',
     slug: 'mvp-development',
     body: 'Dashboards, customer portals and full SaaS products, from the first working version to the features that come after launch.',
-    points: ['Next.js, React, Node.js', 'Auth, payments, admin panels', 'PostgreSQL, MongoDB, Firebase'],
+    points: ['Next.js, React, Vue.js, Angular', 'Node.js, Go, Rust back ends', 'Auth, payments, admin panels', 'PostgreSQL, MongoDB, Firebase'],
   },
   {
     title: 'AI features',
@@ -240,7 +240,7 @@ export const services = [
     title: 'Mobile apps',
     slug: 'mobile-app-development',
     body: 'Cross-platform apps for iOS and Android that share code and backend with your web product.',
-    points: ['React Native', 'Shared API and auth', 'Store submission support'],
+    points: ['React Native and Flutter', 'Shared API and auth', 'Store submission support'],
   },
 ];
 

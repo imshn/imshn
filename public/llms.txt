@@ -8,7 +8,7 @@
 - Experience: 6+ years, shipping production software since 2020
 - Education: BS in Data Science and Applications, IIT Madras
 - Works: remotely, UTC+5:30, with clients worldwide
-- Stack: Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, MongoDB, Firebase, Shopify (Liquid), React Native, OpenAI and Claude APIs, n8n
+- Stack: Next.js, React, Vue.js, Angular, TypeScript, Node.js, Python, FastAPI, Go, Rust, PostgreSQL, MongoDB, Firebase, Shopify (Liquid), React Native, Flutter, OpenAI and Claude APIs, n8n
 - Does not take: PHP, WordPress or WooCommerce work
 - Hire: directly by email, WhatsApp or a booked call, or through Upwork
 
