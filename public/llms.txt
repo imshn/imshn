@@ -62,6 +62,10 @@
 - [Shopify vs WooCommerce](https://imshn.vercel.app/blog/shopify-vs-woocommerce)
 - [React Native vs Flutter](https://imshn.vercel.app/blog/react-native-vs-flutter)
 
+## Tools
+
+- [Website and app cost calculator (India, 2026)](https://imshn.vercel.app/tools/website-cost-calculator): free estimate of what a business website, Shopify store, web app or mobile app costs in India, with freelancer and agency ranges and yearly running costs from published sources
+
 ## Contact
 - Website: https://imshn.vercel.app
 - About: https://imshn.vercel.app/about

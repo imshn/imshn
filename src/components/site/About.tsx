@@ -137,6 +137,11 @@ export function Contact() {
           <div>
             <p className="eyebrow !text-paper/50">Guides</p>
             <ul className="mt-4 space-y-2.5">
+              <li>
+                <Link href="/tools/website-cost-calculator" className="text-paper/70 transition-colors hover:text-paper">
+                  Website and app cost calculator
+                </Link>
+              </li>
               {posts.map((p) => (
                 <li key={p.slug}>
                   <Link href={`/blog/${p.slug}`} className="text-paper/70 transition-colors hover:text-paper">

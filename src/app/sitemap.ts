@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly' as const,
       priority: 0.7,
     })),
+    { url: `${siteUrl}/tools/website-cost-calculator`, lastModified: new Date('2026-12-17'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${siteUrl}/blog`, lastModified: contentUpdated, changeFrequency: 'weekly', priority: 0.7 },
     ...posts.map((p) => ({
       url: `${siteUrl}/blog/${p.slug}`,

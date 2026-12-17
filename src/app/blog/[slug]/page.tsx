@@ -10,6 +10,8 @@ import { getService } from '@/content/services';
 import { profile } from '@/content/site';
 import { breadcrumbNode, faqNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
+const calculatorPosts = ['website-cost-in-india', 'app-development-cost-in-india', 'shopify-pricing-india', 'how-much-does-an-mvp-cost', 'wordpress-vs-shopify-india', 'shopify-store-setup-india'];
+
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
@@ -101,6 +103,15 @@ export default async function PostPage({ params }: Props) {
                 <p className="eyebrow">Short answer</p>
                 <p className="mt-3 text-lg leading-relaxed text-ink md:text-xl">{p.answer}</p>
               </div>
+              {calculatorPosts.includes(p.slug) && (
+                <p className="mt-6 text-[15px] leading-relaxed text-ink/80">
+                  Want a number for your own project?{' '}
+                  <Link href="/tools/website-cost-calculator" className="font-medium text-ink underline underline-offset-4">
+                    Try the free cost calculator
+                  </Link>
+                  .
+                </p>
+              )}
               <nav aria-label="On this page" className="mt-10 rounded-2xl border border-line p-6">
                 <p className="eyebrow">On this page</p>
                 <ol className="mt-3 space-y-2">
