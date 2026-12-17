@@ -13,7 +13,7 @@ import { breadcrumbNode, businessNode, graph, ids, pageMetadata, personNode, sit
 const path = '/about';
 const title = 'About Mohammed Shahnawaz | Freelance Full-Stack Developer';
 const description =
-  'Mohammed Shahnawaz (Shaan), freelance full-stack developer: 6+ years of experience, IIT Madras BS in Data Science. Web apps, SaaS, Shopify and mobile apps.';
+  'Mohammed Shahnawaz (Shaan), freelance full-stack developer and software engineer: 6+ years of experience, IIT Madras BS in Data Science. Web apps, SaaS, Shopify and mobile apps.';
 
 export const metadata = pageMetadata({ title, description, path });
 
@@ -28,7 +28,7 @@ const facts = [
   { label: 'Experience', value: '6+ years, shipping production software since 2020' },
   { label: 'Education', value: 'BS in Data Science and Applications, IIT Madras' },
   { label: 'Works', value: `Remotely from India, ${profile.timezone}, with clients worldwide` },
-  { label: 'Stack', value: 'Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, Shopify, React Native' },
+  { label: 'Stack', value: 'Next.js, React, Vue.js, Angular, TypeScript, Node.js, Python, FastAPI, Go, Rust, PostgreSQL, Shopify, React Native, Flutter' },
 ];
 
 export default function AboutPage() {
