@@ -279,7 +279,7 @@
     var metalName = $('[data-metal-name]');
     // White and rose gold are alloyed with a little more work: a small making surcharge.
     var priceFor = function () { return P.price + (metal === 'yellow' ? 0 : Math.round(P.weight * 6 / 5) * 5); };
-    var showPrice = function () { $$('[data-price]').forEach(function (el) { el.textContent = aed(priceFor()); }); };
+    var showPrice = function () { $$('[data-price-out]').forEach(function (el) { el.textContent = aed(priceFor()); }); };
     $$('[data-metal]', pdp).forEach(function (b) {
       b.addEventListener('click', function () {
         metal = b.dataset.metal;
