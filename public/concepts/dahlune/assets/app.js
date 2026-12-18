@@ -267,9 +267,13 @@
     });
     sortSel.addEventListener('change', applyFilters);
     $('[data-clear]').addEventListener('click', function () { allBoxes().forEach(function (b) { b.checked = false; }); applyFilters(); });
-    var preset = location.hash.replace('#', '');
-    if (preset) allBoxes().forEach(function (b) { if ((b.name === 'cat' && b.value === preset) || (b.name === 'saved' && preset === 'saved')) b.checked = true; });
-    applyFilters();
+    var fromHash = function () {
+      var preset = location.hash.replace('#', '');
+      if (!preset) return;
+      allBoxes().forEach(function (b) { b.checked = (b.name === 'cat' && b.value === preset) || (b.name === 'saved' && preset === 'saved'); });
+    };
+    fromHash(); applyFilters();
+    window.addEventListener('hashchange', function () { fromHash(); applyFilters(); });
   }
 
   /* ---------- Product page ---------- */
