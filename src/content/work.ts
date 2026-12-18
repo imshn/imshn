@@ -7,4 +7,5 @@ export const projectServices: Record<string, string[]> = {
   'claude-ide': ['ai-integration', 'nextjs-development'],
   minicloud: ['nextjs-development', 'mvp-development'],
   'clock-out': ['mobile-app-development'],
+  dahlune: ['business-websites', 'shopify-development'],
 };

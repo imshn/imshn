@@ -76,6 +76,26 @@ export const featured: Project[] = [
     imageAlt: 'PitchGenie landing page: the AI outreach tool that actually gets replies',
   },
   {
+    slug: 'dahlune',
+    name: 'Dahlune',
+    kind: 'Concept jewellery store',
+    summary:
+      'A jewellery storefront designed and built for Gulf jewellers, with bridal sets, gold priced openly by weight and karat, and a live price calculator. Dahlune is a concept brand I made to show the work, not a client.',
+    built: [
+      'Home, collection, 16 product pages, atelier and visit pages in plain HTML, CSS and vanilla JavaScript, with no framework',
+      'Gold price calculator by karat, weight and making charge, and a price breakdown on every product',
+      'Filters and sorting, a working bag and saved pieces, a private-viewing booking form and WhatsApp enquiry',
+      'An English and Arabic switch with a full right-to-left layout, and prices in AED',
+    ],
+    stack: ['HTML', 'CSS', 'JavaScript', 'GA4', 'Lottie'],
+    live: 'https://imshn.vercel.app/concepts/dahlune',
+    liveLabel: 'Open the store',
+    code: '',
+    image: '/work/dahlune.webp',
+    imageSize: [1440, 900],
+    imageAlt: 'Dahlune home page: a bride in gold chandelier earrings beside the headline Fine jewellery from Dubai',
+  },
+  {
     slug: 'clock-out',
     name: 'Clock Out!',
     kind: '3D browser game',

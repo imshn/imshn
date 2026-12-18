@@ -84,6 +84,46 @@ export const caseStudies: Record<string, CaseSection[]> = {
     },
   ],
 
+  dahlune: [
+    {
+      heading: 'Why I built it',
+      paragraphs: [
+        'Jewellers in Dubai and Kuwait sell in a particular way. Gold is priced by the gram at the day\'s rate, bridal sets are made to order, and most buyers want to ask a question on WhatsApp or see the piece in person before they pay. Most jewellery websites I looked at in the region either hide the price or look like a generic template. Dahlune is a concept store I designed and built to show what a jeweller\'s site can do instead. The brand, its products, prices and address are invented and labelled as such on every page.',
+      ],
+    },
+    {
+      heading: 'The design',
+      paragraphs: [
+        'The pages lead with photographs of the jewellery and use a quiet palette taken from the pieces themselves: dark velvet, warm stone and the gold. Headings are set in EB Garamond and the text in Jost, with plenty of space so nothing competes with the photography. The home page opens on a full-screen bridal photograph with one clear action, booking a private viewing, and a single scroll moment follows the making of a piece from drawing to delivery, with the picture changing as each step is read.',
+      ],
+    },
+    {
+      heading: 'Built for how gold is sold in the Gulf',
+      paragraphs: [
+        'Every product shows its karat, gold weight, making charge and stones, and the price is built from those numbers at the day\'s rate. A calculator on the home page lets a visitor pick 18K, 21K, 22K or 24K, set a weight and a making charge, and see the gold value, making, VAT and total. Prices are in AED.',
+        'Ring and bangle sizes, metal choices and a sticky add-to-bag bar on phones are there on the product pages, along with a WhatsApp button that opens a message about that exact piece. The visit page has opening hours that show whether the boutique is open now in Dubai time, and a booking form with time slots and validation.',
+      ],
+    },
+    {
+      heading: 'English and Arabic',
+      paragraphs: [
+        'A switch in the header turns the store to Arabic and flips the whole layout right to left, including the menu, the drawers and the product grid. In this concept the main headings and navigation are translated; a live store would carry the full copy in both languages.',
+      ],
+    },
+    {
+      heading: 'Plain HTML, CSS and JavaScript',
+      paragraphs: [
+        'The store is written without a framework: static HTML pages, one stylesheet and one small script, so it loads fast and can be hosted anywhere. The bag and saved pieces are kept in the browser, the success moments play a small sparkle animation drawn for the site and played with lottie-web, and every page reports visits and actions such as add to bag, bookings and WhatsApp clicks to Google Analytics.',
+      ],
+    },
+    {
+      heading: 'Where it stands',
+      paragraphs: [
+        'The concept store is live and every page works on phones and desktops. For a real jeweller the same build connects to live gold rates, a stock system and a payment page, or moves onto Shopify when the catalogue grows. If you run a jewellery business and want a website that shows your pieces and your prices properly, this is the kind of work I do.',
+      ],
+    },
+  ],
+
   'clock-out': [
     {
       heading: 'The brief',

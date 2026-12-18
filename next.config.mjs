@@ -10,6 +10,9 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: { formats: ['image/avif', 'image/webp'] },
+  async rewrites() {
+    return [{ source: '/concepts/dahlune', destination: '/concepts/dahlune/index.html' }];
+  },
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },
@@ -21,6 +24,10 @@ const nextConfig = {
         // The calculator's embed view is meant to be framed by other sites.
         source: '/tools/website-cost-calculator/embed',
         headers: [{ key: 'Content-Security-Policy', value: 'frame-ancestors *' }],
+      },
+      {
+        source: '/concepts/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
       },
       {
         source: '/llms.txt',
