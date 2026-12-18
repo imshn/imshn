@@ -92,7 +92,7 @@ export const featured: Project[] = [
     liveLabel: 'Open the store',
     code: '',
     image: '/work/dahlune.webp',
-    imageSize: [1440, 900],
+    imageSize: [1440, 899],
     imageAlt: 'Dahlune home page: a bride in gold chandelier earrings beside the headline Fine jewellery from Dubai',
   },
   {
