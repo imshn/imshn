@@ -11,7 +11,11 @@ const nextConfig = {
   poweredByHeader: false,
   images: { formats: ['image/avif', 'image/webp'] },
   async rewrites() {
-    return [{ source: '/concepts/dahlune', destination: '/concepts/dahlune/index.html' }];
+    return [
+      { source: '/concepts/dahlune', destination: '/concepts/dahlune/index.html' },
+      { source: '/concepts/hairlounge', destination: '/concepts/hairlounge/index.html' },
+      { source: '/concepts/dentology', destination: '/concepts/dentology/index.html' },
+    ];
   },
   async headers() {
     return [
