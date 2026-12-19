@@ -5,7 +5,7 @@ import { posts } from '@/content/posts';
 import { siteUrl } from '@/lib/seo';
 
 // Update this date when page content changes, so search engines see a real lastmod.
-const contentUpdated = new Date('2026-12-18');
+const contentUpdated = new Date('2026-12-19');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
