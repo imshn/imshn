@@ -155,7 +155,7 @@ const pages: ServicePage[] = [
     related: ['business-websites', 'nextjs-development', 'hire-developer-in-india', 'white-label-web-design'],
     pricing: {
       line: 'Shopify stores from ₹20,000 in India, or $800 abroad. Custom storefront included, live in 2 to 3 weeks.',
-      offers: [{ price: 25000, currency: 'INR' }, { price: 600, currency: 'USD' }],
+      offers: [{ price: 20000, currency: 'INR' }, { price: 800, currency: 'USD' }],
     },
   },
   {
