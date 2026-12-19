@@ -21,6 +21,8 @@ export type ServicePage = {
   related: string[];
   /** A fixed package: what the starting price buys. Shown as its own section under the hero. */
   package?: {
+    /** Small label above the section title. Defaults to "The package". */
+    eyebrow?: string;
     title: string;
     lead: string;
     items: { title: string; body: string }[];
@@ -150,10 +152,10 @@ const pages: ServicePage[] = [
         a: 'No. I build on Shopify for stores and on Next.js for custom web apps. If you are choosing a platform, I am happy to explain the trade-offs on a call.',
       },
     ],
-    related: ['business-websites', 'nextjs-development', 'hire-developer-in-india'],
+    related: ['business-websites', 'nextjs-development', 'hire-developer-in-india', 'white-label-web-design'],
     pricing: {
       line: 'Shopify stores from ₹20,000 in India, or $800 abroad. Custom storefront included, live in 2 to 3 weeks.',
-      offers: [{ price: 25000, currency: 'INR' }, { price: 600, currency: 'USD' }],
+      offers: [{ price: 20000, currency: 'INR' }, { price: 800, currency: 'USD' }],
     },
   },
   {
@@ -327,7 +329,7 @@ const pages: ServicePage[] = [
         a: 'Yes. Content is kept in one place so text and images can be changed without touching the layout.',
       },
     ],
-    related: ['shopify-development', 'nextjs-development', 'mvp-development'],
+    related: ['shopify-development', 'nextjs-development', 'mvp-development', 'white-label-web-design'],
     pricing: {
       line: 'Business websites of 5 to 10 pages start from ₹10,000 in India, or $500 for clients abroad.',
       offers: [{ price: 10000, currency: 'INR' }, { price: 500, currency: 'USD' }],
@@ -461,10 +463,97 @@ const pages: ServicePage[] = [
         a: 'You do. It lives in your own GitHub and hosting accounts from the first day.',
       },
     ],
-    related: ['mvp-development', 'shopify-development', 'nextjs-development'],
+    related: ['mvp-development', 'shopify-development', 'nextjs-development', 'white-label-web-design'],
     pricing: {
       line: 'Hourly work is $25 to $30 an hour, and fixed-price MVP web apps start from $1,000.',
       offers: [{ price: 25, maxPrice: 30, currency: 'USD', unit: 'hour' }, { price: 1000, currency: 'USD' }],
+    },
+  },
+  {
+    slug: 'white-label-web-design',
+    name: 'White label web design for agencies',
+    h1: 'White label web design and development for agencies',
+    metaTitle: 'White Label Web Design and Development for Agencies',
+    metaDescription:
+      'White label websites, Shopify stores and web apps for agencies, built under your brand by a freelance developer. NDA, fixed prices, about two weeks.',
+    answer:
+      'I am Mohammed Shahnawaz, a freelance full-stack developer in India who builds websites, Shopify stores and web apps for agencies under the agency\'s own brand: your client sees only your name, and you keep the client relationship.',
+    intro: [
+      'White label web design means your agency sells the website and an outside developer builds it quietly behind you. You handle the client, the brief and the invoice. I turn your designs or brand guide into a fast, finished site, hand it back with no trace of me in it, and you present it as your own work.',
+      'You work directly with the developer who writes the code, not an account manager. A 5 to 10 page website usually takes about two weeks and a Shopify store two to three weeks, every project gets a fixed price before work starts, and my starting prices are published below, so you can price your own offer before we even talk.',
+    ],
+    package: {
+      eyebrow: 'White label terms',
+      title: 'Your brand on the work. Me behind it.',
+      lead: 'These are the terms every agency project runs on. If your agency has its own contract or NDA, I am happy to work under it.',
+      items: [
+        { title: 'Your brand only', body: 'No credit, footer link or mention of me on the site, in the code, in emails or in anything your client sees.' },
+        { title: 'You keep the client', body: 'I talk to you, not your client. If you want me on a client call, I join as part of your team.' },
+        { title: 'NDA before we start', body: 'I sign your NDA, or use mine, before you share the brief, the client name or any files.' },
+        { title: 'Handover in your accounts', body: 'Code goes to your GitHub or your client\'s, hosting and domains stay in their accounts, and handover notes are written without my name.' },
+        { title: 'Not in my portfolio', body: 'White label work never appears on this site or my profiles unless you say in writing that it can.' },
+        { title: 'Fixed price per project', body: 'A written scope and a fixed price before work starts. No retainer and no minimum number of projects.' },
+        { title: 'Your tools, your process', body: 'Updates in Slack, WhatsApp, email or your project tool, every one to two days, with a live preview link for your reviews.' },
+        { title: 'Small jobs welcome', body: 'Overflow when your team is full, a page or two, a fix on a half-finished build, or a full site from scratch.' },
+      ],
+      timeline: 'Websites of 5 to 10 pages usually take about two weeks; Shopify stores take two to three weeks.',
+      notIncluded: 'Not included: logo and brand identity design, illustrations, copywriting, and ongoing SEO or ads management. I do not take WordPress, Webflow, Wix or PHP projects.',
+    },
+    included: [
+      { title: 'Websites from your designs', body: 'Your Figma or PDF designs turned into a fast, responsive Next.js or React site that matches them closely on every screen size.' },
+      { title: 'Page layouts from your brand guide', body: 'No Figma file yet? I lay out the pages from your brand guide and reference sites, for you and your client to approve before I build.' },
+      { title: 'Shopify stores', body: 'A custom-coded storefront for your client\'s products, as a Shopify theme or a headless Hydrogen store, so nobody buys a paid theme.' },
+      { title: 'Web apps and portals', body: 'Customer portals, dashboards, booking systems and MVPs in Next.js, with the back end, database and sign-in behind them.' },
+      { title: 'SEO foundations built in', body: 'Clean URLs, titles, meta descriptions, structured data, a sitemap and fast pages, so the site is ready for your SEO team.' },
+      { title: 'Fixes and takeovers', body: 'Taking over a React, Next.js or Shopify build another developer left half-done, fixing what is broken and finishing it.' },
+    ],
+    proof: ['makemine', 'dahlune', 'Top Edge MediaWorks', 'Pace Branding', 'Dalpat Provisions', 'The Soirée Station'],
+    proofNote: 'Websites and stores I have built. White label work stays private, so these are my own and direct projects.',
+    faqs: [
+      {
+        q: 'What is white label web design?',
+        a: 'White label web design is when an agency sells a website under its own brand and an outside developer or studio builds it. The client only ever deals with the agency. With me, you send the brief and designs, I build the site, and you deliver it to your client as your agency\'s work.',
+      },
+      {
+        q: 'How much does white label web design cost?',
+        a: 'My starting prices are the same for agencies as for direct clients: websites from $500, Shopify stores from $800, web apps from $1,000 and mobile apps from $1,500, or $25 to $30 an hour. For agencies in India they start from ₹10,000, ₹20,000, ₹30,000 and ₹50,000. You set what your client pays. I quote a fixed price for each project after seeing the brief.',
+      },
+      {
+        q: 'How long does a white label website take?',
+        a: 'A 5 to 10 page website usually takes about two weeks from the day I have the designs and content. A Shopify store takes two to three weeks. Web apps get a timeline broken into milestones in the quote.',
+      },
+      {
+        q: 'Will my client know you built the website?',
+        a: 'No. My name is not on the site, in the code or in the handover notes, I do not contact your client, and I do not show the work in my portfolio unless you agree to it in writing.',
+      },
+      {
+        q: 'Do you sign an NDA?',
+        a: 'Yes. I sign your agency\'s NDA, or send you mine, before you share the client name, the brief or any files.',
+      },
+      {
+        q: 'Which platforms do you build on?',
+        a: 'Next.js and React for websites and web apps, Shopify for online stores (a custom theme or headless Hydrogen), and React Native for mobile apps. I do not take WordPress, Webflow, Wix or PHP projects.',
+      },
+      {
+        q: 'How do we work together across time zones?',
+        a: 'I am in India (UTC+5:30). Gulf working days overlap almost fully and the UK overlaps in its morning. US agencies get a written update waiting each morning and a live preview link they can review any time, plus calls at a time that suits both sides.',
+      },
+      {
+        q: 'Is there a minimum commitment or retainer?',
+        a: 'No. You can start with one website, a single page or a fix on an existing build, and send more work when it suits you.',
+      },
+    ],
+    related: ['business-websites', 'shopify-development', 'hire-developer-in-india'],
+    pricing: {
+      line: 'Agency projects start from $500 for a website, $800 for a Shopify store and $1,000 for a web app (₹10,000, ₹20,000 and ₹30,000 in India).',
+      offers: [
+        { price: 500, currency: 'USD' },
+        { price: 800, currency: 'USD' },
+        { price: 1000, currency: 'USD' },
+        { price: 10000, currency: 'INR' },
+        { price: 20000, currency: 'INR' },
+        { price: 30000, currency: 'INR' },
+      ],
     },
   },
 ];

@@ -129,7 +129,7 @@ export default async function ServicePage({ params }: Props) {
         {s.package && (
           <section id="package" className="border-t border-line">
             <div className="wrap py-20 md:py-28">
-              <p data-reveal className="eyebrow">The package</p>
+              <p data-reveal className="eyebrow">{s.package.eyebrow ?? 'The package'}</p>
               <h2 data-reveal className="section-title mt-4 max-w-3xl">{s.package.title}</h2>
               <p data-reveal className="mt-6 max-w-3xl text-lg leading-relaxed text-muted">{s.package.lead}</p>
               <ul data-reveal className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
