@@ -12,7 +12,8 @@ img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit}
 .wrap{width:min(1240px,100% - 48px);margin-inline:auto}
-.hero__grid>*,.services__grid>*,.book__grid>*,.hours__grid>*,.visit__grid>*,.faq__grid>*{min-width:0}
+.hero__grid>*,.services__grid>*,.book__grid>*,.hours__grid>*,.visit__grid>*,.faq__grid>*,.window>*,.part>*{min-width:0}
+html,body{overflow-x:clip}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 
@@ -133,7 +134,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .bubble{background:#dcf8c6;color:#13261a;border-radius:12px 12px 4px 12px;padding:14px 16px;font-size:15px;line-height:1.5;white-space:pre-line;min-height:64px}
 html[dir=rtl] .bubble{border-radius:12px 12px 12px 4px}
 .err{color:var(--accent);font-size:15px;font-weight:600}
-@media (max-width:860px){.book__grid{grid-template-columns:1fr}.step{min-height:0;padding:4px 0}.step p{color:var(--ink);font-size:22px}.stage__hold{position:static}}
+@media (max-width:860px){.book__grid{grid-template-columns:1fr;margin-top:32px}.steps{gap:18px}.step .n{display:inline-block;margin:0 10px 0 0;font-weight:600;color:var(--accent)}html[dir=rtl] .step .n{margin:0 0 0 10px}.step{min-height:0;padding:0}.step p{color:var(--ink);font-size:22px}.stage__hold{position:static}}
 
 /* Hours */
 .hours__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
