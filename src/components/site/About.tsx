@@ -92,15 +92,17 @@ export function Contact() {
               >
                 Message on WhatsApp
               </TrackedLink>
-              <TrackedLink
-                method="upwork"
-                href={profile.upwork}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-outline-light"
-              >
-                Hire me on Upwork
-              </TrackedLink>
+              {profile.upworkActive && (
+                <TrackedLink
+                  method="upwork"
+                  href={profile.upwork}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-outline-light"
+                >
+                  Hire me on Upwork
+                </TrackedLink>
+              )}
             </div>
           </div>
         </div>
@@ -171,7 +173,7 @@ export function Contact() {
               { href: profile.github, label: 'GitHub' },
               { href: profile.linkedin, label: 'LinkedIn' },
               { href: profile.x, label: 'X' },
-              { href: profile.upwork, label: 'Upwork' },
+              ...(profile.upworkActive ? [{ href: profile.upwork, label: 'Upwork' }] : []),
             ].map((l) => (
               <li key={l.label}>
                 <a

@@ -152,7 +152,7 @@ export default function AboutPage() {
                   { href: profile.github, label: 'GitHub' },
                   { href: profile.linkedin, label: 'LinkedIn' },
                   { href: profile.x, label: 'X' },
-                  { href: profile.upwork, label: 'Upwork' },
+                  ...(profile.upworkActive ? [{ href: profile.upwork, label: 'Upwork' }] : []),
                 ].map((l) => (
                   <li key={l.label}>
                     <a href={l.href} target="_blank" rel="noopener noreferrer me" className="inline-flex items-center gap-1 text-muted hover:text-ink">

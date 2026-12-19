@@ -8,6 +8,9 @@ export const profile = {
   email: 'shahnawaz28april@gmail.com',
   whatsapp: 'https://wa.me/919602035868?text=Hi%20Shahnawaz%2C%20I%27d%20like%20to%20discuss%20a%20project.',
   upwork: 'https://www.upwork.com/freelancers/~010f79118513a7fb6d',
+  // Upwork suspended the account until identity is verified (Dec 19, 2026), so its
+  // profile only shows a login wall. Set back to true once the account is restored.
+  upworkActive: false,
   github: 'https://github.com/imshn',
   linkedin: 'https://www.linkedin.com/in/iamshn/',
   x: 'https://x.com/anaminind',
@@ -317,6 +320,6 @@ export const faqs = [
   },
   {
     q: 'How do we get started?',
-    a: 'Email me, message me on WhatsApp or hire me through Upwork with a few lines about what you want to build. I reply with questions, a plan and a fixed quote.',
+    a: 'Email me, message me on WhatsApp or book a free 30-minute call with a few lines about what you want to build. I reply with questions, a plan and a fixed quote.',
   },
 ];
