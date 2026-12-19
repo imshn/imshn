@@ -50,6 +50,7 @@
     $$('[data-i18n-label]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-label'))); });
     $$('[data-i18n-title]').forEach(function (el) { el.setAttribute('title', t(el.getAttribute('data-i18n-title'))); });
     $$('[data-i18n-alt]').forEach(function (el) { el.setAttribute('alt', C.alt ? C.alt[lang] : ''); });
+    $$('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/' + C.phone.replace('+', '') + '?text=' + encodeURIComponent(t('msg_hello')); });
     renderHours(); renderDays(); renderMsg();
   }
   $$('[data-lang-toggle]').forEach(function (b) {
@@ -71,7 +72,7 @@
   }
   function clock(min) {
     var h = Math.floor(min / 60), m = min % 60;
-    if (lang === 'ar') { var ar = h < 12 ? 'صباحاً' : 'مساءً'; var hh = h % 12 || 12; return hh + (m ? ':' + (m < 10 ? '0' : '') + m : '') + ' ' + ar; }
+    if (lang === 'ar') { var ar = h < 12 ? 'صباحاً' : (h < 15 ? 'ظهراً' : 'مساءً'); var hh = h % 12 || 12; return hh + (m ? ':' + (m < 10 ? '0' : '') + m : '') + ' ' + ar; }
     var am = h < 12 ? 'am' : 'pm', h12 = h % 12 || 12;
     return h12 + (m ? ':' + (m < 10 ? '0' : '') + m : '') + ' ' + am;
   }

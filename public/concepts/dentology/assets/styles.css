@@ -11,6 +11,7 @@ img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit}
 .wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.hero__grid>*,.services__grid>*,.book__grid>*,.hours__grid>*,.visit__grid>*,.faq__grid>*{min-width:0}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 
