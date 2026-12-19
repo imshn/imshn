@@ -108,7 +108,7 @@ html[lang=ar] .spot h2{letter-spacing:0;line-height:1.25}
 .step{min-height:62vh;display:flex;align-items:center}
 .step p{font-family:var(--display);font-size:clamp(26px,2.8vw,40px);line-height:1.12;letter-spacing:-.02em;color:color-mix(in srgb,var(--ink) 30%,transparent);transition:color .4s}
 html[lang=ar] .step p{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;line-height:1.4}
-.step span{display:block;font-size:15px;font-family:var(--text);letter-spacing:0;margin-bottom:10px}
+.step .n{display:block;font-size:15px;font-family:var(--text);letter-spacing:0;margin-bottom:10px}
 [data-step="1"] .step[data-step-n="1"] p,[data-step="2"] .step[data-step-n="2"] p,[data-step="3"] .step[data-step-n="3"] p{color:var(--ink)}
 .stage__hold{position:sticky;top:96px;align-self:start}
 .window{background:var(--surface);border-radius:14px;padding:clamp(20px,2.4vw,32px);display:grid;gap:22px}
