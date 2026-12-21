@@ -6,10 +6,11 @@ import Header from '@/components/site/Header';
 import Breadcrumbs from '@/components/site/Breadcrumbs';
 import JsonLd from '@/components/site/JsonLd';
 import { Contact } from '@/components/site/About';
-import { featured } from '@/content/site';
+import { featured, profile } from '@/content/site';
 import { getService } from '@/content/services';
 import { projectServices } from '@/content/work';
-import { caseStudies } from '@/content/caseStudies';
+import { caseCtas, caseStudies } from '@/content/caseStudies';
+import TrackedLink from '@/components/site/TrackedLink';
 import { breadcrumbNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -55,6 +56,7 @@ export default async function CaseStudy({ params }: Props) {
   ];
   const services = (projectServices[p.slug] ?? []).map(getService).filter(Boolean);
   const story = caseStudies[p.slug] ?? [];
+  const cta = caseCtas[p.slug];
   const others = featured.filter((o) => o.slug !== p.slug).slice(0, 3);
 
   const data = graph(
@@ -144,6 +146,37 @@ export default async function CaseStudy({ params }: Props) {
                     ))}
                   </div>
                 ))}
+              </div>
+            </section>
+          )}
+          {cta && (
+            <section className="wrap pt-12">
+              <div className="max-w-3xl rounded-2xl border border-line bg-white p-8 md:p-10">
+                <h2 className="text-2xl font-semibold tracking-tight text-ink">{cta.heading}</h2>
+                <p className="mt-4 text-lg leading-relaxed text-ink">{cta.text}</p>
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <TrackedLink
+                    method="whatsapp"
+                    href={`${profile.whatsapp.split('?')[0]}?text=${encodeURIComponent(cta.whatsappText)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-dark"
+                  >
+                    Message me on WhatsApp
+                  </TrackedLink>
+                  <Link href="#contact" className="btn btn-light">
+                    Send a project brief
+                  </Link>
+                </div>
+                {cta.guide && (
+                  <p className="mt-5 text-[15px] text-muted">
+                    Planning a budget? Read{' '}
+                    <Link href={cta.guide.href} className="underline underline-offset-4 hover:text-ink">
+                      {cta.guide.label}
+                    </Link>
+                    .
+                  </p>
+                )}
               </div>
             </section>
           )}
