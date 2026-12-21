@@ -54,6 +54,7 @@
 - Client websites: [Top Edge MediaWorks](https://www.topedgemediaworks.in), [Dalpat Provisions](https://www.dalpatprovisions.com), [The Soirée Station](https://imshn.github.io/tss/), [Pace Branding](https://www.pacebranding.in)
 
 ## Guides
+- [Website maintenance cost in India (2026): monthly and yearly prices](https://imshn.vercel.app/blog/website-maintenance-cost-in-india)
 - [Ecommerce website cost in India (2026): build, platform and yearly costs](https://imshn.vercel.app/blog/ecommerce-website-cost-in-india)
 - [Website development cost in Dubai (2026): prices in AED](https://imshn.vercel.app/blog/website-development-cost-in-dubai)
 - [n8n vs Zapier vs Make (2026): pricing, limits and which to choose](https://imshn.vercel.app/blog/n8n-vs-zapier-vs-make)
