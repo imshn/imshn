@@ -10,7 +10,7 @@ import { getService } from '@/content/services';
 import { profile } from '@/content/site';
 import { breadcrumbNode, faqNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
-const calculatorPosts = ['website-cost-in-india', 'app-development-cost-in-india', 'shopify-pricing-india', 'how-much-does-an-mvp-cost', 'wordpress-vs-shopify-india', 'shopify-store-setup-india'];
+const calculatorPosts = ['website-cost-in-india', 'app-development-cost-in-india', 'shopify-pricing-india', 'how-much-does-an-mvp-cost', 'wordpress-vs-shopify-india', 'shopify-store-setup-india', 'ecommerce-website-cost-in-india'];
 
 type Props = { params: Promise<{ slug: string }> };
 
