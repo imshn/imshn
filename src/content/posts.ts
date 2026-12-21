@@ -21,6 +21,178 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'website-maintenance-cost-in-india',
+    title: 'Website maintenance cost in India (2026): monthly and yearly prices',
+    metaTitle: 'Website Maintenance Cost in India (2026): Monthly and Yearly Prices',
+    description:
+      'What website maintenance costs in India in 2026, by type of site: monthly and yearly prices in rupees, what a plan should include, freelancer vs agency, Shopify vs WordPress upkeep, and US prices for comparison.',
+    published: '2026-12-21',
+    updated: '2026-12-21',
+    answer:
+      'Website maintenance in India costs about ₹300 to ₹2,500 a month for a simple static site, ₹2,500 to ₹8,000 a month for a small WordPress business site, ₹8,000 to ₹20,000 for a larger business site and ₹15,000 to ₹50,000 for an online store, according to Aarav Infotech\'s December 2026 guide. On top of that you pay about ₹500 to ₹1,500 a year for the domain and ₹2,000 to ₹5,000 a year for shared hosting, according to Hostinger India.',
+    blocks: [
+      {
+        h2: 'How much does website maintenance cost in India?',
+        paras: ['Aarav Infotech\'s maintenance cost guide, updated on 12 December 2026, breaks the market price down by type of site:'],
+        table: {
+          caption: 'Website maintenance cost in India by type of site, 2026 (source: Aarav Infotech, updated December 2026)',
+          head: ['Type of site', 'Per month', 'Per year', 'What it usually covers'],
+          rows: [
+            ['Static or brochure site, no CMS', '₹300 to ₹2,500', '₹3,600 to ₹30,000', 'Hosting renewal, uptime monitoring, occasional checks'],
+            ['Small business site on WordPress', '₹2,500 to ₹8,000', '₹30,000 to ₹96,000', 'Core and plugin updates, backups, basic security, small content edits'],
+            ['Larger business site', '₹8,000 to ₹20,000', '₹96,000 to ₹2,40,000', 'The above plus speed monitoring, faster replies, more content hours'],
+            ['Online store', '₹15,000 to ₹50,000', '₹1,80,000 to ₹6,00,000', 'Payment and checkout testing, frequent backups, tighter security'],
+            ['Enterprise or multi-site', '₹50,000 to ₹1,20,000 or more', '₹6,00,000 to ₹14,40,000 or more', 'Agreed response times, integrations, optional 24/7 cover'],
+          ],
+        },
+        after: [
+          'Other published ranges land in the same place. A developer guide on DEV Community puts basic care at ₹2,000 to ₹5,000 a month, standard maintenance at ₹5,000 to ₹15,000 and premium or store care at ₹15,000 to ₹40,000 or more, with pay-as-you-go support at ₹800 to ₹2,500 an hour.',
+        ],
+      },
+      {
+        h2: 'The fixed yearly costs every site has',
+        paras: [
+          'Whoever maintains your site, a few bills come every year. These are Hostinger India\'s 2026 ranges, before GST:',
+        ],
+        table: {
+          caption: 'Yearly running costs of a website in India, before GST (source: Hostinger India, updated February 2026)',
+          head: ['Item', 'Cost per year'],
+          rows: [
+            ['Domain renewal (.com, .in or .net)', '₹500 to ₹1,500'],
+            ['Shared hosting', '₹2,000 to ₹5,000'],
+            ['Managed WordPress hosting', '₹3,000 to ₹8,000'],
+            ['Cloud or VPS hosting', '₹6,000 to ₹20,000'],
+            ['SSL certificate', 'Free with most hosts, or ₹800 to ₹15,000 for a paid one'],
+            ['Premium plugins, 2 to 4 for a small business', '₹3,000 to ₹15,000'],
+            ['Backup and security tools', '₹1,000 to ₹6,000'],
+          ],
+        },
+        after: [
+          'A Shopify store replaces hosting, SSL and most security work with one plan: ₹1,499 a month for Basic billed yearly, or ₹1,994 billed monthly, according to Shopify India in December 2026.',
+        ],
+      },
+      {
+        h2: 'What a maintenance plan should include',
+        list: [
+          'Updates: the CMS, theme and plugins kept current, tested before they go live.',
+          'Backups: automatic, stored off the server, with a restore you have actually tried.',
+          'Security: a firewall or malware scan, and fixes when a plugin you use has a known hole.',
+          'Uptime monitoring: an alert the moment the site goes down, not a customer telling you.',
+          'Speed checks: pages that stay fast on mobile as content grows.',
+          'Small changes: a set number of text, image or price edits each month.',
+          'A short monthly report of what was done.',
+        ],
+        after: [
+          'Before you sign, ask how many edits a month are included, how fast they reply to an outage, how long backups are kept, and who owns the hosting and domain logins. The answers explain most of the gap between a ₹2,000 plan and a ₹20,000 one.',
+        ],
+      },
+      {
+        h2: 'Why WordPress sites need the most upkeep',
+        paras: [
+          'Patchstack counted 11,334 new security holes in the WordPress ecosystem in 2025, 42% more than in 2024. 91% were in plugins and 9% in themes, and 46% had no fix from the developer by the time they were made public. For heavily exploited holes, the median time from disclosure to the first attack was 5 hours.',
+          'That is why a WordPress site with many plugins costs more to look after than a hand-coded site or a Shopify store, where the platform patches its own code. Fewer plugins means fewer updates to test and fewer ways in.',
+        ],
+      },
+      {
+        h2: 'Freelancer, agency or doing it yourself',
+        table: {
+          caption: 'Who maintains your site, and what it costs in India (sources: Aarav Infotech, Hostinger India)',
+          head: ['Option', 'Typical cost', 'Suits'],
+          rows: [
+            ['Do it yourself', 'About ₹3,000 to ₹5,000 a year for domain and hosting only', 'A simple site you rarely change, if you are happy to run updates'],
+            ['Freelancer', 'About ₹5,000 to ₹10,000 a month', 'Small businesses that want one person who knows the site'],
+            ['Agency', 'About ₹15,000 to ₹20,000 a month for comparable work', 'Larger sites that need cover from a team and set response times'],
+          ],
+        },
+        after: [
+          'Hourly support at ₹800 to ₹2,500 an hour can be cheaper than a retainer if your site changes only a few times a year.',
+        ],
+      },
+      {
+        h2: 'A worked example: a small business site\'s yearly cost',
+        paras: ['Here is what a 5 to 10 page business site would cost to keep running for a year, by my calculation from the ranges above, before GST:'],
+        table: {
+          caption: 'Yearly upkeep of a small business website in India, my calculation from the sources on this page',
+          head: ['Item', 'Low', 'High'],
+          rows: [
+            ['Domain', '₹500', '₹1,500'],
+            ['Shared hosting', '₹2,000', '₹5,000'],
+            ['Maintenance plan (₹2,500 to ₹8,000 a month)', '₹30,000', '₹96,000'],
+            ['Total for the year', '₹32,500', '₹1,02,500'],
+          ],
+        },
+        after: [
+          'If the site rarely changes, swapping the plan for a few hours of pay-as-you-go support can bring the total under ₹15,000 a year.',
+        ],
+      },
+      {
+        h2: 'Website maintenance cost in the US, for comparison',
+        paras: [
+          'WebFX, a US agency, puts monthly maintenance at $35 to $100 for a small business website, $125 to $500 for a growing business site, $300 to $2,500 for a web application and $1,500 to $2,500 for an online store. Its own rate for support work is $150 an hour.',
+          'That gap is why many US, UK and Gulf businesses have their sites built and maintained by developers in India.',
+        ],
+        links: [{ label: 'Hire a developer in India', href: '/services/hire-developer-in-india' }],
+      },
+      {
+        h2: 'How to keep maintenance costs down',
+        list: [
+          'Use as few plugins as you can, and remove the ones you no longer use.',
+          'Choose a platform that patches itself, such as Shopify, or a hand-coded site, if you will not change it often.',
+          'Pay yearly for hosting and plans, which is usually cheaper than monthly.',
+          'Keep the domain, hosting and code in your own name, so you can switch who maintains it.',
+          'Fix speed and security when the site is built, not after it breaks.',
+        ],
+      },
+      {
+        h2: 'How I handle maintenance',
+        paras: [
+          'I build business websites from ₹10,000 in India or $500 abroad, and Shopify stores from ₹20,000 or $800, hand-coded or on Shopify so there is little to patch. Every Shopify store comes with 30 days of support after launch. After that, I quote ongoing care on a short call, based on how often your site changes.',
+        ],
+        links: [
+          { label: 'Business websites', href: '/services/business-websites' },
+          { label: 'Shopify store development', href: '/services/shopify-development' },
+          { label: 'Website cost in India', href: '/blog/website-cost-in-india' },
+          { label: 'Free website and app cost calculator', href: '/tools/website-cost-calculator' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the average website maintenance cost in India?',
+        a: 'Most small and mid-size business sites pay about ₹2,500 to ₹20,000 a month, according to Aarav Infotech\'s December 2026 guide. A simple static site can cost as little as ₹300 a month, and an online store usually starts around ₹15,000.',
+      },
+      {
+        q: 'What is the yearly website maintenance cost in India?',
+        a: 'About ₹30,000 to ₹96,000 a year for a small WordPress business site and ₹1,80,000 to ₹6,00,000 for an online store, plus ₹500 to ₹1,500 for the domain and ₹2,000 to ₹5,000 for shared hosting.',
+      },
+      {
+        q: 'Is website maintenance a one-time or recurring cost?',
+        a: 'Recurring. Domain, hosting and plugin licences renew every year, and updates, backups and security checks need doing every month. Some providers bill it yearly as an AMC, usually with a small discount.',
+      },
+      {
+        q: 'Is maintenance included in the price of building a website?',
+        a: 'Usually only for a short period after launch. My Shopify stores include 30 days of support, and many developers include a similar window. After that, maintenance is a separate monthly or yearly plan.',
+      },
+      {
+        q: 'Do I need paid maintenance for a small website?',
+        a: 'Not always. A hand-coded site that rarely changes needs little more than domain and hosting renewals and an occasional check. A WordPress site with plugins, or an online store taking payments, does need regular updates and backups.',
+      },
+      {
+        q: 'How much does website maintenance cost per hour in India?',
+        a: 'About ₹800 to ₹2,500 an hour for pay-as-you-go support, according to a 2026 developer guide on DEV Community.',
+      },
+    ],
+    service: 'business-websites',
+    sources: [
+      { name: 'Aarav Infotech: website maintenance cost in India (updated 12 December 2026)', url: 'https://www.aaravinfotech.com/blog/website-maintenance-cost-in-india-2026-what-you-should-actually-be-paying' },
+      { name: 'DEV Community: website maintenance and AMC cost in India, 2026', url: 'https://dev.to/buildbyravirai/website-maintenance-amc-cost-in-india-2026-what-you-actually-pay-for-1o56' },
+      { name: 'Hostinger India: How much does a website cost in India (updated February 2026)', url: 'https://www.hostinger.com/in/tutorials/website-cost/' },
+      { name: 'Shopify India: pricing (checked December 2026)', url: 'https://www.shopify.com/in/pricing' },
+      { name: 'Patchstack: State of WordPress Security in 2026', url: 'https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/' },
+      { name: 'WebFX: website maintenance pricing (updated December 2025)', url: 'https://www.webfx.com/web-development/pricing/website-maintenance' },
+    ],
+  },
+  {
     slug: 'ecommerce-website-cost-in-india',
     title: 'Ecommerce website cost in India (2026): build, platform and yearly costs',
     metaTitle: 'Ecommerce Website Cost in India (2026): Real Prices in Rupees',
