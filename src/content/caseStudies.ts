@@ -283,3 +283,22 @@ export const caseStudies: Record<string, CaseSection[]> = {
     },
   ],
 };
+
+
+/** A short call to action shown mid-page, right after the write-up, for the readers a case study is aimed at. */
+export type CaseCta = {
+  heading: string;
+  text: string;
+  /** Pre-filled WhatsApp message, so the visitor only has to press send. */
+  whatsappText: string;
+  guide?: { href: string; label: string };
+};
+
+export const caseCtas: Record<string, CaseCta> = {
+  dahlune: {
+    heading: 'Run a jewellery store?',
+    text: 'I build jewellery websites like this for real stores: your pieces, your gold prices, WhatsApp enquiries and viewing bookings, in English and Arabic. Send me your current site or Instagram and I will tell you what I would change, free.',
+    whatsappText: "Hi Shahnawaz, I saw Dahlune and I'd like a website for my jewellery store.",
+    guide: { href: '/blog/website-development-cost-in-dubai', label: 'What a website costs in Dubai (2026)' },
+  },
+};
