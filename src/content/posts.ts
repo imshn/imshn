@@ -21,6 +21,258 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'ecommerce-website-cost-in-india',
+    title: 'Ecommerce website cost in India (2026): build, platform and yearly costs',
+    metaTitle: 'Ecommerce Website Cost in India (2026): Real Prices in Rupees',
+    description:
+      'What an ecommerce website costs in India in 2026: build prices by type of store, Shopify and WooCommerce running costs, payment gateway and shipping fees, all in rupees.',
+    published: '2026-12-21',
+    updated: '2026-12-21',
+    answer:
+      'An online store built on a template or store builder costs about ₹15,000 to ₹50,000 in India, a custom-designed store with integrations ₹1,00,000 to ₹5,00,000, and a fully custom platform ₹10,00,000 or more, before GST, according to Hostinger India. Running a small store then costs about ₹1,000 to ₹10,000 a month, plus about 2% of every online payment.',
+    blocks: [
+      {
+        h2: 'How much does an ecommerce website cost in India?',
+        paras: ['Hostinger India\'s ecommerce cost guide, updated in March 2026, puts the build cost in three bands, before GST:'],
+        table: {
+          caption: 'Ecommerce website build cost in India, 2026, before GST (source: Hostinger India)',
+          head: ['Type of store', 'What it means', 'Build cost'],
+          rows: [
+            ['Basic', 'A template or store builder, set up and filled with products', '₹15,000 to ₹50,000'],
+            ['Mid-level', 'Custom design plus integrations such as shipping, CRM or accounting', '₹1,00,000 to ₹5,00,000'],
+            ['Enterprise', 'A fully custom platform', '₹10,00,000 or more'],
+          ],
+        },
+        after: [
+          'The same guide puts monthly running costs at ₹1,000 to ₹10,000 for a small or medium store on an all-in-one builder, and ₹20,000 to ₹1,00,000 or more for a large store on custom infrastructure.',
+        ],
+      },
+      {
+        h2: 'Platform costs: Shopify or WooCommerce',
+        paras: [
+          'Most Indian stores start on one of two platforms. Shopify is a hosted platform with a monthly plan. WooCommerce is a free WordPress plugin, so you pay for hosting, a theme and plugins instead.',
+        ],
+        table: {
+          caption: 'Store platform costs in India, checked December 2026 (sources: Shopify India, Hostinger India)',
+          head: ['Cost', 'Shopify', 'WooCommerce'],
+          rows: [
+            ['Platform', 'Basic ₹1,499, Grow ₹5,599 or Advanced ₹22,680 a month, billed yearly', 'Free plugin'],
+            ['Paying monthly instead', 'Basic ₹1,994, Grow ₹7,447, Advanced ₹30,164 a month', 'Not applicable'],
+            ['Hosting', 'Included', '₹69 to ₹799 a month for shared web hosting'],
+            ['Theme', 'Free, or up to ₹25,000 once for a paid ready-made theme', '₹4,000 to ₹16,000 for a premium theme'],
+            ['Extra features', 'Apps at ₹800 to ₹8,000 a month or more', 'Plugins at ₹3,000 to ₹16,000'],
+            ['Extra fee if you use Razorpay or another gateway', '2% on Basic, 1% on Grow, 0.6% on Advanced', 'None'],
+          ],
+        },
+        after: [
+          'Shopify currently offers a 3-day free trial, then ₹20 a month for the first 3 months on most plans. For a fuller comparison, read my WordPress vs Shopify guide.',
+        ],
+        links: [{ label: 'WordPress vs Shopify for Indian stores', href: '/blog/wordpress-vs-shopify-india' }],
+      },
+      {
+        h2: 'Fees on every order',
+        list: [
+          'Payment gateway: Razorpay\'s standard plan charges 2% plus 18% GST on that fee for domestic cards, UPI, netbanking and wallets, and 3% for international cards, Amex and Diners, with no setup or yearly fee, according to Razorpay in December 2026.',
+          'Shopify\'s own fee: on top of the gateway fee, Shopify adds 2% on the Basic plan when you use Razorpay or another third-party gateway. Hostinger works out that on an ₹8,000 order this comes to ₹320 in fees on Shopify Basic with Razorpay, against ₹160 on WooCommerce with Razorpay.',
+          'Shipping: Shiprocket lists an average cost of ₹45 a shipment on its free Lite plan (up to 5 orders a month), ₹41 on Business at ₹199 a month and ₹39 on Advanced at ₹499 a month.',
+        ],
+      },
+      {
+        h2: 'A worked example: a small Shopify store\'s first year',
+        paras: [
+          'Here is what a small brand with up to 50 products would pay in its first year, by my calculation from the prices above, before GST and before payment and shipping fees:',
+        ],
+        table: {
+          caption: 'First-year cost of a small Shopify store in India, my calculation from prices checked December 2026',
+          head: ['Item', 'Cost'],
+          rows: [
+            ['Shopify Basic, billed yearly', '₹17,988'],
+            ['Domain (.in or .com)', '₹600 to ₹1,200'],
+            ['Custom storefront and setup by a freelancer (my starting price)', 'From ₹20,000'],
+            ['Paid apps', '₹0 if the free ones cover you'],
+            ['Total for the first year', 'About ₹38,600 or more'],
+          ],
+        },
+        after: [
+          'From the second year, the build cost drops away and you pay mainly the plan, the domain and the fees on each order.',
+        ],
+      },
+      {
+        h2: 'What makes an online store cost more',
+        list: [
+          'A custom design instead of a ready-made theme.',
+          'A large catalogue, product variants or bulk uploads.',
+          'Integrations with shipping, accounting, ERP or WhatsApp.',
+          'Features such as subscriptions, B2B pricing, multiple languages or a store app.',
+          'Paid apps that each add a monthly bill.',
+          'Changes after the design is approved, which is why a written scope matters.',
+        ],
+      },
+      {
+        h2: 'How to keep the cost down',
+        list: [
+          'Start on Shopify Basic or WooCommerce and move up only when sales justify it.',
+          'Use free apps and plugins first, and pay for one only when it solves a real problem.',
+          'Ask for a fixed price with a written list of pages, features and integrations.',
+          'Keep the domain, the store and the code in your own name from day one.',
+          'Work out your fee per order before choosing a payment gateway and plan, because small percentages add up as sales grow.',
+        ],
+      },
+      {
+        h2: 'What I charge for an online store',
+        paras: [
+          'I build Shopify stores for brands selling online. A store starts from ₹20,000 in India: a custom-coded storefront, up to 50 products, payments, shipping, SEO basics, training and 30 days of support, live in 2 to 3 weeks on a fixed price. You pay for the Shopify plan, domain and ads directly, so nothing is marked up.',
+        ],
+        links: [
+          { label: 'Shopify store development', href: '/services/shopify-development' },
+          { label: 'Website cost in India', href: '/blog/website-cost-in-india' },
+          { label: 'Free website and app cost calculator', href: '/tools/website-cost-calculator' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does it cost to build an ecommerce website in India?',
+        a: 'About ₹15,000 to ₹50,000 for a store on a template or builder, ₹1,00,000 to ₹5,00,000 for a custom-designed store with integrations, and ₹10,00,000 or more for a fully custom platform, before GST, according to Hostinger India\'s 2026 guide.',
+      },
+      {
+        q: 'Is Shopify or WooCommerce cheaper in India?',
+        a: 'WooCommerce has no platform fee, so it can cost less once sales grow, but you pay for hosting, a theme, plugins and upkeep. Shopify Basic costs ₹1,499 a month billed yearly and handles hosting, security and checkout for you, which usually makes it cheaper to run for a new store.',
+      },
+      {
+        q: 'What are the monthly costs of an online store in India?',
+        a: 'About ₹1,000 to ₹10,000 a month for a small or medium store on an all-in-one builder, according to Hostinger India, plus about 2% of each online payment and your shipping costs.',
+      },
+      {
+        q: 'How much does Razorpay charge per order?',
+        a: 'On its standard plan, 2% of each domestic card, UPI, netbanking or wallet payment plus 18% GST on that fee, and 3% for international cards, Amex and Diners, according to Razorpay in December 2026.',
+      },
+    ],
+    service: 'shopify-development',
+    sources: [
+      { name: 'Hostinger India: How much does an ecommerce website cost (updated March 2026)', url: 'https://www.hostinger.com/in/tutorials/ecommerce-website-cost/' },
+      { name: 'Shopify India: pricing (checked December 2026)', url: 'https://www.shopify.com/in/pricing' },
+      { name: 'Razorpay: payment gateway pricing and fees explained (updated December 2026)', url: 'https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained/' },
+      { name: 'Shiprocket: pricing plans (checked December 2026)', url: 'https://www.shiprocket.in/pricing/' },
+    ],
+  },
+  {
+    slug: 'website-development-cost-in-dubai',
+    title: 'Website development cost in Dubai (2026): prices in AED',
+    metaTitle: 'Website Development Cost in Dubai (2026): Real Prices in AED',
+    description:
+      'What website development costs in Dubai and the UAE in 2026: published agency prices in AED for business sites, online stores and web apps, plus domain, hosting, card fees and VAT.',
+    published: '2026-12-21',
+    updated: '2026-12-21',
+    answer:
+      'Dubai agencies publish prices of AED 2,900 to AED 17,000 for a basic business website, AED 5,900 to AED 120,000 or more for an online store, and AED 24,500 to AED 275,000 or more for a custom web app. After launch, budget about AED 125 a year for a .ae domain, hosting from AED 18.75 a month, card fees of about 2.9% plus AED 1 per payment, and 5% VAT.',
+    blocks: [
+      {
+        h2: 'How much does website development cost in Dubai?',
+        paras: [
+          'Three Dubai web agencies publish their price ranges for 2026. They count different work in each band, so the figures overlap but are not identical:',
+        ],
+        table: {
+          caption: 'Website development prices in Dubai in AED, as published by each agency in 2026',
+          head: ['Type of website', 'Cubix (Apr 2026)', 'Element8 (Jul 2026)', 'Codingclave (Oct 2026)'],
+          rows: [
+            ['Basic business website', 'AED 3,000 to 15,000', 'AED 3,500 to 8,000', 'AED 2,900 to 17,000'],
+            ['Corporate or mid-size website', 'AED 15,000 to 40,000', 'AED 12,000 to 55,000', 'Not listed'],
+            ['Online store', 'AED 30,000 to 120,000+', 'AED 15,000 to 110,000+', 'AED 5,900 to 49,000'],
+            ['Custom web app or portal', 'AED 30,000 to 150,000+', 'AED 50,000 to 275,000+', 'AED 24,500 to 245,000'],
+          ],
+        },
+        after: [
+          'Cubix also lists developer rates of AED 90 to AED 130 an hour in Dubai. Codingclave states that its prices exclude VAT; the other two guides do not say.',
+        ],
+      },
+      {
+        h2: 'Running costs after launch',
+        table: {
+          caption: 'Yearly and per-order website costs in the UAE, checked December 2026, before VAT',
+          head: ['Cost', 'Typical amount', 'Source'],
+          rows: [
+            ['.ae domain', 'AED 125 the first year, then AED 145 a year', 'AEServer'],
+            ['.com domain', 'AED 55 the first year, then AED 69 a year', 'AEServer'],
+            ['Web hosting', 'From AED 18.75 a month on 12-month billing', 'AEServer'],
+            ['Shopify plan', 'Basic $24, Grow $69 or Advanced $299 a month, billed yearly', 'Shopify UAE'],
+            ['Card fees, Shopify Payments', '2.9% plus AED 1 per payment on Basic', 'Shopify UAE'],
+            ['Card fees, Stripe', '2.9% plus AED 1 for UAE cards, plus 1% for international cards', 'Stripe UAE'],
+            ['Care plan or support', 'AED 600 to AED 1,800 a month for one agency\'s care plan', 'Codingclave'],
+          ],
+        },
+        after: [
+          'Shopify lists its UAE plans in US dollars. Stripe adds a further 1% when a currency conversion is needed.',
+        ],
+      },
+      {
+        h2: 'VAT on website work in the UAE',
+        paras: [
+          'UAE VAT is 5%, in force since 1 January 2018, and a UAE business must register for it once its taxable supplies and imports pass AED 375,000 a year. Many published website prices do not say whether VAT is included, so ask for it to be shown as a separate line in any quote.',
+        ],
+      },
+      {
+        h2: 'Agency, freelancer or remote developer',
+        list: [
+          'A Dubai agency suits a larger brand project, where design, copywriting, photography and ads are handled by one team, and you want to meet in person.',
+          'A freelancer costs less and you deal directly with the person building the site, but check their past work and get a written scope.',
+          'A remote developer in India works in a time zone only 1.5 hours ahead of the UAE, so working days overlap almost fully, usually at a lower price than a local agency.',
+        ],
+      },
+      {
+        h2: 'What makes a Dubai website cost more',
+        list: [
+          'Arabic and English versions, with a right-to-left layout for Arabic.',
+          'An online store with a large catalogue, variants or gold and jewellery prices that change by the day.',
+          'Payment gateway, booking, CRM or WhatsApp integrations.',
+          'Custom design and animation instead of a ready-made theme.',
+          'Ongoing content updates, security updates and support after launch.',
+        ],
+      },
+      {
+        h2: 'What I charge clients in the UAE',
+        paras: [
+          'I build business websites, Shopify stores and web apps for clients in the UAE, working remotely from India. Websites start from $500, Shopify stores from $800 and web apps from $1,000, which is about AED 1,840, AED 2,940 and AED 3,670 at the fixed rate of AED 3.6725 to the dollar. Every project gets a fixed price after a short call.',
+          'For jewellers, Dahlune is a concept jewellery store I designed and built to show how a jeweller\'s site can price gold at the day\'s rate in AED, switch to Arabic and take WhatsApp enquiries. The brand and products are invented, and the site says so.',
+        ],
+        links: [
+          { label: 'Business websites', href: '/services/business-websites' },
+          { label: 'Shopify store development', href: '/services/shopify-development' },
+          { label: 'Dahlune, a concept jewellery store', href: '/work/dahlune' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does a website cost in Dubai?',
+        a: 'Dubai agencies publish AED 2,900 to AED 17,000 for a basic business website and AED 12,000 to AED 55,000 for a corporate site in 2026, according to Cubix, Element8 and Codingclave. Domain, hosting and VAT come on top.',
+      },
+      {
+        q: 'How much does an ecommerce website cost in Dubai?',
+        a: 'Published agency prices run from AED 5,900 to AED 120,000 or more, depending on the agency, the catalogue and the integrations. Card fees of about 2.9% plus AED 1 per payment come on top.',
+      },
+      {
+        q: 'How much is a .ae domain?',
+        a: 'AEServer, a UAE registrar, lists a .ae domain at AED 125 for the first year and AED 145 a year after that, excluding 5% VAT, in December 2026.',
+      },
+      {
+        q: 'Do website prices in Dubai include VAT?',
+        a: 'Not always. UAE VAT is 5%, and several published price guides do not say whether it is included, so ask for VAT as a separate line in your quote.',
+      },
+    ],
+    service: 'business-websites',
+    sources: [
+      { name: 'Cubix: web development cost in Dubai (April 2026)', url: 'https://www.cubix.co/ae/blog/web-development-cost-in-dubai/' },
+      { name: 'Element8: website development cost in Dubai (updated July 2026)', url: 'https://www.element8.ae/blogs/website-development-cost-dubai' },
+      { name: 'Codingclave: website development cost in Dubai (updated October 2026)', url: 'https://codingclave.com/uae/cost/website-development-cost-in-dubai' },
+      { name: 'AEServer: domain and hosting prices (checked December 2026)', url: 'https://aeserver.com/' },
+      { name: 'Shopify UAE: pricing (checked December 2026)', url: 'https://www.shopify.com/ae-ar/pricing' },
+      { name: 'Stripe UAE: payments pricing (checked December 2026)', url: 'https://stripe.com/en-ae/payments/pricing' },
+      { name: 'UAE Government portal: Value Added Tax', url: 'https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat' },
+      { name: 'The National: the dirham peg to the US dollar (November 2024)', url: 'https://www.thenationalnews.com/lifestyle/2024/11/22/uae-dirham-dollar-peg/' },
+    ],
+  },
+  {
     slug: 'n8n-vs-zapier-vs-make',
     title: 'n8n vs Zapier vs Make (2026): pricing, limits and which to choose',
     metaTitle: 'n8n vs Zapier vs Make (2026): Pricing, Limits, Which to Choose',
@@ -536,6 +788,7 @@ export const posts: Post[] = [
         paras: [
           'It costs about ₹10,000 to ₹40,000 to make a small website in India with a freelancer, and ₹50,000 to ₹1,50,000 for a business site of 5 to 15 pages from an agency, before GST, according to Hostinger India. On top of that you pay a few thousand rupees a year for the domain, hosting and upkeep. The tables below break this down by type of site.',
         ],
+        links: [{ label: 'Ecommerce website cost in India: the full breakdown for online stores', href: '/blog/ecommerce-website-cost-in-india' }],
       },
       {
         h2: 'Website cost in India by type of site',
