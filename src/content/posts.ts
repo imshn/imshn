@@ -2,7 +2,7 @@
 // and links to the service it relates to. Only general, checkable facts and first-hand experience.
 
 export type Table = { caption: string; head: string[]; rows: string[][] };
-export type Block = { h2: string; paras?: string[]; list?: string[]; table?: Table; after?: string[] };
+export type Block = { h2: string; paras?: string[]; list?: string[]; table?: Table; after?: string[]; links?: { label: string; href: string }[] };
 
 export type Post = {
   slug: string;
@@ -27,7 +27,7 @@ export const posts: Post[] = [
     description:
       'n8n, Zapier and Make compared: entry prices, what each one counts as usage, free plans, self-hosting, and which fits a small business or an agency.',
     published: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-21',
     answer:
       'Zapier is the easiest to start with but counts every action step, so costs grow fastest. Make is cheaper per step and has a visual builder. n8n counts a whole workflow run as one execution and can be self-hosted for free, so it is usually cheapest for busy, multi-step workflows if someone can look after it.',
     blocks: [
@@ -55,6 +55,14 @@ export const posts: Post[] = [
         ],
         after: [
           'Take a workflow with a trigger and four actions that runs 1,000 times a month. By my calculation that is about 4,000 Zapier tasks, about 5,000 Make credits, and 1,000 n8n executions. The same work can fit n8n\'s Starter plan while needing a much higher Zapier tier.',
+        ],
+      },
+      {
+        h2: 'n8n vs Make',
+        paras: [
+          'Make and n8n are the closest pair: both build multi-step workflows with branches on a visual canvas. The real differences are how they count usage and where they run.',
+          'Make charges credits as each module in a scenario runs, and its Core plan is $12 a month billed yearly for 10,000 credits. n8n counts one execution for each whole workflow run, its Starter plan is €20 a month billed yearly for 2,500 executions, and its Community edition can be self-hosted for free. Both prices are from their pricing pages on 16 December 2026.',
+          'For short scenarios with a few steps, Make is usually the cheaper and quicker choice. For long workflows with many steps, AI steps and custom code, or data that must stay on your own server, n8n usually costs less and gives more control.',
         ],
       },
       {
@@ -519,10 +527,16 @@ export const posts: Post[] = [
     description:
       'What a website costs in India in 2026: freelancer and agency prices by type of site, plus domain, hosting and maintenance costs every year.',
     published: '2026-12-16',
-    updated: '2026-12-16',
+    updated: '2026-12-21',
     answer:
       'In India, a freelancer typically charges ₹10,000 to ₹40,000 for a small static website and ₹40,000 to ₹1,50,000 for a dynamic business site, while agencies charge ₹50,000 to ₹1,50,000 for a business site and ₹1,50,000 to ₹4,00,000 or more for an online store, according to Hostinger India\'s 2026 guide. Domain, hosting and upkeep add a few thousand rupees a year.',
     blocks: [
+      {
+        h2: 'How much does it cost to make a website in India?',
+        paras: [
+          'It costs about ₹10,000 to ₹40,000 to make a small website in India with a freelancer, and ₹50,000 to ₹1,50,000 for a business site of 5 to 15 pages from an agency, before GST, according to Hostinger India. On top of that you pay a few thousand rupees a year for the domain, hosting and upkeep. The tables below break this down by type of site.',
+        ],
+      },
       {
         h2: 'Website cost in India by type of site',
         paras: ['Hostinger India\'s pricing guide, updated in February 2026, gives these ranges before GST:'],

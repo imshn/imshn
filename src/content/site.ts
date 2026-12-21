@@ -230,7 +230,7 @@ export const clientSites = [
 
 export const services = [
   {
-    title: 'Web apps and SaaS',
+    title: 'MVP development services',
     slug: 'mvp-development',
     body: 'Dashboards, customer portals and full SaaS products, from the first working version to the features that come after launch.',
     points: ['Next.js, React, Vue.js, Angular', 'Node.js, Go, Rust back ends', 'Auth, payments, admin panels', 'PostgreSQL, MongoDB, Firebase'],

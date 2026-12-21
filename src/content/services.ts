@@ -166,7 +166,7 @@ const pages: ServicePage[] = [
     metaDescription:
       'Freelance Next.js and React developer with 6+ years of experience: custom web apps, dashboards, customer portals and real-time apps in TypeScript.',
     answer:
-      'I am a freelance Next.js and React developer who builds custom web applications, dashboards, customer portals and real-time apps in TypeScript, with Node.js or Python behind them.',
+      'I offer Next.js development services as a freelance Next.js and React developer: custom web applications, dashboards, customer portals and real-time apps in TypeScript, with Node.js or Python behind them.',
     intro: [
       'Most businesses reach a point where off-the-shelf tools no longer fit, and they need a web app built around how they actually work. I build those apps with Next.js and React, and the back end, database and integrations behind them.',
       'On this site you can see Sable, an end-to-end encrypted chat app with WebRTC video calls, and a crypto portfolio tracker with lot-level tax accounting. Both are full-stack apps I built end to end.',
@@ -275,6 +275,14 @@ const pages: ServicePage[] = [
         a: 'On your own server or your n8n Cloud account. The workflows, credentials and data stay in your accounts, not mine.',
       },
       {
+        q: 'Do you work as an n8n consultant?',
+        a: 'Yes. Besides building new workflows, I review existing n8n setups, plan which steps are worth automating, and fix workflows that fail or cost too much to run. I work remotely with businesses in India, the US, the UK and the Gulf.',
+      },
+      {
+        q: 'Can you automate WhatsApp?',
+        a: 'Yes. n8n has a WhatsApp Business Cloud node for the official WhatsApp Business Platform, so a workflow can send order updates, reminders and replies, and hand the chat to a person when needed. Meta charges its own fees for business messages, separate from my price.',
+      },
+      {
         q: 'Will AI send messages to my customers on its own?',
         a: 'Only if you want it to. By default an AI step drafts or sorts, and a person on your team approves anything that goes out.',
       },
@@ -312,6 +320,10 @@ const pages: ServicePage[] = [
     proof: ['Top Edge MediaWorks', 'Dalpat Provisions', 'The Soirée Station', 'Pace Branding'],
     proofNote: 'Websites I have built for businesses.',
     faqs: [
+      {
+        q: 'Which kinds of businesses do you build websites for?',
+        a: 'Mostly local and service businesses that need enquiries: dentists and clinics, salons, restaurants and cafes, jewellers, photographers and studios, agencies and B2B suppliers. Each site is built around how that business gets customers, such as bookings, menus, WhatsApp enquiries or a portfolio.',
+      },
       {
         q: 'Do you build websites for businesses in my city?',
         a: 'Yes. I work remotely with businesses across India, including Mumbai, Bengaluru, Delhi NCR, Pune and Hyderabad, and with clients in the US, UK and Gulf. Everything runs over calls, a live preview link and written updates.',
@@ -426,8 +438,8 @@ const pages: ServicePage[] = [
   {
     slug: 'hire-developer-in-india',
     name: 'Hire a developer in India',
-    h1: 'Hire a freelance full-stack developer in India',
-    metaTitle: 'Hire a Freelance Developer in India | For US, UK and Gulf Clients',
+    h1: 'Hire Indian developers: work directly with a full-stack developer in India',
+    metaTitle: 'Hire Indian Developers | Freelance Full-Stack Developer in India',
     metaDescription:
       'Hire a freelance full-stack developer in India for Next.js, SaaS, Shopify and AI work. Direct contact, fixed prices, code in your own accounts.',
     answer:
@@ -442,6 +454,8 @@ const pages: ServicePage[] = [
       { title: 'Fixed-price milestones', body: 'A written scope, milestones and a fixed price before work starts, so there are no surprise invoices.' },
       { title: 'Ownership from day one', body: 'Code in your GitHub, hosting in your account and a walkthrough video at handover.' },
       { title: 'Flexible contracts', body: 'Work directly, or through Upwork if you prefer its contracts and payment protection.' },
+      { title: 'Offshore without the agency layer', body: 'An offshore developer usually means an outsourcing firm in between. Here you hire one engineer directly, so nothing is lost in hand-offs and you pay for the work, not the overhead.' },
+      { title: 'For agencies: white-label work', body: 'Agencies in the US, UK and Gulf can hand me websites, Shopify stores and web apps to build under their own brand, with an NDA and fixed prices. See the white label page for how it works.' },
     ],
     proof: ['pitchgenie', 'makemine', 'sable'],
     proofNote: 'Work I have shipped for clients and as my own products.',

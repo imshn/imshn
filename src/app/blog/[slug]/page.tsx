@@ -180,6 +180,17 @@ export default async function PostPage({ params }: Props) {
                       {t}
                     </p>
                   ))}
+                  {b.links && b.links.length > 0 && (
+                    <ul className="mt-5 space-y-2">
+                      {b.links.map((l) => (
+                        <li key={l.href} className="text-lg leading-relaxed">
+                          <Link href={l.href} className="font-medium text-ink underline underline-offset-4">
+                            {l.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </section>
               ))}
               {p.sources && p.sources.length > 0 && (
@@ -205,7 +216,7 @@ export default async function PostPage({ params }: Props) {
                   <p className="mt-3 leading-relaxed text-paper/70">{service.answer}</p>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <Link href={`/services/${service.slug}`} className="btn bg-paper text-ink hover:bg-white">
-                      See the service
+                      See {service.name}
                     </Link>
                     <a href="#contact" className="btn btn-outline-light">
                       Get a fixed quote
