@@ -301,4 +301,10 @@ export const caseCtas: Record<string, CaseCta> = {
     whatsappText: "Hi Shahnawaz, I saw Dahlune and I'd like a website for my jewellery store.",
     guide: { href: '/blog/website-development-cost-in-dubai', label: 'What a website costs in Dubai (2026)' },
   },
+  makemine: {
+    heading: 'Selling a product online?',
+    text: 'I build Shopify stores like this one for D2C brands: a custom storefront that looks like your brand, not a stock theme, usually live in two to three weeks. Send me your current store or Instagram and I will tell you what I would change, free.',
+    whatsappText: "Hi Shahnawaz, I saw the MAKE MINE store and I'd like a Shopify store for my brand.",
+    guide: { href: '/blog/ecommerce-website-cost-in-india', label: 'What an ecommerce website costs in India (2026)' },
+  },
 };
