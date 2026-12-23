@@ -301,6 +301,12 @@ export const caseCtas: Record<string, CaseCta> = {
     whatsappText: "Hi Shahnawaz, I saw Dahlune and I'd like a website for my jewellery store.",
     guide: { href: '/blog/website-development-cost-in-dubai', label: 'What a website costs in Dubai (2026)' },
   },
+  pitchgenie: {
+    heading: 'Have a SaaS or MVP idea?',
+    text: 'I build products like this end to end for founders: sign-up, AI features, payments, teams and a real backend, with a live preview link from the first day. Send me your idea in a few lines and I will tell you what I would build first, free.',
+    whatsappText: "Hi Shahnawaz, I saw PitchGenie and I'd like to build an MVP for my idea.",
+    guide: { href: '/blog/how-much-does-an-mvp-cost', label: 'How much an MVP costs (2026)' },
+  },
   makemine: {
     heading: 'Selling a product online?',
     text: 'I build Shopify stores like this one for D2C brands: a custom storefront that looks like your brand, not a stock theme, usually live in two to three weeks. Send me your current store or Instagram and I will tell you what I would change, free.',
