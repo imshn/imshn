@@ -1,9 +1,11 @@
+import { Fragment } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Header from '@/components/site/Header';
 import Breadcrumbs from '@/components/site/Breadcrumbs';
 import FaqList from '@/components/site/FaqList';
 import JsonLd from '@/components/site/JsonLd';
+import TrackedLink from '@/components/site/TrackedLink';
 import { Contact } from '@/components/site/About';
 import { getPost, posts } from '@/content/posts';
 import { getService } from '@/content/services';
@@ -54,6 +56,8 @@ export default async function PostPage({ params }: Props) {
     { name: p.title.split(':')[0], path },
   ];
   const more = posts.filter((o) => o.slug !== p.slug);
+  /** A mid-article ask after about half the sections; mid-page CTAs convert ~3x bottom-of-page ones (First Page Sage, 2025). */
+  const midBlock = p.blocks.length >= 3 ? Math.floor(p.blocks.length / 2) - 1 : -1;
 
   const data = graph(
     {
@@ -124,8 +128,9 @@ export default async function PostPage({ params }: Props) {
                   ))}
                 </ol>
               </nav>
-              {p.blocks.map((b) => (
-                <section key={b.h2} id={anchor(b.h2)} className="mt-14 scroll-mt-24">
+              {p.blocks.map((b, i) => (
+                <Fragment key={b.h2}>
+                <section id={anchor(b.h2)} className="mt-14 scroll-mt-24">
                   <h2 className="text-2xl font-semibold tracking-tight text-ink md:text-3xl">{b.h2}</h2>
                   {b.paras?.map((t) => (
                     <p key={t} className="mt-5 text-lg leading-relaxed text-ink/85">
@@ -192,6 +197,29 @@ export default async function PostPage({ params }: Props) {
                     </ul>
                   )}
                 </section>
+                {i === midBlock && (
+                  <aside aria-label="Get a quote" className="mt-14 rounded-2xl border border-line bg-white p-6 md:p-8">
+                    <p className="text-xl font-semibold tracking-tight text-ink md:text-2xl">Want a fixed price for your project?</p>
+                    <p className="mt-3 text-lg leading-relaxed text-ink/85">
+                      Tell me in a few lines what you need and I will reply with a fixed price, free. No call needed to start.
+                    </p>
+                    <div className="mt-5 flex flex-wrap items-center gap-3">
+                      <TrackedLink
+                        method="whatsapp"
+                        href={`${profile.whatsapp.split('?')[0]}?text=${encodeURIComponent(`Hi Shahnawaz, I read your guide "${p.title.split(':')[0]}" and I'd like a price for my project.`)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-dark"
+                      >
+                        Message me on WhatsApp
+                      </TrackedLink>
+                      <Link href="#contact" className="btn btn-light">
+                        Send a project brief
+                      </Link>
+                    </div>
+                  </aside>
+                )}
+                </Fragment>
               ))}
               {p.sources && p.sources.length > 0 && (
                 <section className="mt-14" aria-labelledby="sources">
