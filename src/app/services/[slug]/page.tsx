@@ -215,6 +215,32 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
 
+        <section className="border-t border-line">
+          <div className="wrap py-14 md:py-16">
+            <div className="max-w-3xl rounded-2xl border border-line bg-white p-8 md:p-10">
+              <h2 className="text-2xl font-semibold tracking-tight text-ink">Want a fixed price for your project?</h2>
+              <p className="mt-4 text-lg leading-relaxed text-ink">
+                Send a few lines about what you need. I reply within 24 hours with questions or a written scope and a
+                fixed quote, before any work starts.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <TrackedLink
+                  method="whatsapp"
+                  href={`${profile.whatsapp.split('?')[0]}?text=${encodeURIComponent(`I saw your ${s.name} page and I'd like a fixed quote for my project`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-dark"
+                >
+                  Message me on WhatsApp
+                </TrackedLink>
+                <a href="#contact" className="btn btn-light">
+                  Send a project brief
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="border-t border-line bg-white">
           <div className="wrap py-20 md:py-28">
             <p data-reveal className="eyebrow">How I work</p>
