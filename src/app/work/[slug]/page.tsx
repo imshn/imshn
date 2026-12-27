@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: Props) {
     title: `${p.name}: ${kindOf(p.kind)} Case Study | Mohammed Shahnawaz`,
     description: p.summary,
     path: `/work/${p.slug}`,
+    image: `/work/${p.slug}/opengraph-image`,
   });
 }
 
