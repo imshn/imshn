@@ -66,8 +66,8 @@ export function Contact() {
           Tell me what you&apos;re building.
         </h2>
         <p data-reveal className="mt-6 max-w-xl text-lg leading-relaxed text-paper/70">
-          A few lines about the product, your timeline and your budget is enough. I&apos;ll come back with questions,
-          a plan and a fixed quote.
+          A few lines about the product, your timeline and your budget is enough. I&apos;ll reply within 24 hours
+          with questions, a plan and a fixed quote.
         </p>
         <div data-stagger className="mt-12 grid gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
