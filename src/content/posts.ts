@@ -21,6 +21,174 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: 'website-redesign-cost',
+    title: 'Website redesign cost (2026): US, UK and India prices compared',
+    metaTitle: 'Website Redesign Cost (2026): US, UK and India Prices Compared',
+    description:
+      'What a website redesign costs in 2026: agency, freelancer and Fiverr prices in the US, hourly rates in the US, UK and India, Indian prices in rupees, the SEO migration cost most quotes leave out, and how to keep your Google rankings.',
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    answer:
+      'A website redesign costs about $3,000 to $10,000 from a US freelancer, $5,000 to $25,000 from a boutique agency and $25,000 to $75,000 or more from a full-service agency in 2026, according to 925 Studios\' figures quoted by Mark Studios. In India, most business site redesigns cost ₹40,000 to ₹1,50,000, according to Web Eventuals, because developer rates there are under $25 an hour against $100 to $149 in the US, by Clutch\'s December 2026 data.',
+    blocks: [
+      {
+        h2: 'How much does a website redesign cost?',
+        paras: [
+          'Clutch, which collects prices from verified client reviews, puts the average web design project at $38,105, while most projects on its platform cost under $10,000. The average is pulled up by a small number of large builds, so the "under $10,000" figure is closer to what a small business actually pays.',
+          'By who does the work, published 2026 prices for a redesign look like this:',
+        ],
+        table: {
+          caption: 'Website redesign cost by who does it, 2026 (sources: Mark Studios citing 925 Studios, Clutch)',
+          head: ['Who redesigns it', 'Typical cost', 'Suits'],
+          rows: [
+            ['Fiverr gig (starting price)', '$20 to $295, median $80', 'A template swap on a tiny site; the starting price is only the smallest package'],
+            ['Freelancer', '$3,000 to $10,000', 'Small business sites of 5 to 20 pages with a clear brief'],
+            ['Boutique agency', '$5,000 to $25,000', 'Sites that need some strategy, custom templates and copy help'],
+            ['Full-service agency', '$25,000 to $75,000 or more', 'Larger sites with content strategy, new copy and full SEO migration'],
+          ],
+        },
+      },
+      {
+        h2: 'Website redesign cost by size of site',
+        paras: ['Clique Studios, a US agency, publishes its 2026 redesign prices by number of pages:'],
+        table: {
+          caption: 'Website redesign cost by site size, US agency prices (source: Clique Studios, 2026)',
+          head: ['Size of site', 'Pages', 'Typical cost'],
+          rows: [
+            ['Small business', '10 to 20', '$15,000 to $40,000'],
+            ['Mid-market', '30 to 75', '$40,000 to $100,000'],
+            ['Enterprise', '100 or more, with complex integrations', '$100,000 to $250,000 or more'],
+          ],
+        },
+        after: [
+          'Pages are a rough guide. What really moves the price is the number of different page layouts (templates), how much content has to be moved or rewritten, and what the site connects to, such as a CRM, booking system or payments.',
+        ],
+      },
+      {
+        h2: 'Hourly rates: US, UK and India',
+        paras: ['The biggest single reason two quotes differ is where the team works. Clutch lists the most common hourly rates for web design companies by country:'],
+        table: {
+          caption: 'Most common hourly rates for web design companies by country (source: Clutch pricing guide, December 2026)',
+          head: ['Country', 'Typical hourly rate'],
+          rows: [
+            ['United States', '$100 to $149'],
+            ['Canada', '$100 to $149'],
+            ['Australia', '$100 to $149'],
+            ['United Kingdom', '$50 to $99'],
+            ['Ukraine', '$25 to $49'],
+            ['India', 'Under $25'],
+          ],
+        },
+        after: [
+          'The same redesign that takes 80 hours costs about $8,000 to $12,000 at US rates and under $2,000 at Indian rates, by my calculation from these figures. That gap is why many US, UK and Gulf businesses have their sites redesigned by developers in India.',
+        ],
+        links: [{ label: 'Hire a developer in India', href: '/services/hire-developer-in-india' }],
+      },
+      {
+        h2: 'Website redesign cost in India',
+        paras: [
+          'Web Eventuals, an Indian agency, puts a redesign at ₹15,000 for 1 to 3 template pages, about ₹75,000 for a twelve-page site with a CMS, and ₹3,50,000 or more for large custom projects. Most business sites land between ₹40,000 and ₹1,50,000 (guide updated November 2026). Prices are usually quoted before 18% GST.',
+          'For comparison, building a new site in India costs about the same as redesigning one of the same size, because most of the work is design and build either way. My website cost in India guide has those ranges.',
+        ],
+        links: [{ label: 'Website cost in India (2026)', href: '/blog/website-cost-in-india' }],
+      },
+      {
+        h2: 'The cost most quotes leave out: keeping your Google traffic',
+        paras: [
+          'A redesign that changes your page addresses can lose the rankings those pages earned. 925 Studios prices SEO migration work at $2,000 to $10,000 on its own, and cheap quotes often skip it.',
+          'Google\'s own site-move guide lists what the work involves:',
+        ],
+        list: [
+          'Make a list of every old URL, including pages that get traffic or links.',
+          'Map each old URL to its new one, one to one where you can.',
+          'Set up permanent (301) redirects on the server, without chains of redirects.',
+          'Update internal links, canonical tags and the sitemap to the new addresses.',
+          'Check the new site is not blocked by noindex or robots.txt before launch.',
+          'Watch traffic and errors in Google Search Console for the weeks after launch.',
+        ],
+        after: [
+          'If your page addresses stay the same, most of this cost disappears. Ask any developer whether your URLs will change, and if they will, who writes the redirect map.',
+        ],
+      },
+      {
+        h2: 'Refresh, redesign or rebuild?',
+        table: {
+          caption: 'Three kinds of redesign and what changes in each',
+          head: ['Type', 'What changes', 'Cost level'],
+          rows: [
+            ['Refresh', 'New look on the same layout, platform and content', 'Lowest; a few days of work on a small site'],
+            ['Redesign', 'New layouts, navigation and copy, usually on the same platform', 'Middle; most small business projects'],
+            ['Rebuild', 'New design plus a new platform, with every page rebuilt and content moved', 'Highest; adds migration and testing'],
+          ],
+        },
+        after: [
+          'A refresh is enough when the site works but looks dated. A rebuild makes sense when the platform itself is the problem: slow, hard to edit, or full of plugins that need constant updates.',
+        ],
+      },
+      {
+        h2: 'What a redesign quote should include',
+        list: [
+          'The number of page templates, not only the number of pages.',
+          'Who writes or moves the content, and how many pages of it.',
+          'A redirect map and SEO migration, if any URLs change.',
+          'Mobile layouts and a page speed target.',
+          'Forms, WhatsApp or call buttons, and booking links tested end to end.',
+          'Rounds of revisions included.',
+          'Hosting, domain and code in your own name at handover.',
+          'Support after launch, and for how long.',
+        ],
+        after: ['Put two or three quotes side by side on these lines. Most of the gap between a $3,000 quote and a $30,000 one is explained by templates, content and SEO migration.'],
+      },
+      {
+        h2: 'How I price a redesign',
+        paras: [
+          'I price a redesign like a new build, as a fixed price after a short call and a look at your current site. Business websites of 5 to 10 pages start from ₹10,000 in India or $500 abroad, and Shopify stores from ₹20,000 or $800. I keep your existing URLs where I can, and write the redirects myself where they have to change.',
+        ],
+        links: [
+          { label: 'Business websites', href: '/services/business-websites' },
+          { label: 'Shopify store development', href: '/services/shopify-development' },
+          { label: 'Next.js development', href: '/services/nextjs-development' },
+          { label: 'Website maintenance cost in India', href: '/blog/website-maintenance-cost-in-india' },
+          { label: 'Free website and app cost calculator', href: '/tools/website-cost-calculator' },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does a website redesign cost for a small business?',
+        a: 'About $3,000 to $10,000 with a US freelancer and $5,000 to $25,000 with a boutique agency in 2026, according to 925 Studios. In India, most small business redesigns cost ₹40,000 to ₹1,50,000, and a simple 1 to 3 page refresh can start around ₹15,000.',
+      },
+      {
+        q: 'Is it cheaper to redesign a website or build a new one?',
+        a: 'Usually about the same for the same number of pages, because design and build are most of the work either way. A redesign can cost more if content and SEO have to be migrated, and less if only the look changes.',
+      },
+      {
+        q: 'How much does a website redesign cost per hour?',
+        a: 'Web design companies most often charge $100 to $149 an hour in the US, $50 to $99 in the UK and under $25 in India, according to Clutch\'s December 2026 pricing guide.',
+      },
+      {
+        q: 'Will a website redesign hurt my Google rankings?',
+        a: 'It can if page addresses change without redirects. Google\'s site-move guide says to map every old URL to a new one, use permanent 301 redirects, update the sitemap and internal links, and watch Search Console after launch.',
+      },
+      {
+        q: 'How long does a website redesign take?',
+        a: 'A small business site of 5 to 15 pages usually takes a few weeks, and larger agency projects take two to six months. Content being ready on time is the most common cause of delay.',
+      },
+      {
+        q: 'How often should you redesign a website?',
+        a: 'There is no fixed rule. Redesign when the site no longer brings enquiries, is slow or hard to use on a phone, or no longer matches what your business sells, rather than on a calendar.',
+      },
+    ],
+    service: 'business-websites',
+    sources: [
+      { name: 'Clutch: web design company pricing guide (December 2026)', url: 'https://clutch.co/web-designers/pricing' },
+      { name: 'Mark Studios: website redesign cost 2026, freelancer vs agency prices', url: 'https://www.markstudios.com/blog/website-redesign-cost' },
+      { name: 'Clique Studios: website redesign cost and pricing (2026)', url: 'https://cliquestudios.com/faq/website-redesign-cost' },
+      { name: 'Web Eventuals: website redesign cost in India (updated November 2026)', url: 'https://webeventuals.com/blog/website-redesign-cost/' },
+      { name: 'Google Search Central: site moves with URL changes', url: 'https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes' },
+    ],
+  },
+  {
     slug: 'website-maintenance-cost-in-india',
     title: 'Website maintenance cost in India (2026): monthly and yearly prices',
     metaTitle: 'Website Maintenance Cost in India (2026): Monthly and Yearly Prices',
