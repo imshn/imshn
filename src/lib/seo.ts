@@ -4,6 +4,9 @@ import { profile, services as homeServices } from '@/content/site';
 export const siteUrl = 'https://imshn.vercel.app';
 export const siteName = 'Mohammed Shahnawaz';
 
+// Upwork profile only while the account is active; a suspended profile is a login wall.
+const sameAs = [profile.github, profile.linkedin, profile.x, ...(profile.upworkActive ? [profile.upwork] : [])];
+
 export const ids = {
   website: `${siteUrl}/#website`,
   person: `${siteUrl}/#person`,
@@ -82,7 +85,7 @@ export const personNode = {
     'Workflow automation',
     'Technical SEO',
   ],
-  sameAs: [profile.github, profile.linkedin, profile.x, profile.upwork],
+  sameAs,
 };
 
 /** The freelance practice, as one business entity. */
@@ -114,7 +117,7 @@ export const businessNode = {
     url: `${siteUrl}/#contact`,
     availableLanguage: ['English'],
   },
-  sameAs: [profile.github, profile.linkedin, profile.x, profile.upwork],
+  sameAs,
   serviceType: homeServices.map((s) => s.title),
 };
 
