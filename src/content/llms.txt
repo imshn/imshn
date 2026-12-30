@@ -24,6 +24,7 @@
 - [Freelance app developer](https://imshn.vercel.app/services/freelance-app-developer): web apps in Next.js and mobile apps in React Native on one shared back end
 - [Hire a developer in India](https://imshn.vercel.app/services/hire-developer-in-india): for US, UK and Gulf clients, with direct contact and fixed-price milestones
 - [White label web design for agencies](https://imshn.vercel.app/services/white-label-web-design): websites, Shopify stores and web apps built under an agency's own brand, with an NDA, no credit or contact with the agency's client, a fixed price per project and no retainer; 5 to 10 page sites in about two weeks
+- [Pharmacy websites for UP (FSDA order)](https://imshn.vercel.app/services/pharmacy-website-uttar-pradesh): websites for medical stores and hospital pharmacies in Uttar Pradesh that show what the FSDA order of 1 October 2026 asks for (licence, pharmacist, weekly stock, prices, PTR and PTC, counter QR code), from ₹10,000 one-time on the store's own domain, live in 3 to 5 working days
 
 ## Starting prices
 - Business websites (5 to 10 pages, any non-ecommerce site): from ₹10,000 in India, or $500 abroad
