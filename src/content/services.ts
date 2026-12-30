@@ -34,6 +34,20 @@ export type ServicePage = {
     line: string;
     offers: { price: number; maxPrice?: number; currency: 'INR' | 'USD'; unit?: 'hour' }[];
   };
+  /** A checklist section shown above the package, e.g. what a regulation asks for. */
+  brief?: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    items: { title: string; body: string }[];
+    note: string;
+  };
+  /** Pages the facts on this page come from, listed at the bottom and in the schema citation. */
+  sources?: { name: string; url: string }[];
+  /** Overrides the business areaServed in this page's Service schema. */
+  areaServed?: unknown[];
+  /** Leave out the shared "why are your prices lower" FAQ. */
+  noQualityFaq?: boolean;
 };
 
 const pages: ServicePage[] = [
@@ -322,7 +336,7 @@ const pages: ServicePage[] = [
     faqs: [
       {
         q: 'Which kinds of businesses do you build websites for?',
-        a: 'Mostly local and service businesses that need enquiries: dentists and clinics, salons, restaurants and cafes, jewellers, photographers and studios, agencies and B2B suppliers. Each site is built around how that business gets customers, such as bookings, menus, WhatsApp enquiries or a portfolio.',
+        a: 'Mostly local and service businesses that need enquiries: dentists and clinics, pharmacies and medical stores, salons, restaurants and cafes, jewellers, photographers and studios, agencies and B2B suppliers. Each site is built around how that business gets customers, such as bookings, menus, WhatsApp enquiries or a portfolio.',
       },
       {
         q: 'Do you build websites for businesses in my city?',
@@ -341,7 +355,7 @@ const pages: ServicePage[] = [
         a: 'Yes. Content is kept in one place so text and images can be changed without touching the layout.',
       },
     ],
-    related: ['shopify-development', 'nextjs-development', 'mvp-development', 'white-label-web-design'],
+    related: ['shopify-development', 'nextjs-development', 'mvp-development', 'white-label-web-design', 'pharmacy-website-uttar-pradesh'],
     pricing: {
       line: 'Business websites of 5 to 10 pages start from ₹10,000 in India, or $500 for clients abroad.',
       offers: [{ price: 10000, currency: 'INR' }, { price: 500, currency: 'USD' }],
@@ -570,9 +584,112 @@ const pages: ServicePage[] = [
       ],
     },
   },
+  {
+    slug: 'pharmacy-website-uttar-pradesh',
+    name: 'Pharmacy websites for UP (FSDA order)',
+    h1: 'Pharmacy website for UP medical stores, ready for the FSDA order',
+    metaTitle: 'Pharmacy Website for UP Medical Stores | FSDA Order Ready',
+    metaDescription:
+      'A pharmacy website for UP medical stores and hospital pharmacies that meets the FSDA order: licence, pharmacist, weekly stock, prices and a counter QR code.',
+    answer:
+      'I build pharmacy websites for medical stores and hospital pharmacies in Uttar Pradesh that show everything the FSDA order asks for: your licence, your pharmacist, a weekly stock list and prices, with a QR code poster for your billing counter, on a fixed price.',
+    intro: [
+      'In October 2026 the Food Safety and Drug Administration of Uttar Pradesh (FSDA) ordered every retail pharmacy in the state, hospital pharmacies included, to run a public website from 1 November 2026. Drug inspectors are checking, and in November the FSDA suspended the licences of nine hospital pharmacies in Lucknow for not following the order.',
+      'Most ready-made tools put your store on their own subdomain for a yearly subscription. I build a proper website on your own domain, with a stock list you update from a Google Sheet or your billing software\'s Excel export in a few minutes a week, plus the search and Google Maps groundwork that helps nearby customers find your store.',
+    ],
+    brief: {
+      eyebrow: 'The FSDA checklist',
+      title: 'What the order asks a pharmacy website to show.',
+      lead: 'These are the items reported from the FSDA order of 1 October 2026, signed by FSDA Commissioner Dr Roshan Jacob. Every site I build covers all of them.',
+      items: [
+        { title: 'Pharmacy name and drug licence number', body: 'The store name exactly as it appears on the licence, with the licence number.' },
+        { title: 'Licence holder and premises', body: 'The licence holder\'s name and the address of the licensed premises.' },
+        { title: 'Your pharmacist', body: 'The appointed pharmacist\'s name, registration number and photograph.' },
+        { title: 'Medicine stock, updated weekly', body: 'A public list of the medicines you stock, refreshed every week, with the date it was last updated.' },
+        { title: 'Prices', body: 'A price list. Hospital and in-patient pharmacies must also show each medicine\'s manufacturer, brand and generic name, its price to retailer (PTR) and its price to consumer (PTC).' },
+        { title: 'Website address and QR code at the counter', body: 'The website address and a QR code displayed prominently at your billing counter, so customers can open the site from their phone.' },
+      ],
+      note: 'This checklist is based on news reports of the order, because the full text is not published online, and the reference numbers quoted on different sites do not match. Confirm the details with your drug inspector or the FSDA office. This page is not legal advice.',
+    },
+    package: {
+      eyebrow: 'The package',
+      title: 'An FSDA-ready pharmacy website: from ₹10,000, and the site is yours',
+      lead: 'One fixed price for the build, no yearly subscription to me, and the domain and hosting stay in your name.',
+      items: [
+        { title: 'Licence and premises page', body: 'Store name, drug licence number, licence holder, full address, phone, opening hours and a Google Maps link.' },
+        { title: 'Pharmacist page', body: 'Your pharmacist\'s name, registration number and photograph, easy to change if the pharmacist changes.' },
+        { title: 'Weekly stock list', body: 'Searchable on a phone, with a "last updated" date. You update it from a Google Sheet or the Excel or CSV export of your billing software, such as Marg or Busy.' },
+        { title: 'Price list, PTR and PTC', body: 'MRP for retail stores. For hospital pharmacies, the manufacturer, brand, generic name, PTR and PTC table the order asks for.' },
+        { title: 'Counter QR poster', body: 'A print-ready QR poster in A4 and A5 that opens your website, plus the address printed on it for anyone who types it.' },
+        { title: 'Hindi and English', body: 'Pages in both languages, so every customer can read the details.' },
+        { title: 'Found on Google', body: 'Page titles, structured data, a sitemap and Google Search Console set up, and your Google Business Profile linked, so people searching for a medical store nearby can find you.' },
+        { title: 'WhatsApp enquiries', body: 'A button that lets customers ask on WhatsApp whether a medicine is in stock before they visit.' },
+      ],
+      timeline: 'Live in 3 to 5 working days from the day you send your licence, pharmacist details and stock file.',
+      notIncluded: 'Your running costs are your domain and hosting, both in your name, and the quote tells you the yearly figure. Not included: online medicine sales or home delivery, which have legal rules of their own, and billing software.',
+    },
+    included: [
+      { title: 'Retail medical stores', body: 'The full FSDA checklist for a single store: licence, pharmacist, weekly stock, prices and the counter QR code.' },
+      { title: 'Hospital and in-patient pharmacies', body: 'Everything for a retail store, plus the PTR and PTC price table with manufacturer, brand and generic names.' },
+      { title: 'Chains and multiple branches', body: 'One site with a page for each branch and its own licence, pharmacist and stock list, or a separate site per store.' },
+      { title: 'Fixing an existing site', body: 'Already have a website? I check it against the checklist and add the missing pages, the stock list and the QR poster.' },
+      { title: 'Stock updates that take minutes', body: 'Paste this week\'s stock into a Google Sheet or upload your billing software\'s export, and the site shows it with the new date.' },
+      { title: 'Done-for-you weekly updates', body: 'Rather not do it yourself? Send me the stock file each week and I update the site for a small monthly fee, quoted with the build.' },
+    ],
+    proof: ['Dalpat Provisions', 'Top Edge MediaWorks', 'The Soirée Station', 'Pace Branding'],
+    proofNote: 'Websites I have built for Indian businesses.',
+    faqs: [
+      {
+        q: 'Is a website mandatory for medical stores in UP?',
+        a: 'Yes, according to news reports of the FSDA order dated 1 October 2026. It asks every retail pharmacy in Uttar Pradesh, including hospital pharmacies, to run a public website from 1 November 2026, and drug inspectors check it. I have not seen the full text of the order, so confirm the details with your drug inspector or the FSDA office.',
+      },
+      {
+        q: 'What must a pharmacy website show under the FSDA order?',
+        a: 'The pharmacy name and drug licence number, the licence holder\'s name and address, the appointed pharmacist\'s name, registration number and photograph, medicine stock updated every week, and prices. Hospital and in-patient pharmacies must also show each medicine\'s manufacturer, brand and generic name, PTR and PTC. The website address and a QR code must be displayed at the billing counter.',
+      },
+      {
+        q: 'How much does a pharmacy website cost?',
+        a: 'My FSDA-ready pharmacy websites start from ₹10,000 as a one-time fixed price, for a site on your own domain that you own. Your running costs are the domain and hosting in your name. A hospital pharmacy with a PTR and PTC table, or a chain with several branches, gets its own fixed quote after a short call.',
+      },
+      {
+        q: 'How do I update the stock list every week?',
+        a: 'Paste your current stock into a Google Sheet, or upload the Excel or CSV export from your billing software, such as Marg or Busy, and the website shows the new list with that day\'s date. It takes a few minutes. If you prefer, I can do the weekly update for you for a small monthly fee.',
+      },
+      {
+        q: 'What do hospital pharmacies have to show?',
+        a: 'Everything a retail store shows, plus a price table with each medicine\'s manufacturer, brand name, generic name, PTR (price to retailer) and PTC (price to consumer). Medical Dialogues reported on 13 December 2026 that 149 hospitals and pharmacies had adopted the price disclosure by 2 December, with 31 December 2026 set for the rest.',
+      },
+      {
+        q: 'What happens if a pharmacy does not follow the order?',
+        a: 'FSDA drug inspectors have been checking pharmacies across the state. UNI reported on 27 November 2026 that the FSDA started action against 13 hospital pharmacies in Lucknow and suspended the licences of nine of them for not following the order. Ask your drug inspector what applies to your store.',
+      },
+      {
+        q: 'How long does it take to get my pharmacy website live?',
+        a: 'Three to five working days from the day you send your licence details, your pharmacist\'s details and photo, and your stock file. You get a preview link to check before it goes live, and the QR poster to print.',
+      },
+      {
+        q: 'Does this rule apply outside Uttar Pradesh?',
+        a: 'The website order is from the FSDA of Uttar Pradesh, so it covers pharmacies in UP. As of 30 December 2026 I have not found a similar website rule in other states. Pharmacies anywhere in India can still use a site like this to show their stock and get WhatsApp enquiries.',
+      },
+    ],
+    related: ['business-websites', 'nextjs-development', 'ai-automation'],
+    pricing: {
+      line: 'FSDA-ready pharmacy websites start from ₹10,000, one-time, on your own domain.',
+      offers: [{ price: 10000, currency: 'INR' }],
+    },
+    sources: [
+      { name: 'GKToday: Uttar Pradesh orders online disclosure by pharmacies', url: 'https://www.gktoday.in/uttar-pradesh-orders-online-disclosure-by-pharmacies/' },
+      { name: 'TeamLease RegTech: FSDAUP directs every retail pharmacy to run a public website', url: 'https://teamleaseregtech.com/updates/article/60280/fsdaup-directs-every-retail-pharmacy-to-run-a-public-website' },
+      { name: 'UNI: report on the FSDA website order (6 October 2026)', url: 'https://www.uniindia.com/north-india/admin-up-drug-prices-websites/204706' },
+      { name: 'UNI: Licences of nine hospital pharmacies suspended in Lucknow (27 November 2026)', url: 'https://www.uniindia.com/north-india/admin-lucknow-pharma-licences-suspended/259177' },
+      { name: 'Medical Dialogues: UP directs hospital pharmacies to display medicine prices (13 December 2026)', url: 'https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260' },
+    ],
+    areaServed: [{ '@type': 'State', name: 'Uttar Pradesh', containedInPlace: { '@type': 'Country', name: 'India' } }],
+    noQualityFaq: true,
+  },
 ];
 
 /** Every priced service page also answers the lower-price question. */
-export const servicePages: ServicePage[] = pages.map((p) => (p.pricing ? { ...p, faqs: [...p.faqs, qualityFaq] } : p));
+export const servicePages: ServicePage[] = pages.map((p) => (p.pricing && !p.noQualityFaq ? { ...p, faqs: [...p.faqs, qualityFaq] } : p));
 
 export const getService = (slug: string) => servicePages.find((s) => s.slug === slug);

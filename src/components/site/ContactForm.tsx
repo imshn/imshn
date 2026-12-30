@@ -132,7 +132,9 @@ export default function ContactForm() {
         <button type="submit" disabled={status === 'sending'} className="btn bg-paper text-ink hover:bg-white disabled:opacity-60">
           {status === 'sending' ? 'Sending…' : 'Send message'}
         </button>
-        <p className="text-sm text-paper/50">Or email {profile.email}</p>
+        <p className="text-sm text-paper/70">
+          I reply within 24 hours with questions or a fixed quote. Or email {profile.email}
+        </p>
       </div>
       {status === 'error' && (
         <p role="alert" className="text-sm text-red-300">
