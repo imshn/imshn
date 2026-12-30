@@ -26,8 +26,8 @@ export const posts: Post[] = [
     metaTitle: 'Website Redesign Cost (2026): US, UK and India Prices Compared',
     description:
       'What a website redesign costs in 2026: agency, freelancer and Fiverr prices in the US, hourly rates in the US, UK and India, Indian prices in rupees, the SEO migration cost most quotes leave out, and how to keep your Google rankings.',
-    published: '2026-12-28',
-    updated: '2026-12-28',
+    published: '2026-12-30',
+    updated: '2026-12-30',
     answer:
       'A website redesign costs about $3,000 to $10,000 from a US freelancer, $5,000 to $25,000 from a boutique agency and $25,000 to $75,000 or more from a full-service agency in 2026, according to 925 Studios\' figures quoted by Mark Studios. In India, most business site redesigns cost ₹40,000 to ₹1,50,000, according to Web Eventuals, because developer rates there are under $25 an hour against $100 to $149 in the US, by Clutch\'s December 2026 data.',
     blocks: [

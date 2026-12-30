@@ -13,6 +13,7 @@ const pageUpdated: Record<string, string> = {
   '/services': '2026-12-30',
   '/services/pharmacy-website-uttar-pradesh': '2026-12-30',
   '/services/business-websites': '2026-12-30',
+  '/blog': '2026-12-30',
 };
 const updated = (path: string) => new Date(pageUpdated[path] ?? siteWide);
 
