@@ -55,6 +55,9 @@ export default async function ServicePage({ params }: Props) {
       description: s.metaDescription,
       isPartOf: { '@id': ids.website },
       mainEntity: { '@id': `${siteUrl}${path}#service` },
+      ...(s.sources && {
+        citation: s.sources.map((c) => ({ '@type': 'CreativeWork', name: c.name, url: c.url })),
+      }),
     },
     {
       '@type': 'Service',
@@ -64,7 +67,7 @@ export default async function ServicePage({ params }: Props) {
       description: s.answer,
       url: `${siteUrl}${path}`,
       provider: { '@id': ids.business },
-      areaServed: businessNode.areaServed,
+      areaServed: s.areaServed ?? businessNode.areaServed,
       ...(s.pricing && {
         offers: s.pricing.offers.map((o) => ({
           '@type': 'Offer',
@@ -125,6 +128,26 @@ export default async function ServicePage({ params }: Props) {
             </TrackedLink>
           </div>
         </section>
+
+        {s.brief && (
+          <section id="checklist" className="border-t border-line bg-white">
+            <div className="wrap py-20 md:py-28">
+              <p data-reveal className="eyebrow">{s.brief.eyebrow}</p>
+              <h2 data-reveal className="section-title mt-4 max-w-3xl">{s.brief.title}</h2>
+              <p data-reveal className="mt-6 max-w-3xl text-lg leading-relaxed text-muted">{s.brief.lead}</p>
+              <ol data-reveal className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+                {s.brief.items.map((i, n) => (
+                  <li key={i.title} className="bg-paper p-7">
+                    <span className="font-mono text-xs text-muted">{String(n + 1).padStart(2, '0')}</span>
+                    <h3 className="mt-3 text-lg font-semibold tracking-tight text-ink">{i.title}</h3>
+                    <p className="mt-3 text-[15px] leading-relaxed text-muted">{i.body}</p>
+                  </li>
+                ))}
+              </ol>
+              <p data-reveal className="mt-8 max-w-3xl text-[15px] leading-relaxed text-muted">{s.brief.note}</p>
+            </div>
+          </section>
+        )}
 
         {s.package && (
           <section id="package" className="border-t border-line">
@@ -263,6 +286,27 @@ export default async function ServicePage({ params }: Props) {
         </section>
 
         <FaqList faqs={s.faqs} />
+
+        {s.sources && (
+          <section id="sources" className="border-t border-line">
+            <div className="wrap py-14 md:py-16">
+              <p className="eyebrow">Sources</p>
+              <ul className="mt-6 max-w-3xl space-y-3 text-[15px] leading-relaxed">
+                {s.sources.map((c) => (
+                  <li key={c.url}>
+                    <a href={c.url} target="_blank" rel="noopener noreferrer" className="text-ink underline underline-offset-4 hover:text-muted">
+                      {c.name}
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted">
+                Checked on 30 December 2026. I am a web developer, not a lawyer, and this page is not legal advice.
+              </p>
+            </div>
+          </section>
+        )}
 
         <section className="border-t border-line">
           <div className="wrap grid gap-12 py-20 md:grid-cols-2 md:py-24">
