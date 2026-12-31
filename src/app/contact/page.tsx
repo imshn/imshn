@@ -6,6 +6,7 @@ import { Contact } from '@/components/site/About';
 import { servicePages } from '@/content/services';
 import { profile } from '@/content/site';
 import { breadcrumbNode, businessNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
+import Guarantee from '@/components/site/Guarantee';
 
 const path = '/contact';
 const title = 'Contact Mohammed Shahnawaz | Hire a Freelance Developer';
@@ -64,6 +65,7 @@ export default function ContactPage() {
           <a href="#contact" className="btn btn-dark mt-8">
             Go to the form
           </a>
+          <Guarantee className="mt-5" />
         </section>
 
         <section className="border-t border-line bg-white">
