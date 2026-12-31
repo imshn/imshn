@@ -1,5 +1,6 @@
 import { profile } from '@/content/site';
 import CalendlyButton from './CalendlyButton';
+import Guarantee from './Guarantee';
 
 export default function Hero() {
   return (
@@ -31,6 +32,7 @@ export default function Hero() {
         </a>
         <CalendlyButton className="btn btn-light">Book a call</CalendlyButton>
       </div>
+      <Guarantee className="mt-5" />
 
       <dl className="mt-16 grid max-w-3xl grid-cols-1 gap-6 border-t border-line pt-8 sm:grid-cols-3">
         <div>

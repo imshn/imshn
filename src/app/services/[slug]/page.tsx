@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/site/Breadcrumbs';
 import FaqList from '@/components/site/FaqList';
 import JsonLd from '@/components/site/JsonLd';
 import CalendlyButton from '@/components/site/CalendlyButton';
+import Guarantee from '@/components/site/Guarantee';
 import TrackedLink from '@/components/site/TrackedLink';
 import { Contact } from '@/components/site/About';
 import { getService, servicePages } from '@/content/services';
@@ -127,6 +128,7 @@ export default async function ServicePage({ params }: Props) {
               Message on WhatsApp
             </TrackedLink>
           </div>
+          <Guarantee className="mt-5" />
         </section>
 
         {s.brief && (
@@ -260,6 +262,7 @@ export default async function ServicePage({ params }: Props) {
                   Send a project brief
                 </a>
               </div>
+              <Guarantee className="mt-5" />
             </div>
           </div>
         </section>

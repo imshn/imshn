@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { profile } from '@/content/site';
 import { trackLead } from '@/lib/analytics';
+import Guarantee from './Guarantee';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
@@ -136,6 +137,7 @@ export default function ContactForm() {
           I reply within 24 hours with questions or a fixed quote. Or email {profile.email}
         </p>
       </div>
+      <Guarantee tone="dark" />
       {status === 'error' && (
         <p role="alert" className="text-sm text-red-300">
           Your message didn&apos;t send ({error}). Please email me at{' '}
