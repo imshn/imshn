@@ -6,6 +6,7 @@ import Breadcrumbs from '@/components/site/Breadcrumbs';
 import FaqList from '@/components/site/FaqList';
 import JsonLd from '@/components/site/JsonLd';
 import TrackedLink from '@/components/site/TrackedLink';
+import Guarantee from '@/components/site/Guarantee';
 import { Contact } from '@/components/site/About';
 import { getPost, posts } from '@/content/posts';
 import { getService } from '@/content/services';
@@ -217,6 +218,7 @@ export default async function PostPage({ params }: Props) {
                         Send a project brief
                       </Link>
                     </div>
+                    <Guarantee className="mt-5" />
                   </aside>
                 )}
                 </Fragment>
