@@ -11,6 +11,7 @@ import { getService } from '@/content/services';
 import { projectServices } from '@/content/work';
 import { caseCtas, caseStudies } from '@/content/caseStudies';
 import TrackedLink from '@/components/site/TrackedLink';
+import Guarantee from '@/components/site/Guarantee';
 import { breadcrumbNode, graph, ids, pageMetadata, personNode, siteUrl } from '@/lib/seo';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -169,6 +170,7 @@ export default async function CaseStudy({ params }: Props) {
                     Send a project brief
                   </Link>
                 </div>
+                <Guarantee className="mt-5" />
                 {cta.guide && (
                   <p className="mt-5 text-[15px] text-muted">
                     Planning a budget? Read{' '}
