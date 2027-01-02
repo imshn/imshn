@@ -4,6 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { estimate, inr, projectTypes, running } from '@/content/costCalculator';
 import { trackEvent } from '@/lib/analytics';
 import { siteUrl } from '@/lib/seo';
+import { profile } from '@/content/site';
+import TrackedLink from '@/components/site/TrackedLink';
 
 const fmtRange = (min: number, max: number, plus?: boolean) => `${inr(min)} to ${inr(max)}${plus ? '+' : ''}`;
 
@@ -69,6 +71,11 @@ export default function CostCalculator({ embed = false }: { embed?: boolean }) {
   const gatewayFee = Math.round(salesNum * running.razorpayFee);
 
   const quoteHref = embed ? `${siteUrl}/contact` : '#contact';
+
+  // Pre-filled WhatsApp message that carries the visitor's choices, so the first message already says what they need.
+  const sizeText = t.sizes?.[size] ? `, ${t.sizes[size]}` : '';
+  const featureText = picked.length ? `, with ${picked.join(', ')}` : '';
+  const waHref = `${profile.whatsapp.split('?')[0]}?text=${encodeURIComponent(`Hi Shahnawaz, I used your cost calculator: ${t.label}${sizeText}${featureText}. I'd like a fixed quote.`)}`;
 
   // My price first, then the typical freelancer estimate for this scope and the agency range.
   const freelancerValue = `${inr(est.low)} to ${inr(est.high)}${est.top && t.freelancer.plus ? '+' : ''}`;
@@ -202,6 +209,16 @@ export default function CostCalculator({ embed = false }: { embed?: boolean }) {
           >
             Get a fixed quote
           </a>
+          <TrackedLink
+            method="whatsapp"
+            href={waHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => trackEvent('calculator_whatsapp_click', { calculator: 'website_cost', type: t.id, embed })}
+            className="btn btn-outline-light"
+          >
+            Send this estimate on WhatsApp
+          </TrackedLink>
           {!embed && (
             <a href={t.guide.href} className="btn btn-outline-light">
               Read: {t.guide.label}
